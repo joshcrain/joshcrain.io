@@ -401,7 +401,7 @@ pre {max-width: 100%;overflow-x: auto;display: block;}
 }
 
 .grid-layout_home h2 {margin-top:0;}
-.grid-layout_home h2::after {display: block;height:var(--border-size-3);content:''; width:var(--size-3);background:rgba(var(--color-accent));margin:var(--size-4) 0 var(--size-2)}
+.grid-layout_home h2::after {display: block;height:var(--border-size-3);border-radius:3px;content:''; width:var(--size-3);background:rgba(var(--color-accent));margin:var(--size-4) 0 var(--size-2)}
 
 .running-chart {margin:0 0 var(--size-9);}
 .running-chart figcaption {display:flex;flex-wrap:wrap;align-items:baseline;justify-content:center;gap:var(--size-3);margin-bottom:var(--size-5);}
@@ -685,38 +685,6 @@ a:hover svg {fill:rgba(var(--color-ink), 1)}
 }
 .view a:hover > svg {
   transform: scale(1.2);
-}
-
-@supports (animation-timeline: scroll()) {
-  .view a {
-    opacity: 0;
-    transform: translateY(10px);
-    pointer-events: none;
-    visibility: hidden;
-    animation: viewButton linear both;
-    animation-timeline: scroll(root block);
-  }
-
-  @keyframes viewButton {
-    0%, 8% {
-      opacity: 1;
-      transform: translateY(0);
-      pointer-events: auto;
-      visibility: visible;
-    }
-    24%, 72% {
-      opacity: 0;
-      transform: translateY(10px);
-      pointer-events: none;
-      visibility: hidden;
-    }
-    92%, 100% {
-      opacity: 1;
-      transform: translateY(0);
-      pointer-events: auto;
-      visibility: visible;
-    }
-  }
 }
 
 .view svg{height:var(--size-6);opacity: .8;}

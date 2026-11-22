@@ -551,18 +551,10 @@ module.exports = function(eleventyConfig) {
 
     try {
       const metadata = await eleventyImagePlugin(src, {
-        widths: [480],
+        widths: [300, 480],
         formats: ["avif", "jpeg"],
         outputDir: "./_site/img/",
         hashLength: 11,
-        transform: async (image) => {
-          const { width, height } = await image.metadata();
-          const size = Math.min(480, width, height);
-          image.resize(size, size, {
-            fit: "cover",
-            position: "centre",
-          });
-        },
         sharpAvifOptions: {
           quality: 53,
           effort: 6,
@@ -576,6 +568,7 @@ module.exports = function(eleventyConfig) {
 
       const imageAttributes = {
         alt: alt || "",
+        sizes: "300px",
         loading: "lazy",
         decoding: "async",
       };
