@@ -666,6 +666,10 @@ module.exports = function(eleventyConfig) {
       if (monthStart) week.monthLabel = moment.utc(monthStart.date).format("MMM");
     });
 
+    const getVo2Value = function(value) {
+      return Number(typeof value === "object" && value !== null ? value.parsedValue : value);
+    };
+
     activities.forEach(function(activity) {
       const match = activity.startTimeLocal && activity.startTimeLocal.match(/^(\d{4})-(\d{2})-(\d{2})/);
       if (!match) return;
@@ -683,8 +687,8 @@ module.exports = function(eleventyConfig) {
       const day = weeks[weekIndex].days[dayIndex];
       weeks[weekIndex].miles += miles;
       weeks[weekIndex].runCount += 1;
-      const vo2Value = Number(activity.vO2MaxValue);
-      if (activity.vO2MaxValue !== null && activity.vO2MaxValue !== undefined && Number.isFinite(vo2Value) && vo2Value > 0) {
+      const vo2Value = getVo2Value(activity.vO2MaxValue);
+      if (Number.isFinite(vo2Value) && vo2Value > 0) {
         weeks[weekIndex].vo2Total += vo2Value;
         weeks[weekIndex].vo2Count += 1;
       }
@@ -696,7 +700,7 @@ module.exports = function(eleventyConfig) {
     const maximumMiles = Math.max(...weeks.map(week => week.miles));
     const axisMaximum = Math.max(5, Math.ceil(maximumMiles / 5) * 5);
     const historicalVo2Values = activities
-      .map(activity => Number(activity.vO2MaxValue))
+      .map(activity => getVo2Value(activity.vO2MaxValue))
       .filter(value => Number.isFinite(value) && value > 0);
     const vo2ScaleMinimum = historicalVo2Values.length
       ? Math.floor(Math.min(...historicalVo2Values) / 5) * 5
