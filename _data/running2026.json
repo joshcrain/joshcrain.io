@@ -1,5 +1,6941 @@
 {"activityList":
 [
+	{
+		"activityId": 25167826983,
+		"activityName": "Windsor Heights - Base",
+		"startTimeLocal": "2026-11-22 05:41:20",
+		"startTimeGMT": "2026-11-22 11:41:20",
+		"activityType": {
+			"typeId": 1,
+			"typeKey": "running",
+			"parentTypeId": 17,
+			"isHidden": false,
+			"restricted": false,
+			"trimmable": true
+		},
+		"eventType": {
+			"typeId": 9,
+			"typeKey": "uncategorized",
+			"sortOrder": 10
+		},
+		"isFavorite": false,
+		"isPR": false,
+		"isAutoCalcCalories": false,
+		"isParent": false,
+		"distance": 6011.2998046875,
+		"duration": 1922.136962890625,
+		"elapsedDuration": 1922.136962890625,
+		"movingDuration": 1913.3829956054688,
+		"elevationGain": {
+			"source": "100.0",
+			"parsedValue": 100
+		},
+		"elevationLoss": {
+			"source": "121.0",
+			"parsedValue": 121
+		},
+		"averageSpeed": 3.127000093460083,
+		"maxSpeed": 5.019999980926514,
+		"startLatitude": 41.607309859246016,
+		"startLongitude": -93.71021297760308,
+		"hasPolyline": true,
+		"hasImages": false,
+		"ownerId": 83134634,
+		"ownerDisplayName": "8ee2fc52-fe2a-403a-9cc3-5113d520ab51",
+		"ownerFullName": "J Crain",
+		"ownerProfileImageUrlSmall": "https://s3.amazonaws.com/garmin-connect-prod/profile_images/49296e9c-0b78-4f95-8ba7-3b8d34eeb0c2-83134634.png",
+		"ownerProfileImageUrlMedium": "https://s3.amazonaws.com/garmin-connect-prod/profile_images/9436e55a-fce2-4a4f-9120-0db399d8af7f-83134634.png",
+		"ownerProfileImageUrlLarge": "https://s3.amazonaws.com/garmin-connect-prod/profile_images/6e981d00-5d23-4273-87f2-9c86bc6cc240-83134634.png",
+		"calories": {
+			"source": "380.0",
+			"parsedValue": 380
+		},
+		"bmrCalories": {
+			"source": "43.0",
+			"parsedValue": 43
+		},
+		"averageHR": {
+			"source": "142.0",
+			"parsedValue": 142
+		},
+		"maxHR": {
+			"source": "179.0",
+			"parsedValue": 179
+		},
+		"averageRunningCadenceInStepsPerMinute": 158.796875,
+		"maxRunningCadenceInStepsPerMinute": {
+			"source": "165.0",
+			"parsedValue": 165
+		},
+		"steps": 5082,
+		"userRoles": [
+			"SCOPE_ATP_READ",
+			"SCOPE_COMMUNITY_COURSE_ADMIN_READ",
+			"SCOPE_GCX_KID_WRITE",
+			"SCOPE_CIQ_APPSTORE_SERVICES_CREATE",
+			"SCOPE_DT_ACTIVE_INTELLIGENCE_READ",
+			"SCOPE_COMMUNITY_COURSE_WRITE",
+			"SCOPE_GCX_KID_ADMIN_READ",
+			"SCOPE_CONNECT_WEB_TEMPLATE_RENDER",
+			"SCOPE_ACTIVITY_DETECTION_READ",
+			"SCOPE_OMT_SUBSCRIPTION_ADMIN_READ",
+			"SCOPE_DI_OAUTH_2_MANAGED_STATUS_ADMIN_WRITE",
+			"SCOPE_CONNECT_READ",
+			"SCOPE_GCX_PET_READ",
+			"SCOPE_GOLF_API_READ",
+			"SCOPE_DI_OAUTH_2_DEVICE_REVOCATION_WRITE",
+			"SCOPE_GCX_PET_WRITE",
+			"SCOPE_DI_OAUTH_2_CREATE_DI_USER",
+			"SCOPE_DIVE_API_WRITE",
+			"SCOPE_DIVE_API_READ",
+			"SCOPE_DI_OAUTH_2_CLIENT_READ",
+			"SCOPE_CONNECT_WRITE",
+			"SCOPE_CONNECT_MCT_DAILY_LOG_READ",
+			"SCOPE_CONNECT_API_CREATE_UPDATE_USER",
+			"SCOPE_MESSAGE_GENERATION_READ",
+			"SCOPE_DI_OAUTH_2_CLIENT_REVOCATION_ADMIN",
+			"SCOPE_GCS_RACEINSIGHTS_ADMIN_READ",
+			"SCOPE_GCX_PET_ADMIN_READ",
+			"SCOPE_CONNECT_NON_SOCIAL_SHARED_READ",
+			"SCOPE_DI_OAUTH_2_PRERELEASE_PERMISSIONS_ADMIN_WRITE",
+			"SCOPE_DI_OAUTH_2_TOKEN_ADMIN",
+			"SCOPE_ATP_WRITE",
+			"SCOPE_GCX_KID_READ",
+			"ROLE_CONNECTUSER",
+			"ROLE_FITNESS_USER",
+			"ROLE_WELLNESS_USER",
+			"ROLE_GARMIN_USER",
+			"ROLE_GCW_USER"
+		],
+		"privacy": {
+			"typeId": 1,
+			"typeKey": "public"
+		},
+		"userPro": false,
+		"hasVideo": false,
+		"isPurposeful": false,
+		"timeZoneId": 152,
+		"beginTimestamp": 1795347680000,
+		"sportTypeId": 1,
+		"avgPower": {
+			"source": "327.0",
+			"parsedValue": 327
+		},
+		"maxPower": {
+			"source": "611.0",
+			"parsedValue": 611
+		},
+		"aerobicTrainingEffect": 3.200000047683716,
+		"anaerobicTrainingEffect": 2.5,
+		"normPower": {
+			"source": "345.0",
+			"parsedValue": 345
+		},
+		"avgVerticalOscillation": 10.26999969482422,
+		"avgGroundContactTime": 278.1000061035156,
+		"avgStrideLength": 119.24000244140626,
+		"vO2MaxValue": {
+			"source": "52.0",
+			"parsedValue": 52
+		},
+		"avgVerticalRatio": 8.649999618530273,
+		"workoutId": 3501410654,
+		"deviceId": 3501410654,
+		"minElevation": {
+			"source": "222.0",
+			"parsedValue": 222
+		},
+		"maxElevation": 293.6000061035156,
+		"avgElevation": 259.8857437514862,
+		"maxDoubleCadence": {
+			"source": "165.0",
+			"parsedValue": 165
+		},
+		"isElevationCorrected": false,
+		"isDecoDive": false,
+		"summarizedDiveInfo": {
+			"summarizedDiveGases": []
+		},
+		"maxVerticalSpeed": {
+			"source": "1.0",
+			"parsedValue": 1
+		},
+		"manufacturer": "GARMIN",
+		"locationName": "Windsor Heights",
+		"lapCount": 5,
+		"endLatitude": 41.606962932273746,
+		"endLongitude": -93.71425330638885,
+		"isAtpActivity": false,
+		"waterEstimated": {
+			"source": "525.0",
+			"parsedValue": 525
+		},
+		"trainingEffectLabel": "AEROBIC_BASE",
+		"activityTrainingLoad": 135.47076416015625,
+		"minActivityLapDuration": 2.13700008392334,
+		"aerobicTrainingEffectMessage": "IMPROVING_AEROBIC_BASE_8",
+		"anaerobicTrainingEffectMessage": "MAINTAINING_ANAEROBIC_BASE_1",
+		"splitSummaries": [
+			{
+				"noOfSplits": 1,
+				"totalAscent": {
+					"source": "100.0",
+					"parsedValue": 100
+				},
+				"duration": 1922.136962890625,
+				"splitType": "INTERVAL_ACTIVE",
+				"maxElevationGain": {
+					"source": "100.0",
+					"parsedValue": 100
+				},
+				"averageElevationGain": {
+					"source": "100.0",
+					"parsedValue": 100
+				},
+				"maxDistance": 6011,
+				"maxDistanceWithPrecision": 6011.2998046875,
+				"distance": 6011.2998046875,
+				"averageSpeed": 3.127000093460083,
+				"maxSpeed": 5.019999980926514,
+				"elevationLoss": {
+					"source": "121.0",
+					"parsedValue": 121
+				},
+				"avgStepFrequency": 158.796875,
+				"avgStepLength": 1.1924000244140627,
+				"verticalRatio": 8.649999618530273,
+				"verticalOscillation": 10.26999969482422,
+				"avgGroundContactTime": 278.1000061035156
+			},
+			{
+				"noOfSplits": 2,
+				"totalAscent": {
+					"source": "100.0",
+					"parsedValue": 100
+				},
+				"duration": 1922.116943359375,
+				"splitType": "RWD_RUN",
+				"maxElevationGain": {
+					"source": "100.0",
+					"parsedValue": 100
+				},
+				"averageElevationGain": {
+					"source": "100.0",
+					"parsedValue": 100
+				},
+				"maxDistance": 6011,
+				"maxDistanceWithPrecision": 6011.2998046875,
+				"distance": 6011.2998046875,
+				"averageSpeed": 3.127000093460083,
+				"maxSpeed": 5.019999980926514,
+				"elevationLoss": {
+					"source": "121.0",
+					"parsedValue": 121
+				},
+				"avgStepFrequency": 158.796875,
+				"avgStepLength": 1.1924000244140627,
+				"verticalRatio": 8.649999618530273,
+				"verticalOscillation": 10.26999969482422,
+				"avgGroundContactTime": 278.1000061035156
+			}
+		],
+		"hasSplits": true,
+		"hasIntensityIntervals": false,
+		"isManualActivity": false,
+		"avgGradeAdjustedSpeed": 3.191999912261963,
+		"differenceBodyBattery": -10,
+		"hasHeatMap": false,
+		"fastestSplit_1000": 296.60101318359375,
+		"fastestSplit_1609": 486.3039855957031,
+		"fastestSplit_5000": 1573.405029296875,
+		"hrTimeInZone_1": {
+			"source": "14.0",
+			"parsedValue": 14
+		},
+		"hrTimeInZone_2": 354.998,
+		"hrTimeInZone_3": 803.982,
+		"hrTimeInZone_4": 535.771,
+		"hrTimeInZone_5": {
+			"source": "196.0",
+			"parsedValue": 196
+		},
+		"powerTimeInZone_1": 707.787,
+		"powerTimeInZone_2": 389.995,
+		"powerTimeInZone_3": 280.989,
+		"powerTimeInZone_4": 197.997,
+		"powerTimeInZone_5": 186.982,
+		"endTimeGMT": "2026-11-22 12:13:22",
+		"qualifyingDive": false,
+		"activityUUID": "a59c5619-7919-4532-b895-d87e3d412954",
+		"pr": false,
+		"favorite": false,
+		"purposeful": false,
+		"parent": false,
+		"decoDive": false,
+		"manualActivity": false,
+		"autoCalcCalories": false,
+		"elevationCorrected": false,
+		"atpActivity": false
+	},
+	{
+		"activityId": 25167826353,
+		"activityName": "Windsor Heights - Base",
+		"startTimeLocal": "2026-11-21 16:15:25",
+		"startTimeGMT": "2026-11-21 22:15:25",
+		"activityType": {
+			"typeId": 1,
+			"typeKey": "running",
+			"parentTypeId": 17,
+			"isHidden": false,
+			"restricted": false,
+			"trimmable": true
+		},
+		"eventType": {
+			"typeId": 9,
+			"typeKey": "uncategorized",
+			"sortOrder": 10
+		},
+		"isFavorite": false,
+		"isPR": false,
+		"isAutoCalcCalories": false,
+		"isParent": false,
+		"distance": 4768.72021484375,
+		"duration": 1471.48095703125,
+		"elapsedDuration": 1471.48095703125,
+		"movingDuration": 1469.8359985351562,
+		"elevationGain": {
+			"source": "29.0",
+			"parsedValue": 29
+		},
+		"elevationLoss": {
+			"source": "27.0",
+			"parsedValue": 27
+		},
+		"averageSpeed": 3.240999937057495,
+		"maxSpeed": 3.881999969482422,
+		"startLatitude": 41.607124619185925,
+		"startLongitude": -93.71488488279283,
+		"hasPolyline": true,
+		"hasImages": false,
+		"ownerId": 83134634,
+		"ownerDisplayName": "8ee2fc52-fe2a-403a-9cc3-5113d520ab51",
+		"ownerFullName": "J Crain",
+		"ownerProfileImageUrlSmall": "https://s3.amazonaws.com/garmin-connect-prod/profile_images/49296e9c-0b78-4f95-8ba7-3b8d34eeb0c2-83134634.png",
+		"ownerProfileImageUrlMedium": "https://s3.amazonaws.com/garmin-connect-prod/profile_images/9436e55a-fce2-4a4f-9120-0db399d8af7f-83134634.png",
+		"ownerProfileImageUrlLarge": "https://s3.amazonaws.com/garmin-connect-prod/profile_images/6e981d00-5d23-4273-87f2-9c86bc6cc240-83134634.png",
+		"calories": {
+			"source": "318.0",
+			"parsedValue": 318
+		},
+		"bmrCalories": {
+			"source": "33.0",
+			"parsedValue": 33
+		},
+		"averageHR": {
+			"source": "153.0",
+			"parsedValue": 153
+		},
+		"maxHR": {
+			"source": "179.0",
+			"parsedValue": 179
+		},
+		"averageRunningCadenceInStepsPerMinute": 158.0625,
+		"maxRunningCadenceInStepsPerMinute": {
+			"source": "167.0",
+			"parsedValue": 167
+		},
+		"steps": 3864,
+		"userRoles": [
+			"SCOPE_ATP_READ",
+			"SCOPE_COMMUNITY_COURSE_ADMIN_READ",
+			"SCOPE_GCX_KID_WRITE",
+			"SCOPE_CIQ_APPSTORE_SERVICES_CREATE",
+			"SCOPE_DT_ACTIVE_INTELLIGENCE_READ",
+			"SCOPE_COMMUNITY_COURSE_WRITE",
+			"SCOPE_GCX_KID_ADMIN_READ",
+			"SCOPE_CONNECT_WEB_TEMPLATE_RENDER",
+			"SCOPE_ACTIVITY_DETECTION_READ",
+			"SCOPE_OMT_SUBSCRIPTION_ADMIN_READ",
+			"SCOPE_DI_OAUTH_2_MANAGED_STATUS_ADMIN_WRITE",
+			"SCOPE_CONNECT_READ",
+			"SCOPE_GCX_PET_READ",
+			"SCOPE_GOLF_API_READ",
+			"SCOPE_DI_OAUTH_2_DEVICE_REVOCATION_WRITE",
+			"SCOPE_GCX_PET_WRITE",
+			"SCOPE_DI_OAUTH_2_CREATE_DI_USER",
+			"SCOPE_DIVE_API_WRITE",
+			"SCOPE_DIVE_API_READ",
+			"SCOPE_DI_OAUTH_2_CLIENT_READ",
+			"SCOPE_CONNECT_WRITE",
+			"SCOPE_CONNECT_MCT_DAILY_LOG_READ",
+			"SCOPE_CONNECT_API_CREATE_UPDATE_USER",
+			"SCOPE_MESSAGE_GENERATION_READ",
+			"SCOPE_DI_OAUTH_2_CLIENT_REVOCATION_ADMIN",
+			"SCOPE_GCS_RACEINSIGHTS_ADMIN_READ",
+			"SCOPE_GCX_PET_ADMIN_READ",
+			"SCOPE_CONNECT_NON_SOCIAL_SHARED_READ",
+			"SCOPE_DI_OAUTH_2_PRERELEASE_PERMISSIONS_ADMIN_WRITE",
+			"SCOPE_DI_OAUTH_2_TOKEN_ADMIN",
+			"SCOPE_ATP_WRITE",
+			"SCOPE_GCX_KID_READ",
+			"ROLE_CONNECTUSER",
+			"ROLE_FITNESS_USER",
+			"ROLE_WELLNESS_USER",
+			"ROLE_GARMIN_USER",
+			"ROLE_GCW_USER"
+		],
+		"privacy": {
+			"typeId": 1,
+			"typeKey": "public"
+		},
+		"userPro": false,
+		"hasVideo": false,
+		"isPurposeful": false,
+		"timeZoneId": 152,
+		"beginTimestamp": 1795299325000,
+		"sportTypeId": 1,
+		"avgPower": {
+			"source": "330.0",
+			"parsedValue": 330
+		},
+		"maxPower": {
+			"source": "461.0",
+			"parsedValue": 461
+		},
+		"aerobicTrainingEffect": 3.5,
+		"anaerobicTrainingEffect": 0.8999999761581421,
+		"normPower": {
+			"source": "334.0",
+			"parsedValue": 334
+		},
+		"avgVerticalOscillation": 10.5,
+		"avgGroundContactTime": {
+			"source": "277.0",
+			"parsedValue": 277
+		},
+		"avgStrideLength": 123.05999755859375,
+		"vO2MaxValue": {
+			"source": "52.0",
+			"parsedValue": 52
+		},
+		"avgVerticalRatio": 8.529999732971191,
+		"workoutId": 3501410654,
+		"deviceId": 3501410654,
+		"minElevation": 256.79998779296875,
+		"maxElevation": 268.79998779296875,
+		"avgElevation": 263.5733515819184,
+		"maxDoubleCadence": {
+			"source": "167.0",
+			"parsedValue": 167
+		},
+		"isElevationCorrected": false,
+		"isDecoDive": false,
+		"summarizedDiveInfo": {
+			"summarizedDiveGases": []
+		},
+		"maxVerticalSpeed": 0.40002441406250006,
+		"manufacturer": "GARMIN",
+		"locationName": "Windsor Heights",
+		"lapCount": 4,
+		"endLatitude": 41.60712352953851,
+		"endLongitude": -93.71472202241421,
+		"isAtpActivity": false,
+		"waterEstimated": {
+			"source": "408.0",
+			"parsedValue": 408
+		},
+		"trainingEffectLabel": "TEMPO",
+		"activityTrainingLoad": 116.1842041015625,
+		"minActivityLapDuration": 83.12000274658203,
+		"aerobicTrainingEffectMessage": "IMPROVING_AEROBIC_FITNESS_2",
+		"anaerobicTrainingEffectMessage": "NO_ANAEROBIC_BENEFIT_0",
+		"splitSummaries": [
+			{
+				"noOfSplits": 1,
+				"totalAscent": {
+					"source": "29.0",
+					"parsedValue": 29
+				},
+				"duration": 1471.48095703125,
+				"splitType": "INTERVAL_ACTIVE",
+				"maxElevationGain": {
+					"source": "29.0",
+					"parsedValue": 29
+				},
+				"averageElevationGain": {
+					"source": "29.0",
+					"parsedValue": 29
+				},
+				"maxDistance": 4768,
+				"maxDistanceWithPrecision": 4768.72021484375,
+				"distance": 4768.72021484375,
+				"averageSpeed": 3.240999937057495,
+				"maxSpeed": 3.881999969482422,
+				"elevationLoss": {
+					"source": "27.0",
+					"parsedValue": 27
+				},
+				"avgStepFrequency": 158.046875,
+				"avgStepLength": 1.2305999755859376,
+				"verticalRatio": 8.529999732971191,
+				"verticalOscillation": 10.5,
+				"avgGroundContactTime": {
+					"source": "277.0",
+					"parsedValue": 277
+				}
+			},
+			{
+				"noOfSplits": 1,
+				"totalAscent": {
+					"source": "29.0",
+					"parsedValue": 29
+				},
+				"duration": 1471.458984375,
+				"splitType": "RWD_RUN",
+				"maxElevationGain": {
+					"source": "29.0",
+					"parsedValue": 29
+				},
+				"averageElevationGain": {
+					"source": "29.0",
+					"parsedValue": 29
+				},
+				"maxDistance": 4768,
+				"maxDistanceWithPrecision": 4768.72021484375,
+				"distance": 4768.72021484375,
+				"averageSpeed": 3.240999937057495,
+				"maxSpeed": 3.881999969482422,
+				"elevationLoss": {
+					"source": "27.0",
+					"parsedValue": 27
+				},
+				"avgStepFrequency": 158.046875,
+				"avgStepLength": 1.2305999755859376,
+				"verticalRatio": 8.529999732971191,
+				"verticalOscillation": 10.5,
+				"avgGroundContactTime": {
+					"source": "277.0",
+					"parsedValue": 277
+				}
+			}
+		],
+		"hasSplits": true,
+		"hasIntensityIntervals": false,
+		"isManualActivity": false,
+		"avgGradeAdjustedSpeed": 3.253999948501587,
+		"differenceBodyBattery": -5,
+		"hasHeatMap": false,
+		"fastestSplit_1000": 301.9939880371094,
+		"fastestSplit_1609": 490.4490051269531,
+		"hrTimeInZone_1": 19.999,
+		"hrTimeInZone_2": 23.001,
+		"hrTimeInZone_3": 345.997,
+		"hrTimeInZone_4": 902.972,
+		"hrTimeInZone_5": 153.871,
+		"powerTimeInZone_1": 207.976,
+		"powerTimeInZone_2": 828.989,
+		"powerTimeInZone_3": 305.001,
+		"powerTimeInZone_4": 92.873,
+		"powerTimeInZone_5": 19.001,
+		"endTimeGMT": "2026-11-21 22:39:56",
+		"qualifyingDive": false,
+		"activityUUID": "cecb3ba2-816a-42e6-96b2-0f5979f20d06",
+		"pr": false,
+		"favorite": false,
+		"purposeful": false,
+		"parent": false,
+		"decoDive": false,
+		"manualActivity": false,
+		"autoCalcCalories": false,
+		"elevationCorrected": false,
+		"atpActivity": false
+	},
+	{
+		"activityId": 25167825793,
+		"activityName": "Jasper County - Sprint",
+		"startTimeLocal": "2026-11-20 05:22:00",
+		"startTimeGMT": "2026-11-20 11:22:00",
+		"activityType": {
+			"typeId": 1,
+			"typeKey": "running",
+			"parentTypeId": 17,
+			"isHidden": false,
+			"restricted": false,
+			"trimmable": true
+		},
+		"eventType": {
+			"typeId": 9,
+			"typeKey": "uncategorized",
+			"sortOrder": 10
+		},
+		"isFavorite": false,
+		"isPR": true,
+		"isAutoCalcCalories": false,
+		"isParent": false,
+		"distance": 10754.3095703125,
+		"duration": 2556.77294921875,
+		"elapsedDuration": {
+			"source": "2583.0",
+			"parsedValue": 2583
+		},
+		"movingDuration": 2553.372971057892,
+		"elevationGain": {
+			"source": "66.0",
+			"parsedValue": 66
+		},
+		"elevationLoss": {
+			"source": "97.0",
+			"parsedValue": 97
+		},
+		"averageSpeed": 4.205999851226807,
+		"maxSpeed": 7.31500005722046,
+		"startLatitude": 41.85508017428219,
+		"startLongitude": -92.95362828299403,
+		"hasPolyline": true,
+		"hasImages": false,
+		"ownerId": 83134634,
+		"ownerDisplayName": "8ee2fc52-fe2a-403a-9cc3-5113d520ab51",
+		"ownerFullName": "J Crain",
+		"ownerProfileImageUrlSmall": "https://s3.amazonaws.com/garmin-connect-prod/profile_images/49296e9c-0b78-4f95-8ba7-3b8d34eeb0c2-83134634.png",
+		"ownerProfileImageUrlMedium": "https://s3.amazonaws.com/garmin-connect-prod/profile_images/9436e55a-fce2-4a4f-9120-0db399d8af7f-83134634.png",
+		"ownerProfileImageUrlLarge": "https://s3.amazonaws.com/garmin-connect-prod/profile_images/6e981d00-5d23-4273-87f2-9c86bc6cc240-83134634.png",
+		"calories": {
+			"source": "488.0",
+			"parsedValue": 488
+		},
+		"bmrCalories": {
+			"source": "58.0",
+			"parsedValue": 58
+		},
+		"averageHR": {
+			"source": "135.0",
+			"parsedValue": 135
+		},
+		"maxHR": {
+			"source": "156.0",
+			"parsedValue": 156
+		},
+		"averageRunningCadenceInStepsPerMinute": 158.625,
+		"maxRunningCadenceInStepsPerMinute": {
+			"source": "202.0",
+			"parsedValue": 202
+		},
+		"steps": 6682,
+		"userRoles": [
+			"SCOPE_ATP_READ",
+			"SCOPE_COMMUNITY_COURSE_ADMIN_READ",
+			"SCOPE_GCX_KID_WRITE",
+			"SCOPE_CIQ_APPSTORE_SERVICES_CREATE",
+			"SCOPE_DT_ACTIVE_INTELLIGENCE_READ",
+			"SCOPE_COMMUNITY_COURSE_WRITE",
+			"SCOPE_GCX_KID_ADMIN_READ",
+			"SCOPE_CONNECT_WEB_TEMPLATE_RENDER",
+			"SCOPE_ACTIVITY_DETECTION_READ",
+			"SCOPE_OMT_SUBSCRIPTION_ADMIN_READ",
+			"SCOPE_DI_OAUTH_2_MANAGED_STATUS_ADMIN_WRITE",
+			"SCOPE_CONNECT_READ",
+			"SCOPE_GCX_PET_READ",
+			"SCOPE_GOLF_API_READ",
+			"SCOPE_DI_OAUTH_2_DEVICE_REVOCATION_WRITE",
+			"SCOPE_GCX_PET_WRITE",
+			"SCOPE_DI_OAUTH_2_CREATE_DI_USER",
+			"SCOPE_DIVE_API_WRITE",
+			"SCOPE_DIVE_API_READ",
+			"SCOPE_DI_OAUTH_2_CLIENT_READ",
+			"SCOPE_CONNECT_WRITE",
+			"SCOPE_CONNECT_MCT_DAILY_LOG_READ",
+			"SCOPE_CONNECT_API_CREATE_UPDATE_USER",
+			"SCOPE_MESSAGE_GENERATION_READ",
+			"SCOPE_DI_OAUTH_2_CLIENT_REVOCATION_ADMIN",
+			"SCOPE_GCS_RACEINSIGHTS_ADMIN_READ",
+			"SCOPE_GCX_PET_ADMIN_READ",
+			"SCOPE_CONNECT_NON_SOCIAL_SHARED_READ",
+			"SCOPE_DI_OAUTH_2_PRERELEASE_PERMISSIONS_ADMIN_WRITE",
+			"SCOPE_DI_OAUTH_2_TOKEN_ADMIN",
+			"SCOPE_ATP_WRITE",
+			"SCOPE_GCX_KID_READ",
+			"ROLE_CONNECTUSER",
+			"ROLE_FITNESS_USER",
+			"ROLE_WELLNESS_USER",
+			"ROLE_GARMIN_USER",
+			"ROLE_GCW_USER"
+		],
+		"privacy": {
+			"typeId": 1,
+			"typeKey": "public"
+		},
+		"userPro": false,
+		"hasVideo": false,
+		"isPurposeful": false,
+		"timeZoneId": 152,
+		"beginTimestamp": 1795173720000,
+		"sportTypeId": 1,
+		"avgPower": {
+			"source": "305.0",
+			"parsedValue": 305
+		},
+		"maxPower": {
+			"source": "672.0",
+			"parsedValue": 672
+		},
+		"aerobicTrainingEffect": 3.299999952316284,
+		"anaerobicTrainingEffect": 2.5,
+		"normPower": {
+			"source": "314.0",
+			"parsedValue": 314
+		},
+		"avgVerticalOscillation": 9.95999984741211,
+		"avgGroundContactTime": 283.29998779296875,
+		"avgStrideLength": 113.7,
+		"vO2MaxValue": {
+			"source": "52.0",
+			"parsedValue": 52
+		},
+		"avgVerticalRatio": 8.859999656677246,
+		"workoutId": 3501410654,
+		"deviceId": 3501410654,
+		"minElevation": 230.60000610351562,
+		"maxElevation": 286.20001220703125,
+		"avgElevation": 253.54554014250706,
+		"maxDoubleCadence": {
+			"source": "202.0",
+			"parsedValue": 202
+		},
+		"isElevationCorrected": false,
+		"isDecoDive": false,
+		"summarizedDiveInfo": {
+			"summarizedDiveGases": []
+		},
+		"maxVerticalSpeed": 0.40002441406250006,
+		"manufacturer": "GARMIN",
+		"locationName": "Jasper County",
+		"lapCount": 18,
+		"endLatitude": 41.607280941680074,
+		"endLongitude": -93.7150090187788,
+		"isAtpActivity": false,
+		"waterEstimated": {
+			"source": "685.0",
+			"parsedValue": 685
+		},
+		"trainingEffectLabel": "SPEED",
+		"activityTrainingLoad": 141.93524169921875,
+		"minActivityLapDuration": 5.875999927520752,
+		"aerobicTrainingEffectMessage": "IMPROVING_AEROBIC_BASE_8",
+		"anaerobicTrainingEffectMessage": "MAINTAINING_FAST_FORCE_PRODUCTION_6",
+		"splitSummaries": [
+			{
+				"noOfSplits": 5,
+				"totalAscent": {
+					"source": "14.0",
+					"parsedValue": 14
+				},
+				"duration": {
+					"source": "900.0",
+					"parsedValue": 900
+				},
+				"splitType": "INTERVAL_REST",
+				"maxElevationGain": {
+					"source": "9.0",
+					"parsedValue": 9
+				},
+				"averageElevationGain": {
+					"source": "3.0",
+					"parsedValue": 3
+				},
+				"maxDistance": 547,
+				"maxDistanceWithPrecision": 547.8699951171875,
+				"distance": 2674.97998046875,
+				"averageSpeed": 2.9719998836517334,
+				"maxSpeed": 6.736999988555908,
+				"elevationLoss": {
+					"source": "46.0",
+					"parsedValue": 46
+				},
+				"avgStepFrequency": 158.625,
+				"avgStepLength": 1.1400999755859376,
+				"verticalRatio": 8.850000381469727,
+				"verticalOscillation": 9.930000305175781,
+				"avgGroundContactTime": {
+					"source": "283.0",
+					"parsedValue": 283
+				}
+			},
+			{
+				"noOfSplits": 1,
+				"totalAscent": {
+					"source": "13.0",
+					"parsedValue": 13
+				},
+				"duration": 696.760986328125,
+				"splitType": "INTERVAL_COOLDOWN",
+				"maxElevationGain": {
+					"source": "13.0",
+					"parsedValue": 13
+				},
+				"averageElevationGain": {
+					"source": "13.0",
+					"parsedValue": 13
+				},
+				"maxDistance": 2087,
+				"maxDistanceWithPrecision": 2087.199951171875,
+				"distance": 2087.199951171875,
+				"averageSpeed": 2.996000051498413,
+				"maxSpeed": 6.47599983215332,
+				"elevationLoss": {
+					"source": "14.0",
+					"parsedValue": 14
+				},
+				"avgStepFrequency": 158.90625,
+				"avgStepLength": 1.1205999755859375,
+				"verticalRatio": 8.90999984741211,
+				"verticalOscillation": 9.940000152587892,
+				"avgGroundContactTime": {
+					"source": "284.0",
+					"parsedValue": 284
+				}
+			},
+			{
+				"noOfSplits": 1,
+				"totalAscent": {
+					"source": "0.0",
+					"parsedValue": 0
+				},
+				"duration": 1.6729999780654907,
+				"splitType": "RWD_STAND",
+				"maxElevationGain": {
+					"source": "0.0",
+					"parsedValue": 0
+				},
+				"averageElevationGain": {
+					"source": "0.0",
+					"parsedValue": 0
+				},
+				"maxDistance": 5,
+				"maxDistanceWithPrecision": 5.440000057220459,
+				"distance": 5.440000057220459,
+				"averageSpeed": 3.252000093460083,
+				"maxSpeed": {
+					"source": "0.0",
+					"parsedValue": 0
+				},
+				"elevationLoss": {
+					"source": "0.0",
+					"parsedValue": 0
+				},
+				"avgStepFrequency": 47.5
+			},
+			{
+				"noOfSplits": 1,
+				"totalAscent": {
+					"source": "39.0",
+					"parsedValue": 39
+				},
+				"duration": {
+					"source": "900.0",
+					"parsedValue": 900
+				},
+				"splitType": "INTERVAL_WARMUP",
+				"maxElevationGain": {
+					"source": "39.0",
+					"parsedValue": 39
+				},
+				"averageElevationGain": {
+					"source": "39.0",
+					"parsedValue": 39
+				},
+				"maxDistance": 71631,
+				"maxDistanceWithPrecision": 71631.203125,
+				"distance": 71631.203125,
+				"averageSpeed": 79.58999633789062,
+				"maxSpeed": 3.4149999618530273,
+				"elevationLoss": {
+					"source": "31.0",
+					"parsedValue": 31
+				},
+				"avgStepFrequency": 157.046875,
+				"avgStepLength": 1.115699951171875,
+				"verticalRatio": 8.989999771118164,
+				"verticalOscillation": 10.00999984741211,
+				"avgGroundContactTime": 286.8999938964844
+			},
+			{
+				"noOfSplits": 1,
+				"totalAscent": {
+					"source": "0.0",
+					"parsedValue": 0
+				},
+				"duration": {
+					"source": "2.0",
+					"parsedValue": 2
+				},
+				"splitType": "RWD_WALK",
+				"maxElevationGain": {
+					"source": "0.0",
+					"parsedValue": 0
+				},
+				"averageElevationGain": {
+					"source": "0.0",
+					"parsedValue": 0
+				},
+				"maxDistance": 3,
+				"maxDistanceWithPrecision": 3.9800000190734863,
+				"distance": 3.9800000190734863,
+				"averageSpeed": 1.9900000095367432,
+				"maxSpeed": 2.1089999675750732,
+				"elevationLoss": {
+					"source": "0.0",
+					"parsedValue": 0
+				},
+				"avgStepFrequency": {
+					"source": "124.0",
+					"parsedValue": 124
+				},
+				"avgStepLength": 1.069,
+				"verticalRatio": 7.639999866485596,
+				"verticalOscillation": 7.480000305175782,
+				"avgGroundContactTime": {
+					"source": "313.0",
+					"parsedValue": 313
+				}
+			},
+			{
+				"noOfSplits": 2,
+				"totalAscent": {
+					"source": "66.0",
+					"parsedValue": 66
+				},
+				"duration": 2553.080078125,
+				"splitType": "RWD_RUN",
+				"maxElevationGain": {
+					"source": "33.0",
+					"parsedValue": 33
+				},
+				"averageElevationGain": {
+					"source": "33.0",
+					"parsedValue": 33
+				},
+				"maxDistance": 71313,
+				"maxDistanceWithPrecision": 71313.609375,
+				"distance": 76727.8203125,
+				"averageSpeed": 30.05299949645996,
+				"maxSpeed": 7.315000057220459,
+				"elevationLoss": {
+					"source": "97.0",
+					"parsedValue": 97
+				},
+				"avgStepFrequency": 158.734375,
+				"avgStepLength": 1.137,
+				"verticalRatio": 8.859999656677246,
+				"verticalOscillation": 9.95999984741211,
+				"avgGroundContactTime": 283.29998779296875
+			},
+			{
+				"noOfSplits": 6,
+				"totalAscent": {
+					"source": "0.0",
+					"parsedValue": 0
+				},
+				"duration": {
+					"source": "60.0",
+					"parsedValue": 60
+				},
+				"splitType": "INTERVAL_ACTIVE",
+				"maxElevationGain": {
+					"source": "0.0",
+					"parsedValue": 0
+				},
+				"averageElevationGain": {
+					"source": "0.0",
+					"parsedValue": 0
+				},
+				"maxDistance": 64,
+				"maxDistanceWithPrecision": 64.08999633789062,
+				"distance": 343.9200134277344,
+				"averageSpeed": 5.73199987411499,
+				"maxSpeed": 7.315000057220459,
+				"elevationLoss": {
+					"source": "6.0",
+					"parsedValue": 6
+				},
+				"avgStepFrequency": 179.515625,
+				"avgStepLength": 1.6079000244140627,
+				"verticalRatio": 6.360000133514404,
+				"verticalOscillation": 9.680000305175781,
+				"avgGroundContactTime": 224.1999969482422
+			}
+		],
+		"hasSplits": true,
+		"hasIntensityIntervals": true,
+		"isManualActivity": false,
+		"avgGradeAdjustedSpeed": 3.0199999809265137,
+		"differenceBodyBattery": -11,
+		"hasHeatMap": false,
+		"fastestSplit_1000": 0.33000001311302185,
+		"fastestSplit_1609": 0.5320000052452087,
+		"fastestSplit_5000": 674.6619873046875,
+		"fastestSplit_10000": 2328.512939453125,
+		"hrTimeInZone_1": 15.999,
+		"hrTimeInZone_2": 739.499,
+		"hrTimeInZone_3": 1490.63,
+		"hrTimeInZone_4": 289.656,
+		"hrTimeInZone_5": {
+			"source": "0.0",
+			"parsedValue": 0
+		},
+		"powerTimeInZone_1": 571.73,
+		"powerTimeInZone_2": 992.462,
+		"powerTimeInZone_3": 462.278,
+		"powerTimeInZone_4": 309.768,
+		"powerTimeInZone_5": 186.246,
+		"endTimeGMT": "2026-11-20 12:05:03",
+		"qualifyingDive": false,
+		"activityUUID": "12035923-0aa9-44e9-a094-e8bc3e851df9",
+		"pr": true,
+		"favorite": false,
+		"purposeful": false,
+		"parent": false,
+		"decoDive": false,
+		"manualActivity": false,
+		"autoCalcCalories": false,
+		"elevationCorrected": false,
+		"atpActivity": false
+	},
+	{
+		"activityId": 25167825090,
+		"activityName": "Windsor Heights - Base",
+		"startTimeLocal": "2026-11-19 05:19:02",
+		"startTimeGMT": "2026-11-19 11:19:02",
+		"activityType": {
+			"typeId": 1,
+			"typeKey": "running",
+			"parentTypeId": 17,
+			"isHidden": false,
+			"restricted": false,
+			"trimmable": true
+		},
+		"eventType": {
+			"typeId": 9,
+			"typeKey": "uncategorized",
+			"sortOrder": 10
+		},
+		"isFavorite": false,
+		"isPR": false,
+		"isAutoCalcCalories": false,
+		"isParent": false,
+		"distance": 5306.1201171875,
+		"duration": 1802.68994140625,
+		"elapsedDuration": 1802.68994140625,
+		"movingDuration": 1801.4539794921875,
+		"elevationGain": {
+			"source": "89.0",
+			"parsedValue": 89
+		},
+		"elevationLoss": {
+			"source": "83.0",
+			"parsedValue": 83
+		},
+		"averageSpeed": 2.9430000782012935,
+		"maxSpeed": 3.7699999809265137,
+		"startLatitude": 41.60703954286873,
+		"startLongitude": -93.71441256254911,
+		"hasPolyline": true,
+		"hasImages": false,
+		"ownerId": 83134634,
+		"ownerDisplayName": "8ee2fc52-fe2a-403a-9cc3-5113d520ab51",
+		"ownerFullName": "J Crain",
+		"ownerProfileImageUrlSmall": "https://s3.amazonaws.com/garmin-connect-prod/profile_images/49296e9c-0b78-4f95-8ba7-3b8d34eeb0c2-83134634.png",
+		"ownerProfileImageUrlMedium": "https://s3.amazonaws.com/garmin-connect-prod/profile_images/9436e55a-fce2-4a4f-9120-0db399d8af7f-83134634.png",
+		"ownerProfileImageUrlLarge": "https://s3.amazonaws.com/garmin-connect-prod/profile_images/6e981d00-5d23-4273-87f2-9c86bc6cc240-83134634.png",
+		"calories": {
+			"source": "327.0",
+			"parsedValue": 327
+		},
+		"bmrCalories": {
+			"source": "41.0",
+			"parsedValue": 41
+		},
+		"averageHR": {
+			"source": "129.0",
+			"parsedValue": 129
+		},
+		"maxHR": {
+			"source": "151.0",
+			"parsedValue": 151
+		},
+		"averageRunningCadenceInStepsPerMinute": 157.109375,
+		"maxRunningCadenceInStepsPerMinute": {
+			"source": "167.0",
+			"parsedValue": 167
+		},
+		"steps": 4710,
+		"userRoles": [
+			"SCOPE_ATP_READ",
+			"SCOPE_COMMUNITY_COURSE_ADMIN_READ",
+			"SCOPE_GCX_KID_WRITE",
+			"SCOPE_CIQ_APPSTORE_SERVICES_CREATE",
+			"SCOPE_DT_ACTIVE_INTELLIGENCE_READ",
+			"SCOPE_COMMUNITY_COURSE_WRITE",
+			"SCOPE_GCX_KID_ADMIN_READ",
+			"SCOPE_CONNECT_WEB_TEMPLATE_RENDER",
+			"SCOPE_ACTIVITY_DETECTION_READ",
+			"SCOPE_OMT_SUBSCRIPTION_ADMIN_READ",
+			"SCOPE_DI_OAUTH_2_MANAGED_STATUS_ADMIN_WRITE",
+			"SCOPE_CONNECT_READ",
+			"SCOPE_GCX_PET_READ",
+			"SCOPE_GOLF_API_READ",
+			"SCOPE_DI_OAUTH_2_DEVICE_REVOCATION_WRITE",
+			"SCOPE_GCX_PET_WRITE",
+			"SCOPE_DI_OAUTH_2_CREATE_DI_USER",
+			"SCOPE_DIVE_API_WRITE",
+			"SCOPE_DIVE_API_READ",
+			"SCOPE_DI_OAUTH_2_CLIENT_READ",
+			"SCOPE_CONNECT_WRITE",
+			"SCOPE_CONNECT_MCT_DAILY_LOG_READ",
+			"SCOPE_CONNECT_API_CREATE_UPDATE_USER",
+			"SCOPE_MESSAGE_GENERATION_READ",
+			"SCOPE_DI_OAUTH_2_CLIENT_REVOCATION_ADMIN",
+			"SCOPE_GCS_RACEINSIGHTS_ADMIN_READ",
+			"SCOPE_GCX_PET_ADMIN_READ",
+			"SCOPE_CONNECT_NON_SOCIAL_SHARED_READ",
+			"SCOPE_DI_OAUTH_2_PRERELEASE_PERMISSIONS_ADMIN_WRITE",
+			"SCOPE_DI_OAUTH_2_TOKEN_ADMIN",
+			"SCOPE_ATP_WRITE",
+			"SCOPE_GCX_KID_READ",
+			"ROLE_CONNECTUSER",
+			"ROLE_FITNESS_USER",
+			"ROLE_WELLNESS_USER",
+			"ROLE_GARMIN_USER",
+			"ROLE_GCW_USER"
+		],
+		"privacy": {
+			"typeId": 1,
+			"typeKey": "public"
+		},
+		"userPro": false,
+		"hasVideo": false,
+		"isPurposeful": false,
+		"timeZoneId": 152,
+		"beginTimestamp": 1795087142000,
+		"sportTypeId": 1,
+		"avgPower": {
+			"source": "308.0",
+			"parsedValue": 308
+		},
+		"maxPower": {
+			"source": "476.0",
+			"parsedValue": 476
+		},
+		"aerobicTrainingEffect": 2.799999952316284,
+		"anaerobicTrainingEffect": {
+			"source": "0.0",
+			"parsedValue": 0
+		},
+		"normPower": {
+			"source": "323.0",
+			"parsedValue": 323
+		},
+		"avgVerticalOscillation": 10.030000305175783,
+		"avgGroundContactTime": 286.3999938964844,
+		"avgStrideLength": 111.8199951171875,
+		"vO2MaxValue": {
+			"source": "52.0",
+			"parsedValue": 52
+		},
+		"avgVerticalRatio": 8.970000267028809,
+		"workoutId": 3501410654,
+		"deviceId": 3501410654,
+		"minElevation": 261.20001220703125,
+		"maxElevation": {
+			"source": "314.0",
+			"parsedValue": 314
+		},
+		"avgElevation": 284.93987844152974,
+		"maxDoubleCadence": {
+			"source": "167.0",
+			"parsedValue": 167
+		},
+		"isElevationCorrected": false,
+		"isDecoDive": false,
+		"summarizedDiveInfo": {
+			"summarizedDiveGases": []
+		},
+		"maxVerticalSpeed": 0.40002441406250006,
+		"manufacturer": "GARMIN",
+		"locationName": "Windsor Heights",
+		"lapCount": 5,
+		"endLatitude": 41.60714389756322,
+		"endLongitude": -93.71540020219982,
+		"isAtpActivity": false,
+		"waterEstimated": {
+			"source": "445.0",
+			"parsedValue": 445
+		},
+		"trainingEffectLabel": "AEROBIC_BASE",
+		"activityTrainingLoad": 60.566162109375,
+		"minActivityLapDuration": 2.690000057220459,
+		"aerobicTrainingEffectMessage": "MAINTAINING_AEROBIC_FITNESS_1",
+		"anaerobicTrainingEffectMessage": "NO_ANAEROBIC_BENEFIT_0",
+		"splitSummaries": [
+			{
+				"noOfSplits": 1,
+				"totalAscent": {
+					"source": "89.0",
+					"parsedValue": 89
+				},
+				"duration": 1802.68994140625,
+				"splitType": "INTERVAL_ACTIVE",
+				"maxElevationGain": {
+					"source": "89.0",
+					"parsedValue": 89
+				},
+				"averageElevationGain": {
+					"source": "89.0",
+					"parsedValue": 89
+				},
+				"maxDistance": 5306,
+				"maxDistanceWithPrecision": 5306.1201171875,
+				"distance": 5306.1201171875,
+				"averageSpeed": 2.943000078201294,
+				"maxSpeed": 3.7699999809265137,
+				"elevationLoss": {
+					"source": "83.0",
+					"parsedValue": 83
+				},
+				"avgStepFrequency": 157.109375,
+				"avgStepLength": 1.118199951171875,
+				"verticalRatio": 8.970000267028809,
+				"verticalOscillation": 10.030000305175783,
+				"avgGroundContactTime": 286.3999938964844
+			},
+			{
+				"noOfSplits": 1,
+				"totalAscent": {
+					"source": "89.0",
+					"parsedValue": 89
+				},
+				"duration": 1802.6729736328125,
+				"splitType": "RWD_RUN",
+				"maxElevationGain": {
+					"source": "89.0",
+					"parsedValue": 89
+				},
+				"averageElevationGain": {
+					"source": "89.0",
+					"parsedValue": 89
+				},
+				"maxDistance": 5306,
+				"maxDistanceWithPrecision": 5306.1201171875,
+				"distance": 5306.1201171875,
+				"averageSpeed": 2.943000078201294,
+				"maxSpeed": 3.7699999809265137,
+				"elevationLoss": {
+					"source": "83.0",
+					"parsedValue": 83
+				},
+				"avgStepFrequency": 157.109375,
+				"avgStepLength": 1.118199951171875,
+				"verticalRatio": 8.970000267028809,
+				"verticalOscillation": 10.030000305175783,
+				"avgGroundContactTime": 286.3999938964844
+			}
+		],
+		"hasSplits": true,
+		"hasIntensityIntervals": false,
+		"isManualActivity": false,
+		"avgGradeAdjustedSpeed": 3.00600004196167,
+		"differenceBodyBattery": -9,
+		"hasHeatMap": false,
+		"fastestSplit_1000": 324.84698486328125,
+		"fastestSplit_1609": 533.6270141601562,
+		"fastestSplit_5000": 1692.052001953125,
+		"hrTimeInZone_1": 16.999,
+		"hrTimeInZone_2": 818.987,
+		"hrTimeInZone_3": 866.062,
+		"hrTimeInZone_4": 43.989,
+		"hrTimeInZone_5": {
+			"source": "0.0",
+			"parsedValue": 0
+		},
+		"powerTimeInZone_1": 392.992,
+		"powerTimeInZone_2": 566.002,
+		"powerTimeInZone_3": 247.001,
+		"powerTimeInZone_4": 352.043,
+		"powerTimeInZone_5": 190.001,
+		"endTimeGMT": "2026-11-19 11:49:04",
+		"qualifyingDive": false,
+		"activityUUID": "8fc07423-6747-40ab-a6dc-5a9944aa1f64",
+		"pr": false,
+		"favorite": false,
+		"purposeful": false,
+		"parent": false,
+		"decoDive": false,
+		"manualActivity": false,
+		"autoCalcCalories": false,
+		"elevationCorrected": false,
+		"atpActivity": false
+	},
+	{
+		"activityId": 25167824558,
+		"activityName": "Windsor Heights - Threshold",
+		"startTimeLocal": "2026-11-18 05:41:49",
+		"startTimeGMT": "2026-11-18 11:41:49",
+		"activityType": {
+			"typeId": 1,
+			"typeKey": "running",
+			"parentTypeId": 17,
+			"isHidden": false,
+			"restricted": false,
+			"trimmable": true
+		},
+		"eventType": {
+			"typeId": 9,
+			"typeKey": "uncategorized",
+			"sortOrder": 10
+		},
+		"isFavorite": false,
+		"isPR": false,
+		"isAutoCalcCalories": false,
+		"isParent": false,
+		"distance": 7337.72998046875,
+		"duration": 2282.324951171875,
+		"elapsedDuration": 2291.56396484375,
+		"movingDuration": 2271.718999862671,
+		"elevationGain": {
+			"source": "99.0",
+			"parsedValue": 99
+		},
+		"elevationLoss": {
+			"source": "104.0",
+			"parsedValue": 104
+		},
+		"averageSpeed": 3.214999914169312,
+		"maxSpeed": 4.078000068664551,
+		"startLatitude": 41.60726660862565,
+		"startLongitude": -93.71342525817454,
+		"hasPolyline": true,
+		"hasImages": false,
+		"ownerId": 83134634,
+		"ownerDisplayName": "8ee2fc52-fe2a-403a-9cc3-5113d520ab51",
+		"ownerFullName": "J Crain",
+		"ownerProfileImageUrlSmall": "https://s3.amazonaws.com/garmin-connect-prod/profile_images/49296e9c-0b78-4f95-8ba7-3b8d34eeb0c2-83134634.png",
+		"ownerProfileImageUrlMedium": "https://s3.amazonaws.com/garmin-connect-prod/profile_images/9436e55a-fce2-4a4f-9120-0db399d8af7f-83134634.png",
+		"ownerProfileImageUrlLarge": "https://s3.amazonaws.com/garmin-connect-prod/profile_images/6e981d00-5d23-4273-87f2-9c86bc6cc240-83134634.png",
+		"calories": {
+			"source": "462.0",
+			"parsedValue": 462
+		},
+		"bmrCalories": {
+			"source": "51.0",
+			"parsedValue": 51
+		},
+		"averageHR": {
+			"source": "144.0",
+			"parsedValue": 144
+		},
+		"maxHR": {
+			"source": "170.0",
+			"parsedValue": 170
+		},
+		"averageRunningCadenceInStepsPerMinute": 159.390625,
+		"maxRunningCadenceInStepsPerMinute": {
+			"source": "172.0",
+			"parsedValue": 172
+		},
+		"steps": 6060,
+		"userRoles": [
+			"SCOPE_ATP_READ",
+			"SCOPE_COMMUNITY_COURSE_ADMIN_READ",
+			"SCOPE_GCX_KID_WRITE",
+			"SCOPE_CIQ_APPSTORE_SERVICES_CREATE",
+			"SCOPE_DT_ACTIVE_INTELLIGENCE_READ",
+			"SCOPE_COMMUNITY_COURSE_WRITE",
+			"SCOPE_GCX_KID_ADMIN_READ",
+			"SCOPE_CONNECT_WEB_TEMPLATE_RENDER",
+			"SCOPE_ACTIVITY_DETECTION_READ",
+			"SCOPE_OMT_SUBSCRIPTION_ADMIN_READ",
+			"SCOPE_DI_OAUTH_2_MANAGED_STATUS_ADMIN_WRITE",
+			"SCOPE_CONNECT_READ",
+			"SCOPE_GCX_PET_READ",
+			"SCOPE_GOLF_API_READ",
+			"SCOPE_DI_OAUTH_2_DEVICE_REVOCATION_WRITE",
+			"SCOPE_GCX_PET_WRITE",
+			"SCOPE_DI_OAUTH_2_CREATE_DI_USER",
+			"SCOPE_DIVE_API_WRITE",
+			"SCOPE_DIVE_API_READ",
+			"SCOPE_DI_OAUTH_2_CLIENT_READ",
+			"SCOPE_CONNECT_WRITE",
+			"SCOPE_CONNECT_MCT_DAILY_LOG_READ",
+			"SCOPE_CONNECT_API_CREATE_UPDATE_USER",
+			"SCOPE_MESSAGE_GENERATION_READ",
+			"SCOPE_DI_OAUTH_2_CLIENT_REVOCATION_ADMIN",
+			"SCOPE_GCS_RACEINSIGHTS_ADMIN_READ",
+			"SCOPE_GCX_PET_ADMIN_READ",
+			"SCOPE_CONNECT_NON_SOCIAL_SHARED_READ",
+			"SCOPE_DI_OAUTH_2_PRERELEASE_PERMISSIONS_ADMIN_WRITE",
+			"SCOPE_DI_OAUTH_2_TOKEN_ADMIN",
+			"SCOPE_ATP_WRITE",
+			"SCOPE_GCX_KID_READ",
+			"ROLE_CONNECTUSER",
+			"ROLE_FITNESS_USER",
+			"ROLE_WELLNESS_USER",
+			"ROLE_GARMIN_USER",
+			"ROLE_GCW_USER"
+		],
+		"privacy": {
+			"typeId": 1,
+			"typeKey": "public"
+		},
+		"userPro": false,
+		"hasVideo": false,
+		"isPurposeful": false,
+		"timeZoneId": 152,
+		"beginTimestamp": 1795002109000,
+		"sportTypeId": 1,
+		"avgPower": {
+			"source": "329.0",
+			"parsedValue": 329
+		},
+		"maxPower": {
+			"source": "544.0",
+			"parsedValue": 544
+		},
+		"aerobicTrainingEffect": 3.5999999046325684,
+		"anaerobicTrainingEffect": {
+			"source": "0.0",
+			"parsedValue": 0
+		},
+		"normPower": {
+			"source": "343.0",
+			"parsedValue": 343
+		},
+		"avgVerticalOscillation": 10.25,
+		"avgGroundContactTime": 274.29998779296875,
+		"avgStrideLength": {
+			"source": "121.0",
+			"parsedValue": 121
+		},
+		"vO2MaxValue": {
+			"source": "52.0",
+			"parsedValue": 52
+		},
+		"avgVerticalRatio": 8.520000457763672,
+		"workoutId": 3501410654,
+		"deviceId": 3501410654,
+		"minElevation": 244.60000610351562,
+		"maxElevation": 303.79998779296875,
+		"avgElevation": 265.0699957213901,
+		"maxDoubleCadence": {
+			"source": "172.0",
+			"parsedValue": 172
+		},
+		"isElevationCorrected": false,
+		"isDecoDive": false,
+		"summarizedDiveInfo": {
+			"summarizedDiveGases": []
+		},
+		"maxVerticalSpeed": 0.8000030517578125,
+		"manufacturer": "GARMIN",
+		"locationName": "Windsor Heights",
+		"lapCount": 8,
+		"endLatitude": 41.60716594196856,
+		"endLongitude": -93.71446528472006,
+		"isAtpActivity": false,
+		"waterEstimated": {
+			"source": "625.0",
+			"parsedValue": 625
+		},
+		"trainingEffectLabel": "TEMPO",
+		"activityTrainingLoad": 126.83251953125,
+		"minActivityLapDuration": 2.325000047683716,
+		"aerobicTrainingEffectMessage": "IMPACTING_TEMPO_22",
+		"anaerobicTrainingEffectMessage": "NO_ANAEROBIC_BENEFIT_0",
+		"splitSummaries": [
+			{
+				"noOfSplits": 1,
+				"totalAscent": {
+					"source": "22.0",
+					"parsedValue": 22
+				},
+				"duration": 602.31298828125,
+				"splitType": "INTERVAL_COOLDOWN",
+				"maxElevationGain": {
+					"source": "22.0",
+					"parsedValue": 22
+				},
+				"averageElevationGain": {
+					"source": "22.0",
+					"parsedValue": 22
+				},
+				"maxDistance": 1738,
+				"maxDistanceWithPrecision": 1738.1800537109375,
+				"distance": 1738.1800537109375,
+				"averageSpeed": 2.885999917984009,
+				"maxSpeed": 3.6019999980926514,
+				"elevationLoss": {
+					"source": "14.0",
+					"parsedValue": 14
+				},
+				"avgStepFrequency": 158.140625,
+				"avgStepLength": 1.103699951171875,
+				"verticalRatio": 8.989999771118164,
+				"verticalOscillation": 9.91999969482422,
+				"avgGroundContactTime": 285.79998779296875
+			},
+			{
+				"noOfSplits": 1,
+				"totalAscent": {
+					"source": "32.0",
+					"parsedValue": 32
+				},
+				"duration": {
+					"source": "1080.0",
+					"parsedValue": 1080
+				},
+				"splitType": "INTERVAL_ACTIVE",
+				"maxElevationGain": {
+					"source": "32.0",
+					"parsedValue": 32
+				},
+				"averageElevationGain": {
+					"source": "32.0",
+					"parsedValue": 32
+				},
+				"maxDistance": 3904,
+				"maxDistanceWithPrecision": 3904.2099609375,
+				"distance": 3904.2099609375,
+				"averageSpeed": 3.615000009536743,
+				"maxSpeed": 4.078000068664551,
+				"elevationLoss": {
+					"source": "63.0",
+					"parsedValue": 63
+				},
+				"avgStepFrequency": 162.875,
+				"avgStepLength": 1.328800048828125,
+				"verticalRatio": 7.960000038146973,
+				"verticalOscillation": 10.580000305175782,
+				"avgGroundContactTime": 260.20001220703125
+			},
+			{
+				"noOfSplits": 1,
+				"totalAscent": {
+					"source": "0.0",
+					"parsedValue": 0
+				},
+				"duration": {
+					"source": "2.0",
+					"parsedValue": 2
+				},
+				"splitType": "RWD_WALK",
+				"maxElevationGain": {
+					"source": "0.0",
+					"parsedValue": 0
+				},
+				"averageElevationGain": {
+					"source": "0.0",
+					"parsedValue": 0
+				},
+				"maxDistance": 5,
+				"maxDistanceWithPrecision": 5.309999942779541,
+				"distance": 5.309999942779541,
+				"averageSpeed": 2.6549999713897705,
+				"maxSpeed": 2.127000093460083,
+				"elevationLoss": {
+					"source": "0.0",
+					"parsedValue": 0
+				},
+				"avgStepFrequency": {
+					"source": "0.0",
+					"parsedValue": 0
+				}
+			},
+			{
+				"noOfSplits": 1,
+				"totalAscent": {
+					"source": "0.0",
+					"parsedValue": 0
+				},
+				"duration": {
+					"source": "2.0",
+					"parsedValue": 2
+				},
+				"splitType": "RWD_STAND",
+				"maxElevationGain": {
+					"source": "0.0",
+					"parsedValue": 0
+				},
+				"averageElevationGain": {
+					"source": "0.0",
+					"parsedValue": 0
+				},
+				"maxDistance": 4,
+				"maxDistanceWithPrecision": 4.880000114440918,
+				"distance": 4.880000114440918,
+				"averageSpeed": 2.440000057220459,
+				"maxSpeed": 1.1480000019073486,
+				"elevationLoss": {
+					"source": "0.0",
+					"parsedValue": 0
+				},
+				"avgStepFrequency": {
+					"source": "0.0",
+					"parsedValue": 0
+				}
+			},
+			{
+				"noOfSplits": 2,
+				"totalAscent": {
+					"source": "99.0",
+					"parsedValue": 99
+				},
+				"duration": 2278.298095703125,
+				"splitType": "RWD_RUN",
+				"maxElevationGain": {
+					"source": "89.0",
+					"parsedValue": 89
+				},
+				"averageElevationGain": {
+					"source": "49.0",
+					"parsedValue": 49
+				},
+				"maxDistance": 7223,
+				"maxDistanceWithPrecision": 7223.5400390625,
+				"distance": 7327.5400390625,
+				"averageSpeed": 3.2160000801086426,
+				"maxSpeed": 4.078000068664551,
+				"elevationLoss": {
+					"source": "104.0",
+					"parsedValue": 104
+				},
+				"avgStepFrequency": 159.671875,
+				"avgStepLength": 1.21,
+				"verticalRatio": 8.520000457763672,
+				"verticalOscillation": 10.25,
+				"avgGroundContactTime": 274.29998779296875
+			},
+			{
+				"noOfSplits": 1,
+				"totalAscent": {
+					"source": "44.0",
+					"parsedValue": 44
+				},
+				"duration": {
+					"source": "600.0",
+					"parsedValue": 600
+				},
+				"splitType": "INTERVAL_WARMUP",
+				"maxElevationGain": {
+					"source": "44.0",
+					"parsedValue": 44
+				},
+				"averageElevationGain": {
+					"source": "44.0",
+					"parsedValue": 44
+				},
+				"maxDistance": 1695,
+				"maxDistanceWithPrecision": 1695.3399658203125,
+				"distance": 1695.3399658203125,
+				"averageSpeed": 2.8259999752044678,
+				"maxSpeed": 3.490000009536743,
+				"elevationLoss": {
+					"source": "27.0",
+					"parsedValue": 27
+				},
+				"avgStepFrequency": 154.390625,
+				"avgStepLength": 1.1005,
+				"verticalRatio": 9.0600004196167,
+				"verticalOscillation": 9.969999694824219,
+				"avgGroundContactTime": 288.5
+			}
+		],
+		"hasSplits": true,
+		"hasIntensityIntervals": true,
+		"isManualActivity": false,
+		"avgGradeAdjustedSpeed": 3.263000011444092,
+		"differenceBodyBattery": -13,
+		"hasHeatMap": false,
+		"fastestSplit_1000": 267.3710021972656,
+		"fastestSplit_1609": 436.5780029296875,
+		"fastestSplit_5000": 1449.8260498046875,
+		"hrTimeInZone_1": 23.118,
+		"hrTimeInZone_2": 321.621,
+		"hrTimeInZone_3": 943.973,
+		"hrTimeInZone_4": 862.424,
+		"hrTimeInZone_5": 107.001,
+		"powerTimeInZone_1": 272.433,
+		"powerTimeInZone_2": 455.984,
+		"powerTimeInZone_3": 407.976,
+		"powerTimeInZone_4": 669.99,
+		"powerTimeInZone_5": 434.111,
+		"endTimeGMT": "2026-11-18 12:20:00",
+		"qualifyingDive": false,
+		"activityUUID": "06d19783-2e91-4001-84ff-6b4080ad6126",
+		"pr": false,
+		"favorite": false,
+		"purposeful": false,
+		"parent": false,
+		"decoDive": false,
+		"manualActivity": false,
+		"autoCalcCalories": false,
+		"elevationCorrected": false,
+		"atpActivity": false
+	},
+	{
+		"activityId": 25167823185,
+		"activityName": "Windsor Heights - Base",
+		"startTimeLocal": "2026-11-15 05:11:27",
+		"startTimeGMT": "2026-11-15 11:11:27",
+		"activityType": {
+			"typeId": 1,
+			"typeKey": "running",
+			"parentTypeId": 17,
+			"isHidden": false,
+			"restricted": false,
+			"trimmable": true
+		},
+		"eventType": {
+			"typeId": 9,
+			"typeKey": "uncategorized",
+			"sortOrder": 10
+		},
+		"isFavorite": false,
+		"isPR": false,
+		"isAutoCalcCalories": false,
+		"isParent": false,
+		"distance": 9217.9404296875,
+		"duration": 3110.906005859375,
+		"elapsedDuration": 3132.9560546875,
+		"movingDuration": 3107.303985595703,
+		"elevationGain": {
+			"source": "160.0",
+			"parsedValue": 160
+		},
+		"elevationLoss": {
+			"source": "127.0",
+			"parsedValue": 127
+		},
+		"averageSpeed": 2.9630000591278076,
+		"maxSpeed": 3.619999885559082,
+		"startLatitude": 41.60048740915954,
+		"startLongitude": -93.71643704362214,
+		"hasPolyline": true,
+		"hasImages": false,
+		"ownerId": 83134634,
+		"ownerDisplayName": "8ee2fc52-fe2a-403a-9cc3-5113d520ab51",
+		"ownerFullName": "J Crain",
+		"ownerProfileImageUrlSmall": "https://s3.amazonaws.com/garmin-connect-prod/profile_images/49296e9c-0b78-4f95-8ba7-3b8d34eeb0c2-83134634.png",
+		"ownerProfileImageUrlMedium": "https://s3.amazonaws.com/garmin-connect-prod/profile_images/9436e55a-fce2-4a4f-9120-0db399d8af7f-83134634.png",
+		"ownerProfileImageUrlLarge": "https://s3.amazonaws.com/garmin-connect-prod/profile_images/6e981d00-5d23-4273-87f2-9c86bc6cc240-83134634.png",
+		"calories": {
+			"source": "578.0",
+			"parsedValue": 578
+		},
+		"bmrCalories": {
+			"source": "70.0",
+			"parsedValue": 70
+		},
+		"averageHR": {
+			"source": "136.0",
+			"parsedValue": 136
+		},
+		"maxHR": {
+			"source": "152.0",
+			"parsedValue": 152
+		},
+		"averageRunningCadenceInStepsPerMinute": 157.703125,
+		"maxRunningCadenceInStepsPerMinute": {
+			"source": "167.0",
+			"parsedValue": 167
+		},
+		"steps": 8178,
+		"userRoles": [
+			"SCOPE_ATP_READ",
+			"SCOPE_COMMUNITY_COURSE_ADMIN_READ",
+			"SCOPE_GCX_KID_WRITE",
+			"SCOPE_CIQ_APPSTORE_SERVICES_CREATE",
+			"SCOPE_DT_ACTIVE_INTELLIGENCE_READ",
+			"SCOPE_COMMUNITY_COURSE_WRITE",
+			"SCOPE_GCX_KID_ADMIN_READ",
+			"SCOPE_CONNECT_WEB_TEMPLATE_RENDER",
+			"SCOPE_ACTIVITY_DETECTION_READ",
+			"SCOPE_OMT_SUBSCRIPTION_ADMIN_READ",
+			"SCOPE_DI_OAUTH_2_MANAGED_STATUS_ADMIN_WRITE",
+			"SCOPE_CONNECT_READ",
+			"SCOPE_GCX_PET_READ",
+			"SCOPE_GOLF_API_READ",
+			"SCOPE_DI_OAUTH_2_DEVICE_REVOCATION_WRITE",
+			"SCOPE_GCX_PET_WRITE",
+			"SCOPE_DI_OAUTH_2_CREATE_DI_USER",
+			"SCOPE_DIVE_API_WRITE",
+			"SCOPE_DIVE_API_READ",
+			"SCOPE_DI_OAUTH_2_CLIENT_READ",
+			"SCOPE_CONNECT_WRITE",
+			"SCOPE_CONNECT_MCT_DAILY_LOG_READ",
+			"SCOPE_CONNECT_API_CREATE_UPDATE_USER",
+			"SCOPE_MESSAGE_GENERATION_READ",
+			"SCOPE_DI_OAUTH_2_CLIENT_REVOCATION_ADMIN",
+			"SCOPE_GCS_RACEINSIGHTS_ADMIN_READ",
+			"SCOPE_GCX_PET_ADMIN_READ",
+			"SCOPE_CONNECT_NON_SOCIAL_SHARED_READ",
+			"SCOPE_DI_OAUTH_2_PRERELEASE_PERMISSIONS_ADMIN_WRITE",
+			"SCOPE_DI_OAUTH_2_TOKEN_ADMIN",
+			"SCOPE_ATP_WRITE",
+			"SCOPE_GCX_KID_READ",
+			"ROLE_CONNECTUSER",
+			"ROLE_FITNESS_USER",
+			"ROLE_WELLNESS_USER",
+			"ROLE_GARMIN_USER",
+			"ROLE_GCW_USER"
+		],
+		"privacy": {
+			"typeId": 1,
+			"typeKey": "public"
+		},
+		"userPro": false,
+		"hasVideo": false,
+		"isPurposeful": false,
+		"timeZoneId": 152,
+		"beginTimestamp": 1794741087000,
+		"sportTypeId": 1,
+		"avgPower": {
+			"source": "303.0",
+			"parsedValue": 303
+		},
+		"maxPower": {
+			"source": "458.0",
+			"parsedValue": 458
+		},
+		"aerobicTrainingEffect": 3.299999952316284,
+		"anaerobicTrainingEffect": {
+			"source": "0.0",
+			"parsedValue": 0
+		},
+		"normPower": {
+			"source": "314.0",
+			"parsedValue": 314
+		},
+		"avgVerticalOscillation": 10.030000305175783,
+		"avgGroundContactTime": 284.20001220703125,
+		"avgStrideLength": 112.73000488281251,
+		"vO2MaxValue": {
+			"source": "52.0",
+			"parsedValue": 52
+		},
+		"avgVerticalRatio": 8.899999618530273,
+		"workoutId": 3501410654,
+		"deviceId": 3501410654,
+		"minElevation": 224.1999969482422,
+		"maxElevation": {
+			"source": "278.0",
+			"parsedValue": 278
+		},
+		"avgElevation": 252.7936352123137,
+		"maxDoubleCadence": {
+			"source": "167.0",
+			"parsedValue": 167
+		},
+		"isElevationCorrected": false,
+		"isDecoDive": false,
+		"summarizedDiveInfo": {
+			"summarizedDiveGases": []
+		},
+		"maxVerticalSpeed": 0.600006103515625,
+		"manufacturer": "GARMIN",
+		"locationName": "Windsor Heights",
+		"lapCount": 7,
+		"endLatitude": 41.60714104771614,
+		"endLongitude": -93.71443502604961,
+		"isAtpActivity": false,
+		"waterEstimated": {
+			"source": "714.0",
+			"parsedValue": 714
+		},
+		"trainingEffectLabel": "AEROBIC_BASE",
+		"activityTrainingLoad": 98.7796630859375,
+		"minActivityLapDuration": 50.90599822998047,
+		"aerobicTrainingEffectMessage": "IMPROVING_AEROBIC_BASE_8",
+		"anaerobicTrainingEffectMessage": "NO_ANAEROBIC_BENEFIT_0",
+		"splitSummaries": [
+			{
+				"noOfSplits": 2,
+				"duration": {
+					"source": "0.0",
+					"parsedValue": 0
+				},
+				"splitType": "RWD_STAND"
+			},
+			{
+				"noOfSplits": 1,
+				"totalAscent": {
+					"source": "160.0",
+					"parsedValue": 160
+				},
+				"duration": 3110.906005859375,
+				"splitType": "INTERVAL_ACTIVE",
+				"maxElevationGain": {
+					"source": "160.0",
+					"parsedValue": 160
+				},
+				"averageElevationGain": {
+					"source": "160.0",
+					"parsedValue": 160
+				},
+				"maxDistance": 9217,
+				"maxDistanceWithPrecision": 9217.9404296875,
+				"distance": 9217.9404296875,
+				"averageSpeed": 2.9630000591278076,
+				"maxSpeed": 3.619999885559082,
+				"elevationLoss": {
+					"source": "127.0",
+					"parsedValue": 127
+				},
+				"avgStepFrequency": 157.703125,
+				"avgStepLength": 1.127300048828125,
+				"verticalRatio": 8.899999618530273,
+				"verticalOscillation": 10.030000305175783,
+				"avgGroundContactTime": 284.20001220703125
+			},
+			{
+				"noOfSplits": 3,
+				"totalAscent": {
+					"source": "160.0",
+					"parsedValue": 160
+				},
+				"duration": 3108.02587890625,
+				"splitType": "RWD_RUN",
+				"maxElevationGain": {
+					"source": "101.0",
+					"parsedValue": 101
+				},
+				"averageElevationGain": {
+					"source": "80.0",
+					"parsedValue": 80
+				},
+				"maxDistance": 6278,
+				"maxDistanceWithPrecision": 6278.31982421875,
+				"distance": 9208.25,
+				"averageSpeed": 2.9630000591278076,
+				"maxSpeed": 3.619999885559082,
+				"elevationLoss": {
+					"source": "127.0",
+					"parsedValue": 127
+				},
+				"avgStepFrequency": 157.828125,
+				"avgStepLength": 1.127199951171875,
+				"verticalRatio": 8.899999618530273,
+				"verticalOscillation": 10.030000305175783,
+				"avgGroundContactTime": 284.20001220703125
+			},
+			{
+				"noOfSplits": 3,
+				"totalAscent": {
+					"source": "0.0",
+					"parsedValue": 0
+				},
+				"duration": 2.861999988555908,
+				"splitType": "RWD_WALK",
+				"maxElevationGain": {
+					"source": "0.0",
+					"parsedValue": 0
+				},
+				"averageElevationGain": {
+					"source": "0.0",
+					"parsedValue": 0
+				},
+				"maxDistance": 9,
+				"maxDistanceWithPrecision": 9.6899995803833,
+				"distance": 9.6899995803833,
+				"averageSpeed": 3.385999917984009,
+				"maxSpeed": 2.0339999198913574,
+				"elevationLoss": {
+					"source": "0.0",
+					"parsedValue": 0
+				},
+				"avgStepFrequency": 30.328125,
+				"avgStepLength": 1.3559999999999999,
+				"verticalRatio": 4.699999809265137,
+				"verticalOscillation": 6.3700000762939455
+			}
+		],
+		"hasSplits": true,
+		"hasIntensityIntervals": false,
+		"isManualActivity": false,
+		"avgGradeAdjustedSpeed": 3.0450000762939453,
+		"differenceBodyBattery": -16,
+		"hasHeatMap": false,
+		"fastestSplit_1000": 322.2860107421875,
+		"fastestSplit_1609": 526.9530029296875,
+		"fastestSplit_5000": 1679.1190185546875,
+		"hrTimeInZone_1": {
+			"source": "12.0",
+			"parsedValue": 12
+		},
+		"hrTimeInZone_2": {
+			"source": "303.0",
+			"parsedValue": 303
+		},
+		"hrTimeInZone_3": 2709.904,
+		"hrTimeInZone_4": 63.988,
+		"hrTimeInZone_5": {
+			"source": "0.0",
+			"parsedValue": 0
+		},
+		"powerTimeInZone_1": 506.007,
+		"powerTimeInZone_2": 923.802,
+		"powerTimeInZone_3": 732.294,
+		"powerTimeInZone_4": 602.991,
+		"powerTimeInZone_5": 206.991,
+		"endTimeGMT": "2026-11-15 12:03:39",
+		"qualifyingDive": false,
+		"activityUUID": "af7a9679-f43f-45d9-abea-57c1db433ba0",
+		"pr": false,
+		"favorite": false,
+		"purposeful": false,
+		"parent": false,
+		"decoDive": false,
+		"manualActivity": false,
+		"autoCalcCalories": false,
+		"elevationCorrected": false,
+		"atpActivity": false
+	},
+	{
+		"activityId": 25167822471,
+		"activityName": "Windsor Heights - Base",
+		"startTimeLocal": "2026-11-12 05:11:40",
+		"startTimeGMT": "2026-11-12 11:11:40",
+		"activityType": {
+			"typeId": 1,
+			"typeKey": "running",
+			"parentTypeId": 17,
+			"isHidden": false,
+			"restricted": false,
+			"trimmable": true
+		},
+		"eventType": {
+			"typeId": 9,
+			"typeKey": "uncategorized",
+			"sortOrder": 10
+		},
+		"isFavorite": false,
+		"isPR": false,
+		"isAutoCalcCalories": false,
+		"isParent": false,
+		"distance": 5341.83984375,
+		"duration": 1835.4439697265625,
+		"elapsedDuration": 1861.8360595703125,
+		"movingDuration": 1827.2969970703125,
+		"elevationGain": {
+			"source": "132.0",
+			"parsedValue": 132
+		},
+		"elevationLoss": {
+			"source": "125.0",
+			"parsedValue": 125
+		},
+		"averageSpeed": 2.9100000858306885,
+		"maxSpeed": 3.434000015258789,
+		"startLatitude": 41.60714096389711,
+		"startLongitude": -93.71293977834284,
+		"hasPolyline": true,
+		"hasImages": false,
+		"ownerId": 83134634,
+		"ownerDisplayName": "8ee2fc52-fe2a-403a-9cc3-5113d520ab51",
+		"ownerFullName": "J Crain",
+		"ownerProfileImageUrlSmall": "https://s3.amazonaws.com/garmin-connect-prod/profile_images/49296e9c-0b78-4f95-8ba7-3b8d34eeb0c2-83134634.png",
+		"ownerProfileImageUrlMedium": "https://s3.amazonaws.com/garmin-connect-prod/profile_images/9436e55a-fce2-4a4f-9120-0db399d8af7f-83134634.png",
+		"ownerProfileImageUrlLarge": "https://s3.amazonaws.com/garmin-connect-prod/profile_images/6e981d00-5d23-4273-87f2-9c86bc6cc240-83134634.png",
+		"calories": {
+			"source": "338.0",
+			"parsedValue": 338
+		},
+		"bmrCalories": {
+			"source": "41.0",
+			"parsedValue": 41
+		},
+		"averageHR": {
+			"source": "135.0",
+			"parsedValue": 135
+		},
+		"maxHR": {
+			"source": "156.0",
+			"parsedValue": 156
+		},
+		"averageRunningCadenceInStepsPerMinute": 156.65625,
+		"maxRunningCadenceInStepsPerMinute": {
+			"source": "166.0",
+			"parsedValue": 166
+		},
+		"steps": 4784,
+		"userRoles": [
+			"SCOPE_ATP_READ",
+			"SCOPE_COMMUNITY_COURSE_ADMIN_READ",
+			"SCOPE_GCX_KID_WRITE",
+			"SCOPE_CIQ_APPSTORE_SERVICES_CREATE",
+			"SCOPE_DT_ACTIVE_INTELLIGENCE_READ",
+			"SCOPE_COMMUNITY_COURSE_WRITE",
+			"SCOPE_GCX_KID_ADMIN_READ",
+			"SCOPE_CONNECT_WEB_TEMPLATE_RENDER",
+			"SCOPE_ACTIVITY_DETECTION_READ",
+			"SCOPE_OMT_SUBSCRIPTION_ADMIN_READ",
+			"SCOPE_DI_OAUTH_2_MANAGED_STATUS_ADMIN_WRITE",
+			"SCOPE_CONNECT_READ",
+			"SCOPE_GCX_PET_READ",
+			"SCOPE_GOLF_API_READ",
+			"SCOPE_DI_OAUTH_2_DEVICE_REVOCATION_WRITE",
+			"SCOPE_GCX_PET_WRITE",
+			"SCOPE_DI_OAUTH_2_CREATE_DI_USER",
+			"SCOPE_DIVE_API_WRITE",
+			"SCOPE_DIVE_API_READ",
+			"SCOPE_DI_OAUTH_2_CLIENT_READ",
+			"SCOPE_CONNECT_WRITE",
+			"SCOPE_CONNECT_MCT_DAILY_LOG_READ",
+			"SCOPE_CONNECT_API_CREATE_UPDATE_USER",
+			"SCOPE_MESSAGE_GENERATION_READ",
+			"SCOPE_DI_OAUTH_2_CLIENT_REVOCATION_ADMIN",
+			"SCOPE_GCS_RACEINSIGHTS_ADMIN_READ",
+			"SCOPE_GCX_PET_ADMIN_READ",
+			"SCOPE_CONNECT_NON_SOCIAL_SHARED_READ",
+			"SCOPE_DI_OAUTH_2_PRERELEASE_PERMISSIONS_ADMIN_WRITE",
+			"SCOPE_DI_OAUTH_2_TOKEN_ADMIN",
+			"SCOPE_ATP_WRITE",
+			"SCOPE_GCX_KID_READ",
+			"ROLE_CONNECTUSER",
+			"ROLE_FITNESS_USER",
+			"ROLE_WELLNESS_USER",
+			"ROLE_GARMIN_USER",
+			"ROLE_GCW_USER"
+		],
+		"privacy": {
+			"typeId": 1,
+			"typeKey": "public"
+		},
+		"userPro": false,
+		"hasVideo": false,
+		"isPurposeful": false,
+		"timeZoneId": 152,
+		"beginTimestamp": 1794481900000,
+		"sportTypeId": 1,
+		"avgPower": {
+			"source": "308.0",
+			"parsedValue": 308
+		},
+		"maxPower": {
+			"source": "534.0",
+			"parsedValue": 534
+		},
+		"aerobicTrainingEffect": {
+			"source": "3.0",
+			"parsedValue": 3
+		},
+		"anaerobicTrainingEffect": {
+			"source": "0.0",
+			"parsedValue": 0
+		},
+		"normPower": {
+			"source": "336.0",
+			"parsedValue": 336
+		},
+		"avgVerticalOscillation": 10.030000305175783,
+		"avgGroundContactTime": 286.79998779296875,
+		"avgStrideLength": 111.66999511718751,
+		"vO2MaxValue": {
+			"source": "51.0",
+			"parsedValue": 51
+		},
+		"avgVerticalRatio": 8.979999542236328,
+		"workoutId": 3501410654,
+		"deviceId": 3501410654,
+		"minElevation": 230.1999969482422,
+		"maxElevation": 302.79998779296875,
+		"avgElevation": 260.3578201668139,
+		"maxDoubleCadence": {
+			"source": "166.0",
+			"parsedValue": 166
+		},
+		"isElevationCorrected": false,
+		"isDecoDive": false,
+		"summarizedDiveInfo": {
+			"summarizedDiveGases": []
+		},
+		"maxVerticalSpeed": 0.800018310546875,
+		"manufacturer": "GARMIN",
+		"locationName": "Windsor Heights",
+		"lapCount": 5,
+		"endLatitude": 41.607188154011965,
+		"endLongitude": -93.71490935795009,
+		"isAtpActivity": false,
+		"waterEstimated": {
+			"source": "451.0",
+			"parsedValue": 451
+		},
+		"trainingEffectLabel": "AEROBIC_BASE",
+		"activityTrainingLoad": 69.87345886230469,
+		"minActivityLapDuration": 35.444000244140625,
+		"aerobicTrainingEffectMessage": "IMPROVING_AEROBIC_BASE_8",
+		"anaerobicTrainingEffectMessage": "NO_ANAEROBIC_BENEFIT_0",
+		"splitSummaries": [
+			{
+				"noOfSplits": 1,
+				"totalAscent": {
+					"source": "132.0",
+					"parsedValue": 132
+				},
+				"duration": 1835.4439697265625,
+				"splitType": "INTERVAL_ACTIVE",
+				"maxElevationGain": {
+					"source": "132.0",
+					"parsedValue": 132
+				},
+				"averageElevationGain": {
+					"source": "132.0",
+					"parsedValue": 132
+				},
+				"maxDistance": 5341,
+				"maxDistanceWithPrecision": 5341.83984375,
+				"distance": 5341.83984375,
+				"averageSpeed": 2.9100000858306885,
+				"maxSpeed": 3.434000015258789,
+				"elevationLoss": {
+					"source": "125.0",
+					"parsedValue": 125
+				},
+				"avgStepFrequency": 156.65625,
+				"avgStepLength": 1.1166999511718751,
+				"verticalRatio": 8.979999542236328,
+				"verticalOscillation": 10.030000305175783,
+				"avgGroundContactTime": 286.79998779296875
+			},
+			{
+				"noOfSplits": 2,
+				"totalAscent": {
+					"source": "0.0",
+					"parsedValue": 0
+				},
+				"duration": {
+					"source": "7.0",
+					"parsedValue": 7
+				},
+				"splitType": "RWD_STAND",
+				"maxElevationGain": {
+					"source": "0.0",
+					"parsedValue": 0
+				},
+				"averageElevationGain": {
+					"source": "0.0",
+					"parsedValue": 0
+				},
+				"maxDistance": 0,
+				"maxDistanceWithPrecision": {
+					"source": "0.0",
+					"parsedValue": 0
+				},
+				"distance": {
+					"source": "0.0",
+					"parsedValue": 0
+				},
+				"averageSpeed": {
+					"source": "0.0",
+					"parsedValue": 0
+				},
+				"maxSpeed": {
+					"source": "0.0",
+					"parsedValue": 0
+				},
+				"elevationLoss": {
+					"source": "0.0",
+					"parsedValue": 0
+				},
+				"avgStepFrequency": {
+					"source": "0.0",
+					"parsedValue": 0
+				}
+			},
+			{
+				"noOfSplits": 2,
+				"totalAscent": {
+					"source": "132.0",
+					"parsedValue": 132
+				},
+				"duration": 1825.77197265625,
+				"splitType": "RWD_RUN",
+				"maxElevationGain": {
+					"source": "110.0",
+					"parsedValue": 110
+				},
+				"averageElevationGain": {
+					"source": "66.0",
+					"parsedValue": 66
+				},
+				"maxDistance": 3851,
+				"maxDistanceWithPrecision": 3851.780029296875,
+				"distance": 5339.56982421875,
+				"averageSpeed": 2.924999952316284,
+				"maxSpeed": 3.434000015258789,
+				"elevationLoss": {
+					"source": "125.0",
+					"parsedValue": 125
+				},
+				"avgStepFrequency": 157.34375,
+				"avgStepLength": 1.1166999511718751,
+				"verticalRatio": 8.979999542236328,
+				"verticalOscillation": 10.030000305175783,
+				"avgGroundContactTime": 286.79998779296875
+			},
+			{
+				"noOfSplits": 2,
+				"totalAscent": {
+					"source": "0.0",
+					"parsedValue": 0
+				},
+				"duration": 2.6530001163482666,
+				"splitType": "RWD_WALK",
+				"maxElevationGain": {
+					"source": "0.0",
+					"parsedValue": 0
+				},
+				"averageElevationGain": {
+					"source": "0.0",
+					"parsedValue": 0
+				},
+				"maxDistance": 2,
+				"maxDistanceWithPrecision": 2.2699999809265137,
+				"distance": 2.2699999809265137,
+				"averageSpeed": 0.8560000061988831,
+				"maxSpeed": {
+					"source": "0.0",
+					"parsedValue": 0
+				},
+				"elevationLoss": {
+					"source": "0.0",
+					"parsedValue": 0
+				},
+				"avgStepFrequency": {
+					"source": "75.0",
+					"parsedValue": 75
+				}
+			}
+		],
+		"hasSplits": true,
+		"hasIntensityIntervals": false,
+		"isManualActivity": false,
+		"avgGradeAdjustedSpeed": 3.046999931335449,
+		"differenceBodyBattery": -9,
+		"hasHeatMap": false,
+		"fastestSplit_1000": 333.7019958496094,
+		"fastestSplit_1609": 540.1669921875,
+		"fastestSplit_5000": 1735.8699951171875,
+		"hrTimeInZone_1": 1.007,
+		"hrTimeInZone_2": 520.776,
+		"hrTimeInZone_3": 1147.433,
+		"hrTimeInZone_4": 128.983,
+		"hrTimeInZone_5": {
+			"source": "0.0",
+			"parsedValue": 0
+		},
+		"powerTimeInZone_1": 515.072,
+		"powerTimeInZone_2": 433.832,
+		"powerTimeInZone_3": 206.851,
+		"powerTimeInZone_4": 113.955,
+		"powerTimeInZone_5": 421.687,
+		"endTimeGMT": "2026-11-12 11:42:41",
+		"qualifyingDive": false,
+		"activityUUID": "049e7571-4c37-4923-995b-a351c4ecee29",
+		"pr": false,
+		"favorite": false,
+		"purposeful": false,
+		"parent": false,
+		"decoDive": false,
+		"manualActivity": false,
+		"autoCalcCalories": false,
+		"elevationCorrected": false,
+		"atpActivity": false
+	},
+	{
+		"activityId": 25167821930,
+		"activityName": "Windsor Heights - Base",
+		"startTimeLocal": "2026-11-08 05:43:41",
+		"startTimeGMT": "2026-11-08 11:43:41",
+		"activityType": {
+			"typeId": 1,
+			"typeKey": "running",
+			"parentTypeId": 17,
+			"isHidden": false,
+			"restricted": false,
+			"trimmable": true
+		},
+		"eventType": {
+			"typeId": 9,
+			"typeKey": "uncategorized",
+			"sortOrder": 10
+		},
+		"isFavorite": false,
+		"isPR": false,
+		"isAutoCalcCalories": false,
+		"isParent": false,
+		"distance": 7251.93017578125,
+		"duration": 2513.8330078125,
+		"elapsedDuration": 2531.080078125,
+		"movingDuration": 2511.833984375,
+		"elevationGain": {
+			"source": "102.0",
+			"parsedValue": 102
+		},
+		"elevationLoss": {
+			"source": "109.0",
+			"parsedValue": 109
+		},
+		"averageSpeed": 2.8849999904632564,
+		"maxSpeed": 3.38700008392334,
+		"startLatitude": 41.60700023174286,
+		"startLongitude": -93.71450015343726,
+		"hasPolyline": true,
+		"hasImages": false,
+		"ownerId": 83134634,
+		"ownerDisplayName": "8ee2fc52-fe2a-403a-9cc3-5113d520ab51",
+		"ownerFullName": "J Crain",
+		"ownerProfileImageUrlSmall": "https://s3.amazonaws.com/garmin-connect-prod/profile_images/49296e9c-0b78-4f95-8ba7-3b8d34eeb0c2-83134634.png",
+		"ownerProfileImageUrlMedium": "https://s3.amazonaws.com/garmin-connect-prod/profile_images/9436e55a-fce2-4a4f-9120-0db399d8af7f-83134634.png",
+		"ownerProfileImageUrlLarge": "https://s3.amazonaws.com/garmin-connect-prod/profile_images/6e981d00-5d23-4273-87f2-9c86bc6cc240-83134634.png",
+		"calories": {
+			"source": "458.0",
+			"parsedValue": 458
+		},
+		"bmrCalories": {
+			"source": "57.0",
+			"parsedValue": 57
+		},
+		"averageHR": {
+			"source": "132.0",
+			"parsedValue": 132
+		},
+		"maxHR": {
+			"source": "169.0",
+			"parsedValue": 169
+		},
+		"averageRunningCadenceInStepsPerMinute": 157.5,
+		"maxRunningCadenceInStepsPerMinute": {
+			"source": "167.0",
+			"parsedValue": 167
+		},
+		"steps": 6578,
+		"userRoles": [
+			"SCOPE_ATP_READ",
+			"SCOPE_COMMUNITY_COURSE_ADMIN_READ",
+			"SCOPE_GCX_KID_WRITE",
+			"SCOPE_CIQ_APPSTORE_SERVICES_CREATE",
+			"SCOPE_DT_ACTIVE_INTELLIGENCE_READ",
+			"SCOPE_COMMUNITY_COURSE_WRITE",
+			"SCOPE_GCX_KID_ADMIN_READ",
+			"SCOPE_CONNECT_WEB_TEMPLATE_RENDER",
+			"SCOPE_ACTIVITY_DETECTION_READ",
+			"SCOPE_OMT_SUBSCRIPTION_ADMIN_READ",
+			"SCOPE_DI_OAUTH_2_MANAGED_STATUS_ADMIN_WRITE",
+			"SCOPE_CONNECT_READ",
+			"SCOPE_GCX_PET_READ",
+			"SCOPE_GOLF_API_READ",
+			"SCOPE_DI_OAUTH_2_DEVICE_REVOCATION_WRITE",
+			"SCOPE_GCX_PET_WRITE",
+			"SCOPE_DI_OAUTH_2_CREATE_DI_USER",
+			"SCOPE_DIVE_API_WRITE",
+			"SCOPE_DIVE_API_READ",
+			"SCOPE_DI_OAUTH_2_CLIENT_READ",
+			"SCOPE_CONNECT_WRITE",
+			"SCOPE_CONNECT_MCT_DAILY_LOG_READ",
+			"SCOPE_CONNECT_API_CREATE_UPDATE_USER",
+			"SCOPE_MESSAGE_GENERATION_READ",
+			"SCOPE_DI_OAUTH_2_CLIENT_REVOCATION_ADMIN",
+			"SCOPE_GCS_RACEINSIGHTS_ADMIN_READ",
+			"SCOPE_GCX_PET_ADMIN_READ",
+			"SCOPE_CONNECT_NON_SOCIAL_SHARED_READ",
+			"SCOPE_DI_OAUTH_2_PRERELEASE_PERMISSIONS_ADMIN_WRITE",
+			"SCOPE_DI_OAUTH_2_TOKEN_ADMIN",
+			"SCOPE_ATP_WRITE",
+			"SCOPE_GCX_KID_READ",
+			"ROLE_CONNECTUSER",
+			"ROLE_FITNESS_USER",
+			"ROLE_WELLNESS_USER",
+			"ROLE_GARMIN_USER",
+			"ROLE_GCW_USER"
+		],
+		"privacy": {
+			"typeId": 1,
+			"typeKey": "public"
+		},
+		"userPro": false,
+		"hasVideo": false,
+		"isPurposeful": false,
+		"timeZoneId": 152,
+		"beginTimestamp": 1794138221000,
+		"sportTypeId": 1,
+		"avgPower": {
+			"source": "296.0",
+			"parsedValue": 296
+		},
+		"maxPower": {
+			"source": "455.0",
+			"parsedValue": 455
+		},
+		"aerobicTrainingEffect": 3.0999999046325684,
+		"anaerobicTrainingEffect": {
+			"source": "0.0",
+			"parsedValue": 0
+		},
+		"normPower": {
+			"source": "307.0",
+			"parsedValue": 307
+		},
+		"avgVerticalOscillation": 9.9,
+		"avgGroundContactTime": {
+			"source": "287.0",
+			"parsedValue": 287
+		},
+		"avgStrideLength": 109.55999755859375,
+		"vO2MaxValue": {
+			"source": "51.0",
+			"parsedValue": 51
+		},
+		"avgVerticalRatio": 9.039999961853027,
+		"workoutId": 3501410654,
+		"deviceId": 3501410654,
+		"minElevation": 243.8000030517578,
+		"maxElevation": {
+			"source": "297.0",
+			"parsedValue": 297
+		},
+		"avgElevation": 265.7243438696425,
+		"maxDoubleCadence": {
+			"source": "167.0",
+			"parsedValue": 167
+		},
+		"isElevationCorrected": false,
+		"isDecoDive": false,
+		"summarizedDiveInfo": {
+			"summarizedDiveGases": []
+		},
+		"maxVerticalSpeed": 0.40002441406250006,
+		"manufacturer": "GARMIN",
+		"locationName": "Windsor Heights",
+		"lapCount": 6,
+		"endLatitude": 41.6071361862123,
+		"endLongitude": -93.71483601629734,
+		"isAtpActivity": false,
+		"waterEstimated": {
+			"source": "617.0",
+			"parsedValue": 617
+		},
+		"trainingEffectLabel": "AEROBIC_BASE",
+		"activityTrainingLoad": 81.88783264160156,
+		"minActivityLapDuration": 113.83300018310547,
+		"aerobicTrainingEffectMessage": "IMPROVING_AEROBIC_BASE_8",
+		"anaerobicTrainingEffectMessage": "NO_ANAEROBIC_BENEFIT_0",
+		"splitSummaries": [
+			{
+				"noOfSplits": 1,
+				"duration": {
+					"source": "0.0",
+					"parsedValue": 0
+				},
+				"splitType": "RWD_STAND"
+			},
+			{
+				"noOfSplits": 1,
+				"totalAscent": {
+					"source": "102.0",
+					"parsedValue": 102
+				},
+				"duration": 2513.8330078125,
+				"splitType": "INTERVAL_ACTIVE",
+				"maxElevationGain": {
+					"source": "102.0",
+					"parsedValue": 102
+				},
+				"averageElevationGain": {
+					"source": "102.0",
+					"parsedValue": 102
+				},
+				"maxDistance": 7251,
+				"maxDistanceWithPrecision": 7251.93017578125,
+				"distance": 7251.93017578125,
+				"averageSpeed": 2.884999990463257,
+				"maxSpeed": 3.38700008392334,
+				"elevationLoss": {
+					"source": "109.0",
+					"parsedValue": 109
+				},
+				"avgStepFrequency": 157.484375,
+				"avgStepLength": 1.0955999755859376,
+				"verticalRatio": 9.039999961853027,
+				"verticalOscillation": 9.9,
+				"avgGroundContactTime": {
+					"source": "287.0",
+					"parsedValue": 287
+				}
+			},
+			{
+				"noOfSplits": 2,
+				"totalAscent": {
+					"source": "102.0",
+					"parsedValue": 102
+				},
+				"duration": 2512.072998046875,
+				"splitType": "RWD_RUN",
+				"maxElevationGain": {
+					"source": "88.0",
+					"parsedValue": 88
+				},
+				"averageElevationGain": {
+					"source": "51.0",
+					"parsedValue": 51
+				},
+				"maxDistance": 4977,
+				"maxDistanceWithPrecision": 4977.8701171875,
+				"distance": 7246.509765625,
+				"averageSpeed": 2.884999990463257,
+				"maxSpeed": 3.38700008392334,
+				"elevationLoss": {
+					"source": "109.0",
+					"parsedValue": 109
+				},
+				"avgStepFrequency": 157.609375,
+				"avgStepLength": 1.0955999755859376,
+				"verticalRatio": 9.039999961853027,
+				"verticalOscillation": 9.9,
+				"avgGroundContactTime": {
+					"source": "287.0",
+					"parsedValue": 287
+				}
+			},
+			{
+				"noOfSplits": 2,
+				"totalAscent": {
+					"source": "0.0",
+					"parsedValue": 0
+				},
+				"duration": 1.7410000562667847,
+				"splitType": "RWD_WALK",
+				"maxElevationGain": {
+					"source": "0.0",
+					"parsedValue": 0
+				},
+				"averageElevationGain": {
+					"source": "0.0",
+					"parsedValue": 0
+				},
+				"maxDistance": 5,
+				"maxDistanceWithPrecision": 5.420000076293945,
+				"distance": 5.420000076293945,
+				"averageSpeed": 3.11299991607666,
+				"maxSpeed": 0.9980000257492065,
+				"elevationLoss": {
+					"source": "0.0",
+					"parsedValue": 0
+				},
+				"avgStepFrequency": {
+					"source": "0.0",
+					"parsedValue": 0
+				}
+			}
+		],
+		"hasSplits": true,
+		"hasIntensityIntervals": false,
+		"isManualActivity": false,
+		"moderateIntensityMinutes": 0,
+		"vigorousIntensityMinutes": 39,
+		"avgGradeAdjustedSpeed": 2.9240000247955322,
+		"differenceBodyBattery": -10,
+		"hasHeatMap": false,
+		"fastestSplit_1000": 335.239990234375,
+		"fastestSplit_1609": 550.125,
+		"fastestSplit_5000": 1737.8409423828125,
+		"hrTimeInZone_1": 15.998,
+		"hrTimeInZone_2": 1451.967,
+		"hrTimeInZone_3": 762.783,
+		"hrTimeInZone_4": 225.127,
+		"hrTimeInZone_5": 32.001,
+		"powerTimeInZone_1": 673.987,
+		"powerTimeInZone_2": 893.981,
+		"powerTimeInZone_3": 416.985,
+		"powerTimeInZone_4": 311.169,
+		"powerTimeInZone_5": 211.128,
+		"endTimeGMT": "2026-11-08 12:25:52",
+		"qualifyingDive": false,
+		"activityUUID": "1e8f8e93-4c38-4750-8d38-63457a0f8852",
+		"pr": false,
+		"favorite": false,
+		"purposeful": false,
+		"parent": false,
+		"decoDive": false,
+		"manualActivity": false,
+		"autoCalcCalories": false,
+		"elevationCorrected": false,
+		"atpActivity": false
+	},
+	{
+		"activityId": 25167821236,
+		"activityName": "Windsor Heights - Base",
+		"startTimeLocal": "2026-11-07 05:47:52",
+		"startTimeGMT": "2026-11-07 11:47:52",
+		"activityType": {
+			"typeId": 1,
+			"typeKey": "running",
+			"parentTypeId": 17,
+			"isHidden": false,
+			"restricted": false,
+			"trimmable": true
+		},
+		"eventType": {
+			"typeId": 9,
+			"typeKey": "uncategorized",
+			"sortOrder": 10
+		},
+		"isFavorite": false,
+		"isPR": false,
+		"isAutoCalcCalories": false,
+		"isParent": false,
+		"distance": 6974.2001953125,
+		"duration": 2440.114990234375,
+		"elapsedDuration": 2440.114990234375,
+		"movingDuration": 2438.6409606933594,
+		"elevationGain": {
+			"source": "93.0",
+			"parsedValue": 93
+		},
+		"elevationLoss": {
+			"source": "92.0",
+			"parsedValue": 92
+		},
+		"averageSpeed": 2.8580000400543213,
+		"maxSpeed": 3.246999979019165,
+		"startLatitude": 41.60708421841264,
+		"startLongitude": -93.71455186977983,
+		"hasPolyline": true,
+		"hasImages": false,
+		"ownerId": 83134634,
+		"ownerDisplayName": "8ee2fc52-fe2a-403a-9cc3-5113d520ab51",
+		"ownerFullName": "J Crain",
+		"ownerProfileImageUrlSmall": "https://s3.amazonaws.com/garmin-connect-prod/profile_images/49296e9c-0b78-4f95-8ba7-3b8d34eeb0c2-83134634.png",
+		"ownerProfileImageUrlMedium": "https://s3.amazonaws.com/garmin-connect-prod/profile_images/9436e55a-fce2-4a4f-9120-0db399d8af7f-83134634.png",
+		"ownerProfileImageUrlLarge": "https://s3.amazonaws.com/garmin-connect-prod/profile_images/6e981d00-5d23-4273-87f2-9c86bc6cc240-83134634.png",
+		"calories": {
+			"source": "480.0",
+			"parsedValue": 480
+		},
+		"bmrCalories": {
+			"source": "55.0",
+			"parsedValue": 55
+		},
+		"averageHR": {
+			"source": "147.0",
+			"parsedValue": 147
+		},
+		"maxHR": {
+			"source": "184.0",
+			"parsedValue": 184
+		},
+		"averageRunningCadenceInStepsPerMinute": {
+			"source": "158.0",
+			"parsedValue": 158
+		},
+		"maxRunningCadenceInStepsPerMinute": {
+			"source": "166.0",
+			"parsedValue": 166
+		},
+		"steps": 6394,
+		"userRoles": [
+			"SCOPE_ATP_READ",
+			"SCOPE_COMMUNITY_COURSE_ADMIN_READ",
+			"SCOPE_GCX_KID_WRITE",
+			"SCOPE_CIQ_APPSTORE_SERVICES_CREATE",
+			"SCOPE_DT_ACTIVE_INTELLIGENCE_READ",
+			"SCOPE_COMMUNITY_COURSE_WRITE",
+			"SCOPE_GCX_KID_ADMIN_READ",
+			"SCOPE_CONNECT_WEB_TEMPLATE_RENDER",
+			"SCOPE_ACTIVITY_DETECTION_READ",
+			"SCOPE_OMT_SUBSCRIPTION_ADMIN_READ",
+			"SCOPE_DI_OAUTH_2_MANAGED_STATUS_ADMIN_WRITE",
+			"SCOPE_CONNECT_READ",
+			"SCOPE_GCX_PET_READ",
+			"SCOPE_GOLF_API_READ",
+			"SCOPE_DI_OAUTH_2_DEVICE_REVOCATION_WRITE",
+			"SCOPE_GCX_PET_WRITE",
+			"SCOPE_DI_OAUTH_2_CREATE_DI_USER",
+			"SCOPE_DIVE_API_WRITE",
+			"SCOPE_DIVE_API_READ",
+			"SCOPE_DI_OAUTH_2_CLIENT_READ",
+			"SCOPE_CONNECT_WRITE",
+			"SCOPE_CONNECT_MCT_DAILY_LOG_READ",
+			"SCOPE_CONNECT_API_CREATE_UPDATE_USER",
+			"SCOPE_MESSAGE_GENERATION_READ",
+			"SCOPE_DI_OAUTH_2_CLIENT_REVOCATION_ADMIN",
+			"SCOPE_GCS_RACEINSIGHTS_ADMIN_READ",
+			"SCOPE_GCX_PET_ADMIN_READ",
+			"SCOPE_CONNECT_NON_SOCIAL_SHARED_READ",
+			"SCOPE_DI_OAUTH_2_PRERELEASE_PERMISSIONS_ADMIN_WRITE",
+			"SCOPE_DI_OAUTH_2_TOKEN_ADMIN",
+			"SCOPE_ATP_WRITE",
+			"SCOPE_GCX_KID_READ",
+			"ROLE_CONNECTUSER",
+			"ROLE_FITNESS_USER",
+			"ROLE_WELLNESS_USER",
+			"ROLE_GARMIN_USER",
+			"ROLE_GCW_USER"
+		],
+		"privacy": {
+			"typeId": 1,
+			"typeKey": "public"
+		},
+		"userPro": false,
+		"hasVideo": false,
+		"isPurposeful": false,
+		"timeZoneId": 152,
+		"beginTimestamp": 1794052072000,
+		"sportTypeId": 1,
+		"avgPower": {
+			"source": "293.0",
+			"parsedValue": 293
+		},
+		"maxPower": {
+			"source": "463.0",
+			"parsedValue": 463
+		},
+		"aerobicTrainingEffect": 3.5,
+		"anaerobicTrainingEffect": 2.200000047683716,
+		"normPower": {
+			"source": "304.0",
+			"parsedValue": 304
+		},
+		"avgVerticalOscillation": 9.850000000000001,
+		"avgGroundContactTime": 287.5,
+		"avgStrideLength": 108.66999511718751,
+		"vO2MaxValue": {
+			"source": "51.0",
+			"parsedValue": 51
+		},
+		"avgVerticalRatio": 9.069999694824219,
+		"workoutId": 3501410654,
+		"deviceId": 3501410654,
+		"minElevation": 244.60000610351562,
+		"maxElevation": 303.79998779296875,
+		"avgElevation": 261.5149181115823,
+		"maxDoubleCadence": {
+			"source": "166.0",
+			"parsedValue": 166
+		},
+		"isElevationCorrected": false,
+		"isDecoDive": false,
+		"summarizedDiveInfo": {
+			"summarizedDiveGases": []
+		},
+		"maxVerticalSpeed": 0.40002441406250006,
+		"manufacturer": "GARMIN",
+		"locationName": "Windsor Heights",
+		"lapCount": 6,
+		"endLatitude": 41.60714448429644,
+		"endLongitude": -93.71483584865928,
+		"isAtpActivity": false,
+		"waterEstimated": {
+			"source": "561.0",
+			"parsedValue": 561
+		},
+		"trainingEffectLabel": "TEMPO",
+		"activityTrainingLoad": 142.34983825683594,
+		"minActivityLapDuration": 40.1150016784668,
+		"aerobicTrainingEffectMessage": "IMPROVING_AEROBIC_FITNESS_2",
+		"anaerobicTrainingEffectMessage": "MAINTAINING_ANAEROBIC_BASE_1",
+		"splitSummaries": [
+			{
+				"noOfSplits": 3,
+				"totalAscent": {
+					"source": "93.0",
+					"parsedValue": 93
+				},
+				"duration": 2440.095947265625,
+				"splitType": "RWD_RUN",
+				"maxElevationGain": {
+					"source": "93.0",
+					"parsedValue": 93
+				},
+				"averageElevationGain": {
+					"source": "93.0",
+					"parsedValue": 93
+				},
+				"maxDistance": 6974,
+				"maxDistanceWithPrecision": 6974.18994140625,
+				"distance": 6974.18994140625,
+				"averageSpeed": 2.8580000400543213,
+				"maxSpeed": 3.246999979019165,
+				"elevationLoss": {
+					"source": "92.0",
+					"parsedValue": 92
+				},
+				"avgStepFrequency": {
+					"source": "158.0",
+					"parsedValue": 158
+				},
+				"avgStepLength": 1.0866999511718751,
+				"verticalRatio": 9.069999694824219,
+				"verticalOscillation": 9.850000000000001,
+				"avgGroundContactTime": 287.5
+			},
+			{
+				"noOfSplits": 1,
+				"totalAscent": {
+					"source": "93.0",
+					"parsedValue": 93
+				},
+				"duration": 2440.114990234375,
+				"splitType": "INTERVAL_ACTIVE",
+				"maxElevationGain": {
+					"source": "93.0",
+					"parsedValue": 93
+				},
+				"averageElevationGain": {
+					"source": "93.0",
+					"parsedValue": 93
+				},
+				"maxDistance": 6974,
+				"maxDistanceWithPrecision": 6974.18994140625,
+				"distance": 6974.18994140625,
+				"averageSpeed": 2.8580000400543213,
+				"maxSpeed": 3.246999979019165,
+				"elevationLoss": {
+					"source": "92.0",
+					"parsedValue": 92
+				},
+				"avgStepFrequency": {
+					"source": "158.0",
+					"parsedValue": 158
+				},
+				"avgStepLength": 1.0866999511718751,
+				"verticalRatio": 9.069999694824219,
+				"verticalOscillation": 9.850000000000001,
+				"avgGroundContactTime": 287.5
+			}
+		],
+		"hasSplits": true,
+		"hasIntensityIntervals": false,
+		"isManualActivity": false,
+		"avgGradeAdjustedSpeed": 2.907000064849853,
+		"differenceBodyBattery": -12,
+		"hasHeatMap": false,
+		"fastestSplit_1000": 339.4800109863281,
+		"fastestSplit_1609": 549.4609985351562,
+		"fastestSplit_5000": 1753.1199951171875,
+		"hrTimeInZone_1": 13.001,
+		"hrTimeInZone_2": 14.999,
+		"hrTimeInZone_3": 1697.952,
+		"hrTimeInZone_4": 522.749,
+		"hrTimeInZone_5": 166.001,
+		"powerTimeInZone_1": 707.987,
+		"powerTimeInZone_2": 908.982,
+		"powerTimeInZone_3": 402.971,
+		"powerTimeInZone_4": 208.755,
+		"powerTimeInZone_5": 195.002,
+		"endTimeGMT": "2026-11-07 12:28:32",
+		"qualifyingDive": false,
+		"activityUUID": "58451470-0e05-4cd6-b3ab-95a11351bb03",
+		"pr": false,
+		"favorite": false,
+		"purposeful": false,
+		"parent": false,
+		"decoDive": false,
+		"manualActivity": false,
+		"autoCalcCalories": false,
+		"elevationCorrected": false,
+		"atpActivity": false
+	},
+	{
+		"activityId": 25167820503,
+		"activityName": "Windsor Heights - Recovery",
+		"startTimeLocal": "2026-11-06 05:32:16",
+		"startTimeGMT": "2026-11-06 11:32:16",
+		"activityType": {
+			"typeId": 1,
+			"typeKey": "running",
+			"parentTypeId": 17,
+			"isHidden": false,
+			"restricted": false,
+			"trimmable": true
+		},
+		"eventType": {
+			"typeId": 9,
+			"typeKey": "uncategorized",
+			"sortOrder": 10
+		},
+		"isFavorite": false,
+		"isPR": false,
+		"isAutoCalcCalories": false,
+		"isParent": false,
+		"distance": 4041.860107421875,
+		"duration": 1571.14404296875,
+		"elapsedDuration": 1571.14404296875,
+		"movingDuration": 1567.7379760742188,
+		"elevationGain": {
+			"source": "60.0",
+			"parsedValue": 60
+		},
+		"elevationLoss": {
+			"source": "63.0",
+			"parsedValue": 63
+		},
+		"averageSpeed": 2.572999954223633,
+		"maxSpeed": 2.799000024795532,
+		"startLatitude": 41.60710291005671,
+		"startLongitude": -93.7145806197077,
+		"hasPolyline": true,
+		"hasImages": false,
+		"ownerId": 83134634,
+		"ownerDisplayName": "8ee2fc52-fe2a-403a-9cc3-5113d520ab51",
+		"ownerFullName": "J Crain",
+		"ownerProfileImageUrlSmall": "https://s3.amazonaws.com/garmin-connect-prod/profile_images/49296e9c-0b78-4f95-8ba7-3b8d34eeb0c2-83134634.png",
+		"ownerProfileImageUrlMedium": "https://s3.amazonaws.com/garmin-connect-prod/profile_images/9436e55a-fce2-4a4f-9120-0db399d8af7f-83134634.png",
+		"ownerProfileImageUrlLarge": "https://s3.amazonaws.com/garmin-connect-prod/profile_images/6e981d00-5d23-4273-87f2-9c86bc6cc240-83134634.png",
+		"calories": {
+			"source": "279.0",
+			"parsedValue": 279
+		},
+		"bmrCalories": {
+			"source": "35.0",
+			"parsedValue": 35
+		},
+		"averageHR": {
+			"source": "136.0",
+			"parsedValue": 136
+		},
+		"maxHR": {
+			"source": "167.0",
+			"parsedValue": 167
+		},
+		"averageRunningCadenceInStepsPerMinute": 155.59375,
+		"maxRunningCadenceInStepsPerMinute": {
+			"source": "161.0",
+			"parsedValue": 161
+		},
+		"steps": 4056,
+		"userRoles": [
+			"SCOPE_ATP_READ",
+			"SCOPE_COMMUNITY_COURSE_ADMIN_READ",
+			"SCOPE_GCX_KID_WRITE",
+			"SCOPE_CIQ_APPSTORE_SERVICES_CREATE",
+			"SCOPE_DT_ACTIVE_INTELLIGENCE_READ",
+			"SCOPE_COMMUNITY_COURSE_WRITE",
+			"SCOPE_GCX_KID_ADMIN_READ",
+			"SCOPE_CONNECT_WEB_TEMPLATE_RENDER",
+			"SCOPE_ACTIVITY_DETECTION_READ",
+			"SCOPE_OMT_SUBSCRIPTION_ADMIN_READ",
+			"SCOPE_DI_OAUTH_2_MANAGED_STATUS_ADMIN_WRITE",
+			"SCOPE_CONNECT_READ",
+			"SCOPE_GCX_PET_READ",
+			"SCOPE_GOLF_API_READ",
+			"SCOPE_DI_OAUTH_2_DEVICE_REVOCATION_WRITE",
+			"SCOPE_GCX_PET_WRITE",
+			"SCOPE_DI_OAUTH_2_CREATE_DI_USER",
+			"SCOPE_DIVE_API_WRITE",
+			"SCOPE_DIVE_API_READ",
+			"SCOPE_DI_OAUTH_2_CLIENT_READ",
+			"SCOPE_CONNECT_WRITE",
+			"SCOPE_CONNECT_MCT_DAILY_LOG_READ",
+			"SCOPE_CONNECT_API_CREATE_UPDATE_USER",
+			"SCOPE_MESSAGE_GENERATION_READ",
+			"SCOPE_DI_OAUTH_2_CLIENT_REVOCATION_ADMIN",
+			"SCOPE_GCS_RACEINSIGHTS_ADMIN_READ",
+			"SCOPE_GCX_PET_ADMIN_READ",
+			"SCOPE_CONNECT_NON_SOCIAL_SHARED_READ",
+			"SCOPE_DI_OAUTH_2_PRERELEASE_PERMISSIONS_ADMIN_WRITE",
+			"SCOPE_DI_OAUTH_2_TOKEN_ADMIN",
+			"SCOPE_ATP_WRITE",
+			"SCOPE_GCX_KID_READ",
+			"ROLE_CONNECTUSER",
+			"ROLE_FITNESS_USER",
+			"ROLE_WELLNESS_USER",
+			"ROLE_GARMIN_USER",
+			"ROLE_GCW_USER"
+		],
+		"privacy": {
+			"typeId": 1,
+			"typeKey": "public"
+		},
+		"userPro": false,
+		"hasVideo": false,
+		"isPurposeful": false,
+		"timeZoneId": 152,
+		"beginTimestamp": 1793964736000,
+		"sportTypeId": 1,
+		"avgPower": {
+			"source": "265.0",
+			"parsedValue": 265
+		},
+		"maxPower": {
+			"source": "390.0",
+			"parsedValue": 390
+		},
+		"aerobicTrainingEffect": 2.5999999046325684,
+		"anaerobicTrainingEffect": {
+			"source": "0.0",
+			"parsedValue": 0
+		},
+		"normPower": {
+			"source": "276.0",
+			"parsedValue": 276
+		},
+		"avgVerticalOscillation": 9.44000015258789,
+		"avgGroundContactTime": 297.3999938964844,
+		"avgStrideLength": 99.00999755859375,
+		"vO2MaxValue": {
+			"source": "51.0",
+			"parsedValue": 51
+		},
+		"avgVerticalRatio": 9.529999732971191,
+		"workoutId": 3501410654,
+		"deviceId": 3501410654,
+		"minElevation": {
+			"source": "241.0",
+			"parsedValue": 241
+		},
+		"maxElevation": 285.3999938964844,
+		"avgElevation": 258.4395928337345,
+		"maxDoubleCadence": {
+			"source": "161.0",
+			"parsedValue": 161
+		},
+		"isElevationCorrected": false,
+		"isDecoDive": false,
+		"summarizedDiveInfo": {
+			"summarizedDiveGases": []
+		},
+		"maxVerticalSpeed": 0.40002441406250006,
+		"manufacturer": "GARMIN",
+		"locationName": "Windsor Heights",
+		"lapCount": 4,
+		"endLatitude": 41.60719041712582,
+		"endLongitude": -93.71486132964492,
+		"isAtpActivity": false,
+		"waterEstimated": {
+			"source": "368.0",
+			"parsedValue": 368
+		},
+		"trainingEffectLabel": "TEMPO",
+		"activityTrainingLoad": 49.64045715332031,
+		"minActivityLapDuration": 131.1439971923828,
+		"aerobicTrainingEffectMessage": "MAINTAINING_TEMPO_21",
+		"anaerobicTrainingEffectMessage": "NO_ANAEROBIC_BENEFIT_0",
+		"splitSummaries": [
+			{
+				"noOfSplits": 1,
+				"totalAscent": {
+					"source": "60.0",
+					"parsedValue": 60
+				},
+				"duration": 1571.14404296875,
+				"splitType": "INTERVAL_ACTIVE",
+				"maxElevationGain": {
+					"source": "60.0",
+					"parsedValue": 60
+				},
+				"averageElevationGain": {
+					"source": "60.0",
+					"parsedValue": 60
+				},
+				"maxDistance": 4041,
+				"maxDistanceWithPrecision": 4041.860107421875,
+				"distance": 4041.860107421875,
+				"averageSpeed": 2.572999954223633,
+				"maxSpeed": 2.7990000247955322,
+				"elevationLoss": {
+					"source": "63.0",
+					"parsedValue": 63
+				},
+				"avgStepFrequency": 155.59375,
+				"avgStepLength": 0.9900999755859375,
+				"verticalRatio": 9.529999732971191,
+				"verticalOscillation": 9.44000015258789,
+				"avgGroundContactTime": 297.3999938964844
+			},
+			{
+				"noOfSplits": 1,
+				"totalAscent": {
+					"source": "0.0",
+					"parsedValue": 0
+				},
+				"duration": {
+					"source": "6.0",
+					"parsedValue": 6
+				},
+				"splitType": "RWD_STAND",
+				"maxElevationGain": {
+					"source": "0.0",
+					"parsedValue": 0
+				},
+				"averageElevationGain": {
+					"source": "0.0",
+					"parsedValue": 0
+				},
+				"maxDistance": 11,
+				"maxDistanceWithPrecision": 11.050000190734863,
+				"distance": 11.050000190734863,
+				"averageSpeed": 1.8420000076293945,
+				"maxSpeed": 2.2109999656677246,
+				"elevationLoss": {
+					"source": "0.0",
+					"parsedValue": 0
+				},
+				"avgStepFrequency": 26.328125
+			},
+			{
+				"noOfSplits": 1,
+				"totalAscent": {
+					"source": "60.0",
+					"parsedValue": 60
+				},
+				"duration": 1565.125,
+				"splitType": "RWD_RUN",
+				"maxElevationGain": {
+					"source": "60.0",
+					"parsedValue": 60
+				},
+				"averageElevationGain": {
+					"source": "60.0",
+					"parsedValue": 60
+				},
+				"maxDistance": 4030,
+				"maxDistanceWithPrecision": 4030.81005859375,
+				"distance": 4030.81005859375,
+				"averageSpeed": 2.575000047683716,
+				"maxSpeed": 2.7990000247955322,
+				"elevationLoss": {
+					"source": "63.0",
+					"parsedValue": 63
+				},
+				"avgStepFrequency": 156.09375,
+				"avgStepLength": 0.9900999755859375,
+				"verticalRatio": 9.529999732971191,
+				"verticalOscillation": 9.44000015258789,
+				"avgGroundContactTime": 297.3999938964844
+			}
+		],
+		"hasSplits": true,
+		"hasIntensityIntervals": false,
+		"isManualActivity": false,
+		"moderateIntensityMinutes": 1,
+		"vigorousIntensityMinutes": 24,
+		"avgGradeAdjustedSpeed": 2.6080000400543213,
+		"differenceBodyBattery": -7,
+		"hasHeatMap": false,
+		"fastestSplit_1000": 380.0610046386719,
+		"fastestSplit_1609": 614.8060302734375,
+		"hrTimeInZone_1": 26.009,
+		"hrTimeInZone_2": 481.96,
+		"hrTimeInZone_3": 734.822,
+		"hrTimeInZone_4": 307.998,
+		"hrTimeInZone_5": {
+			"source": "0.0",
+			"parsedValue": 0
+		},
+		"powerTimeInZone_1": 773.976,
+		"powerTimeInZone_2": 239.011,
+		"powerTimeInZone_3": 276.796,
+		"powerTimeInZone_4": 136.023,
+		"powerTimeInZone_5": 9.007,
+		"endTimeGMT": "2026-11-06 11:58:27",
+		"qualifyingDive": false,
+		"activityUUID": "78bfe138-74bd-4160-bb0b-a3b3460cc5ae",
+		"pr": false,
+		"favorite": false,
+		"purposeful": false,
+		"parent": false,
+		"decoDive": false,
+		"manualActivity": false,
+		"autoCalcCalories": false,
+		"elevationCorrected": false,
+		"atpActivity": false
+	},
+	{
+		"activityId": 24974769374,
+		"activityName": "Windsor Heights - Base",
+		"startTimeLocal": "2026-11-05 05:54:30",
+		"startTimeGMT": "2026-11-05 11:54:30",
+		"activityType": {
+			"typeId": 1,
+			"typeKey": "running",
+			"parentTypeId": 17,
+			"isHidden": false,
+			"restricted": false,
+			"trimmable": true
+		},
+		"eventType": {
+			"typeId": 9,
+			"typeKey": "uncategorized",
+			"sortOrder": 10
+		},
+		"isFavorite": false,
+		"isPR": false,
+		"isAutoCalcCalories": false,
+		"isParent": false,
+		"distance": 5515.7998046875,
+		"duration": 1922.2340087890625,
+		"elapsedDuration": 1922.2340087890625,
+		"movingDuration": 1920.1640014648438,
+		"elevationGain": {
+			"source": "78.0",
+			"parsedValue": 78
+		},
+		"elevationLoss": {
+			"source": "95.0",
+			"parsedValue": 95
+		},
+		"averageSpeed": 2.86899995803833,
+		"maxSpeed": 4.14300012588501,
+		"startLatitude": 41.60701682791114,
+		"startLongitude": -93.71451306156814,
+		"hasPolyline": true,
+		"hasImages": false,
+		"ownerId": 83134634,
+		"ownerDisplayName": "8ee2fc52-fe2a-403a-9cc3-5113d520ab51",
+		"ownerFullName": "J Crain",
+		"ownerProfileImageUrlSmall": "https://s3.amazonaws.com/garmin-connect-prod/profile_images/49296e9c-0b78-4f95-8ba7-3b8d34eeb0c2-83134634.png",
+		"ownerProfileImageUrlMedium": "https://s3.amazonaws.com/garmin-connect-prod/profile_images/9436e55a-fce2-4a4f-9120-0db399d8af7f-83134634.png",
+		"ownerProfileImageUrlLarge": "https://s3.amazonaws.com/garmin-connect-prod/profile_images/6e981d00-5d23-4273-87f2-9c86bc6cc240-83134634.png",
+		"calories": {
+			"source": "385.0",
+			"parsedValue": 385
+		},
+		"bmrCalories": {
+			"source": "43.0",
+			"parsedValue": 43
+		},
+		"averageHR": {
+			"source": "150.0",
+			"parsedValue": 150
+		},
+		"maxHR": {
+			"source": "182.0",
+			"parsedValue": 182
+		},
+		"averageRunningCadenceInStepsPerMinute": 157.28125,
+		"maxRunningCadenceInStepsPerMinute": {
+			"source": "168.0",
+			"parsedValue": 168
+		},
+		"steps": 5028,
+		"userRoles": [
+			"SCOPE_ATP_READ",
+			"SCOPE_COMMUNITY_COURSE_ADMIN_READ",
+			"SCOPE_GCX_KID_WRITE",
+			"SCOPE_CIQ_APPSTORE_SERVICES_CREATE",
+			"SCOPE_DT_ACTIVE_INTELLIGENCE_READ",
+			"SCOPE_COMMUNITY_COURSE_WRITE",
+			"SCOPE_GCX_KID_ADMIN_READ",
+			"SCOPE_CONNECT_WEB_TEMPLATE_RENDER",
+			"SCOPE_ACTIVITY_DETECTION_READ",
+			"SCOPE_OMT_SUBSCRIPTION_ADMIN_READ",
+			"SCOPE_DI_OAUTH_2_MANAGED_STATUS_ADMIN_WRITE",
+			"SCOPE_CONNECT_READ",
+			"SCOPE_GCX_PET_READ",
+			"SCOPE_GOLF_API_READ",
+			"SCOPE_DI_OAUTH_2_DEVICE_REVOCATION_WRITE",
+			"SCOPE_GCX_PET_WRITE",
+			"SCOPE_DI_OAUTH_2_CREATE_DI_USER",
+			"SCOPE_DIVE_API_WRITE",
+			"SCOPE_DIVE_API_READ",
+			"SCOPE_DI_OAUTH_2_CLIENT_READ",
+			"SCOPE_CONNECT_WRITE",
+			"SCOPE_CONNECT_MCT_DAILY_LOG_READ",
+			"SCOPE_CONNECT_API_CREATE_UPDATE_USER",
+			"SCOPE_MESSAGE_GENERATION_READ",
+			"SCOPE_DI_OAUTH_2_CLIENT_REVOCATION_ADMIN",
+			"SCOPE_GCS_RACEINSIGHTS_ADMIN_READ",
+			"SCOPE_GCX_PET_ADMIN_READ",
+			"SCOPE_CONNECT_NON_SOCIAL_SHARED_READ",
+			"SCOPE_DI_OAUTH_2_PRERELEASE_PERMISSIONS_ADMIN_WRITE",
+			"SCOPE_DI_OAUTH_2_TOKEN_ADMIN",
+			"SCOPE_ATP_WRITE",
+			"SCOPE_GCX_KID_READ",
+			"ROLE_CONNECTUSER",
+			"ROLE_FITNESS_USER",
+			"ROLE_WELLNESS_USER",
+			"ROLE_GARMIN_USER",
+			"ROLE_GCW_USER"
+		],
+		"privacy": {
+			"typeId": 1,
+			"typeKey": "public"
+		},
+		"userPro": false,
+		"hasVideo": false,
+		"isPurposeful": false,
+		"timeZoneId": 152,
+		"beginTimestamp": 1793879670000,
+		"sportTypeId": 1,
+		"avgPower": {
+			"source": "303.0",
+			"parsedValue": 303
+		},
+		"maxPower": {
+			"source": "509.0",
+			"parsedValue": 509
+		},
+		"aerobicTrainingEffect": 3.4000000953674316,
+		"anaerobicTrainingEffect": 2.0999999046325684,
+		"normPower": {
+			"source": "315.0",
+			"parsedValue": 315
+		},
+		"avgVerticalOscillation": 9.890000152587891,
+		"avgGroundContactTime": {
+			"source": "288.0",
+			"parsedValue": 288
+		},
+		"avgStrideLength": 109.1199951171875,
+		"vO2MaxValue": {
+			"source": "51.0",
+			"parsedValue": 51
+		},
+		"avgVerticalRatio": 9.069999694824219,
+		"workoutId": 3501410654,
+		"deviceId": 3501410654,
+		"minElevation": 237.8000030517578,
+		"maxElevation": 297.6000061035156,
+		"avgElevation": 267.75236597720743,
+		"maxDoubleCadence": {
+			"source": "168.0",
+			"parsedValue": 168
+		},
+		"isElevationCorrected": false,
+		"isDecoDive": false,
+		"summarizedDiveInfo": {
+			"summarizedDiveGases": []
+		},
+		"maxVerticalSpeed": 0.5999755859375,
+		"manufacturer": "GARMIN",
+		"locationName": "Windsor Heights",
+		"lapCount": 5,
+		"endLatitude": 41.60712922923267,
+		"endLongitude": -93.7148982938379,
+		"isAtpActivity": false,
+		"waterEstimated": {
+			"source": "505.0",
+			"parsedValue": 505
+		},
+		"trainingEffectLabel": "TEMPO",
+		"activityTrainingLoad": 126.75503540039062,
+		"minActivityLapDuration": 2.2339999675750732,
+		"aerobicTrainingEffectMessage": "IMPACTING_TEMPO_22",
+		"anaerobicTrainingEffectMessage": "MAINTAINING_ANAEROBIC_BASE_1",
+		"splitSummaries": [
+			{
+				"noOfSplits": 1,
+				"totalAscent": {
+					"source": "78.0",
+					"parsedValue": 78
+				},
+				"duration": 1922.2340087890625,
+				"splitType": "INTERVAL_ACTIVE",
+				"maxElevationGain": {
+					"source": "78.0",
+					"parsedValue": 78
+				},
+				"averageElevationGain": {
+					"source": "78.0",
+					"parsedValue": 78
+				},
+				"maxDistance": 5515,
+				"maxDistanceWithPrecision": 5515.7998046875,
+				"distance": 5515.7998046875,
+				"averageSpeed": 2.86899995803833,
+				"maxSpeed": 4.14300012588501,
+				"elevationLoss": {
+					"source": "95.0",
+					"parsedValue": 95
+				},
+				"avgStepFrequency": 157.265625,
+				"avgStepLength": 1.091199951171875,
+				"verticalRatio": 9.069999694824219,
+				"verticalOscillation": 9.890000152587891,
+				"avgGroundContactTime": {
+					"source": "288.0",
+					"parsedValue": 288
+				}
+			},
+			{
+				"noOfSplits": 1,
+				"totalAscent": {
+					"source": "78.0",
+					"parsedValue": 78
+				},
+				"duration": 1922.2139892578125,
+				"splitType": "RWD_RUN",
+				"maxElevationGain": {
+					"source": "78.0",
+					"parsedValue": 78
+				},
+				"averageElevationGain": {
+					"source": "78.0",
+					"parsedValue": 78
+				},
+				"maxDistance": 5515,
+				"maxDistanceWithPrecision": 5515.7998046875,
+				"distance": 5515.7998046875,
+				"averageSpeed": 2.869999885559082,
+				"maxSpeed": 4.14300012588501,
+				"elevationLoss": {
+					"source": "95.0",
+					"parsedValue": 95
+				},
+				"avgStepFrequency": 157.265625,
+				"avgStepLength": 1.091199951171875,
+				"verticalRatio": 9.069999694824219,
+				"verticalOscillation": 9.890000152587891,
+				"avgGroundContactTime": {
+					"source": "288.0",
+					"parsedValue": 288
+				}
+			}
+		],
+		"hasSplits": true,
+		"hasIntensityIntervals": false,
+		"isManualActivity": false,
+		"moderateIntensityMinutes": 1,
+		"vigorousIntensityMinutes": 30,
+		"avgGradeAdjustedSpeed": 2.9079999923706055,
+		"differenceBodyBattery": -10,
+		"hasHeatMap": false,
+		"fastestSplit_1000": 337.9590148925781,
+		"fastestSplit_1609": 547.7239990234375,
+		"fastestSplit_5000": 1744.60595703125,
+		"hrTimeInZone_1": 14.001,
+		"hrTimeInZone_2": 14.002,
+		"hrTimeInZone_3": 946.983,
+		"hrTimeInZone_4": 621.969,
+		"hrTimeInZone_5": 306.007,
+		"powerTimeInZone_1": 357.997,
+		"powerTimeInZone_2": 453.011,
+		"powerTimeInZone_3": 414.976,
+		"powerTimeInZone_4": 409.983,
+		"powerTimeInZone_5": 163.996,
+		"endTimeGMT": "2026-11-05 12:26:32",
+		"qualifyingDive": false,
+		"activityUUID": "9b9154ee-b6e1-44bc-8d90-55f9acd9be43",
+		"pr": false,
+		"favorite": false,
+		"purposeful": false,
+		"parent": false,
+		"decoDive": false,
+		"manualActivity": false,
+		"autoCalcCalories": false,
+		"elevationCorrected": false,
+		"atpActivity": false
+	},
+	{
+		"activityId": 24963055861,
+		"activityName": "Windsor Heights - Base",
+		"startTimeLocal": "2026-11-04 05:46:25",
+		"startTimeGMT": "2026-11-04 11:46:25",
+		"activityType": {
+			"typeId": 1,
+			"typeKey": "running",
+			"parentTypeId": 17,
+			"isHidden": false,
+			"restricted": false,
+			"trimmable": true
+		},
+		"eventType": {
+			"typeId": 9,
+			"typeKey": "uncategorized",
+			"sortOrder": 10
+		},
+		"isFavorite": false,
+		"isPR": false,
+		"isAutoCalcCalories": false,
+		"isParent": false,
+		"distance": 7998.52978515625,
+		"duration": 2725.574951171875,
+		"elapsedDuration": 2725.574951171875,
+		"movingDuration": 2722.8579711914062,
+		"elevationGain": {
+			"source": "119.0",
+			"parsedValue": 119
+		},
+		"elevationLoss": {
+			"source": "125.0",
+			"parsedValue": 125
+		},
+		"averageSpeed": 2.9349999427795406,
+		"maxSpeed": 3.368000030517578,
+		"startLatitude": 41.607025880366564,
+		"startLongitude": -93.71454231441021,
+		"hasPolyline": true,
+		"hasImages": false,
+		"ownerId": 83134634,
+		"ownerDisplayName": "8ee2fc52-fe2a-403a-9cc3-5113d520ab51",
+		"ownerFullName": "J Crain",
+		"ownerProfileImageUrlSmall": "https://s3.amazonaws.com/garmin-connect-prod/profile_images/49296e9c-0b78-4f95-8ba7-3b8d34eeb0c2-83134634.png",
+		"ownerProfileImageUrlMedium": "https://s3.amazonaws.com/garmin-connect-prod/profile_images/9436e55a-fce2-4a4f-9120-0db399d8af7f-83134634.png",
+		"ownerProfileImageUrlLarge": "https://s3.amazonaws.com/garmin-connect-prod/profile_images/6e981d00-5d23-4273-87f2-9c86bc6cc240-83134634.png",
+		"calories": {
+			"source": "488.0",
+			"parsedValue": 488
+		},
+		"bmrCalories": {
+			"source": "61.0",
+			"parsedValue": 61
+		},
+		"averageHR": {
+			"source": "128.0",
+			"parsedValue": 128
+		},
+		"maxHR": {
+			"source": "165.0",
+			"parsedValue": 165
+		},
+		"averageRunningCadenceInStepsPerMinute": 157.984375,
+		"maxRunningCadenceInStepsPerMinute": {
+			"source": "165.0",
+			"parsedValue": 165
+		},
+		"steps": 7156,
+		"userRoles": [
+			"SCOPE_ATP_READ",
+			"SCOPE_COMMUNITY_COURSE_ADMIN_READ",
+			"SCOPE_GCX_KID_WRITE",
+			"SCOPE_CIQ_APPSTORE_SERVICES_CREATE",
+			"SCOPE_DT_ACTIVE_INTELLIGENCE_READ",
+			"SCOPE_COMMUNITY_COURSE_WRITE",
+			"SCOPE_GCX_KID_ADMIN_READ",
+			"SCOPE_CONNECT_WEB_TEMPLATE_RENDER",
+			"SCOPE_ACTIVITY_DETECTION_READ",
+			"SCOPE_OMT_SUBSCRIPTION_ADMIN_READ",
+			"SCOPE_DI_OAUTH_2_MANAGED_STATUS_ADMIN_WRITE",
+			"SCOPE_CONNECT_READ",
+			"SCOPE_GCX_PET_READ",
+			"SCOPE_GOLF_API_READ",
+			"SCOPE_DI_OAUTH_2_DEVICE_REVOCATION_WRITE",
+			"SCOPE_GCX_PET_WRITE",
+			"SCOPE_DI_OAUTH_2_CREATE_DI_USER",
+			"SCOPE_DIVE_API_WRITE",
+			"SCOPE_DIVE_API_READ",
+			"SCOPE_DI_OAUTH_2_CLIENT_READ",
+			"SCOPE_CONNECT_WRITE",
+			"SCOPE_CONNECT_MCT_DAILY_LOG_READ",
+			"SCOPE_CONNECT_API_CREATE_UPDATE_USER",
+			"SCOPE_MESSAGE_GENERATION_READ",
+			"SCOPE_DI_OAUTH_2_CLIENT_REVOCATION_ADMIN",
+			"SCOPE_GCS_RACEINSIGHTS_ADMIN_READ",
+			"SCOPE_GCX_PET_ADMIN_READ",
+			"SCOPE_CONNECT_NON_SOCIAL_SHARED_READ",
+			"SCOPE_DI_OAUTH_2_PRERELEASE_PERMISSIONS_ADMIN_WRITE",
+			"SCOPE_DI_OAUTH_2_TOKEN_ADMIN",
+			"SCOPE_ATP_WRITE",
+			"SCOPE_GCX_KID_READ",
+			"ROLE_CONNECTUSER",
+			"ROLE_FITNESS_USER",
+			"ROLE_WELLNESS_USER",
+			"ROLE_GARMIN_USER",
+			"ROLE_GCW_USER"
+		],
+		"privacy": {
+			"typeId": 1,
+			"typeKey": "public"
+		},
+		"userPro": false,
+		"hasVideo": false,
+		"isPurposeful": false,
+		"timeZoneId": 152,
+		"beginTimestamp": 1793792785000,
+		"sportTypeId": 1,
+		"avgPower": {
+			"source": "312.0",
+			"parsedValue": 312
+		},
+		"maxPower": {
+			"source": "482.0",
+			"parsedValue": 482
+		},
+		"aerobicTrainingEffect": 3.0999999046325684,
+		"anaerobicTrainingEffect": {
+			"source": "0.0",
+			"parsedValue": 0
+		},
+		"normPower": {
+			"source": "325.0",
+			"parsedValue": 325
+		},
+		"avgVerticalOscillation": 9.980000305175782,
+		"avgGroundContactTime": 285.5,
+		"avgStrideLength": 111.35000000000001,
+		"vO2MaxValue": {
+			"source": "52.0",
+			"parsedValue": 52
+		},
+		"avgVerticalRatio": 8.960000038146973,
+		"workoutId": 3501410654,
+		"deviceId": 3501410654,
+		"minElevation": 224.8000030517578,
+		"maxElevation": 294.3999938964844,
+		"avgElevation": 258.6421860480081,
+		"maxDoubleCadence": {
+			"source": "165.0",
+			"parsedValue": 165
+		},
+		"isElevationCorrected": false,
+		"isDecoDive": false,
+		"summarizedDiveInfo": {
+			"summarizedDiveGases": []
+		},
+		"maxVerticalSpeed": 0.600006103515625,
+		"manufacturer": "GARMIN",
+		"locationName": "Windsor Heights",
+		"lapCount": 6,
+		"endLatitude": 41.60713911987841,
+		"endLongitude": -93.71475487947464,
+		"isAtpActivity": false,
+		"waterEstimated": {
+			"source": "690.0",
+			"parsedValue": 690
+		},
+		"trainingEffectLabel": "AEROBIC_BASE",
+		"activityTrainingLoad": 77.37486267089844,
+		"minActivityLapDuration": 25.575000762939453,
+		"aerobicTrainingEffectMessage": "IMPROVING_AEROBIC_BASE_8",
+		"anaerobicTrainingEffectMessage": "NO_ANAEROBIC_BENEFIT_0",
+		"splitSummaries": [
+			{
+				"noOfSplits": 1,
+				"totalAscent": {
+					"source": "119.0",
+					"parsedValue": 119
+				},
+				"duration": 2725.574951171875,
+				"splitType": "INTERVAL_ACTIVE",
+				"maxElevationGain": {
+					"source": "119.0",
+					"parsedValue": 119
+				},
+				"averageElevationGain": {
+					"source": "119.0",
+					"parsedValue": 119
+				},
+				"maxDistance": 7998,
+				"maxDistanceWithPrecision": 7998.52001953125,
+				"distance": 7998.52001953125,
+				"averageSpeed": 2.934999942779541,
+				"maxSpeed": 3.368000030517578,
+				"elevationLoss": {
+					"source": "125.0",
+					"parsedValue": 125
+				},
+				"avgStepFrequency": 157.984375,
+				"avgStepLength": 1.1135000000000002,
+				"verticalRatio": 8.960000038146973,
+				"verticalOscillation": 9.980000305175782,
+				"avgGroundContactTime": 285.5
+			},
+			{
+				"noOfSplits": 1,
+				"totalAscent": {
+					"source": "119.0",
+					"parsedValue": 119
+				},
+				"duration": 2725.56201171875,
+				"splitType": "RWD_RUN",
+				"maxElevationGain": {
+					"source": "119.0",
+					"parsedValue": 119
+				},
+				"averageElevationGain": {
+					"source": "119.0",
+					"parsedValue": 119
+				},
+				"maxDistance": 7998,
+				"maxDistanceWithPrecision": 7998.52001953125,
+				"distance": 7998.52001953125,
+				"averageSpeed": 2.934999942779541,
+				"maxSpeed": 3.368000030517578,
+				"elevationLoss": {
+					"source": "125.0",
+					"parsedValue": 125
+				},
+				"avgStepFrequency": 157.984375,
+				"avgStepLength": 1.1135000000000002,
+				"verticalRatio": 8.960000038146973,
+				"verticalOscillation": 9.980000305175782,
+				"avgGroundContactTime": 285.5
+			}
+		],
+		"hasSplits": true,
+		"hasIntensityIntervals": false,
+		"isManualActivity": false,
+		"moderateIntensityMinutes": 0,
+		"vigorousIntensityMinutes": 42,
+		"avgGradeAdjustedSpeed": 2.9849998950958248,
+		"differenceBodyBattery": -13,
+		"hasHeatMap": false,
+		"fastestSplit_1000": 327.7239990234375,
+		"fastestSplit_1609": 535.9219970703125,
+		"fastestSplit_5000": 1701.8289794921875,
+		"hrTimeInZone_1": 322.988,
+		"hrTimeInZone_2": 1447.991,
+		"hrTimeInZone_3": 531.47,
+		"hrTimeInZone_4": 409.988,
+		"hrTimeInZone_5": {
+			"source": "0.0",
+			"parsedValue": 0
+		},
+		"powerTimeInZone_1": 444.995,
+		"powerTimeInZone_2": 616.994,
+		"powerTimeInZone_3": 635.982,
+		"powerTimeInZone_4": 607.463,
+		"powerTimeInZone_5": 319.003,
+		"endTimeGMT": "2026-11-04 12:31:50",
+		"qualifyingDive": false,
+		"activityUUID": "672908db-a81e-4e64-b66a-4bf4a366d442",
+		"pr": false,
+		"favorite": false,
+		"purposeful": false,
+		"parent": false,
+		"decoDive": false,
+		"manualActivity": false,
+		"autoCalcCalories": false,
+		"elevationCorrected": false,
+		"atpActivity": false
+	},
+	{
+		"activityId": 24915893370,
+		"activityName": "Windsor Heights - Base",
+		"startTimeLocal": "2026-10-31 06:24:11",
+		"startTimeGMT": "2026-10-31 11:24:11",
+		"activityType": {
+			"typeId": 1,
+			"typeKey": "running",
+			"parentTypeId": 17,
+			"isHidden": false,
+			"restricted": false,
+			"trimmable": true
+		},
+		"eventType": {
+			"typeId": 9,
+			"typeKey": "uncategorized",
+			"sortOrder": 10
+		},
+		"isFavorite": false,
+		"isPR": false,
+		"isAutoCalcCalories": false,
+		"isParent": false,
+		"distance": 7083.56005859375,
+		"duration": 2521.93896484375,
+		"elapsedDuration": 2538.679931640625,
+		"movingDuration": 2518.063995361328,
+		"elevationGain": {
+			"source": "100.0",
+			"parsedValue": 100
+		},
+		"elevationLoss": {
+			"source": "91.0",
+			"parsedValue": 91
+		},
+		"averageSpeed": 2.809000015258789,
+		"maxSpeed": 3.1070001125335693,
+		"startLatitude": 41.607111962512136,
+		"startLongitude": -93.7145528756082,
+		"hasPolyline": true,
+		"hasImages": false,
+		"ownerId": 83134634,
+		"ownerDisplayName": "8ee2fc52-fe2a-403a-9cc3-5113d520ab51",
+		"ownerFullName": "J Crain",
+		"ownerProfileImageUrlSmall": "https://s3.amazonaws.com/garmin-connect-prod/profile_images/49296e9c-0b78-4f95-8ba7-3b8d34eeb0c2-83134634.png",
+		"ownerProfileImageUrlMedium": "https://s3.amazonaws.com/garmin-connect-prod/profile_images/9436e55a-fce2-4a4f-9120-0db399d8af7f-83134634.png",
+		"ownerProfileImageUrlLarge": "https://s3.amazonaws.com/garmin-connect-prod/profile_images/6e981d00-5d23-4273-87f2-9c86bc6cc240-83134634.png",
+		"calories": {
+			"source": "466.0",
+			"parsedValue": 466
+		},
+		"bmrCalories": {
+			"source": "57.0",
+			"parsedValue": 57
+		},
+		"averageHR": {
+			"source": "137.0",
+			"parsedValue": 137
+		},
+		"maxHR": {
+			"source": "169.0",
+			"parsedValue": 169
+		},
+		"averageRunningCadenceInStepsPerMinute": 156.28125,
+		"maxRunningCadenceInStepsPerMinute": {
+			"source": "171.0",
+			"parsedValue": 171
+		},
+		"steps": 6546,
+		"userRoles": [
+			"SCOPE_ATP_READ",
+			"SCOPE_COMMUNITY_COURSE_ADMIN_READ",
+			"SCOPE_GCX_KID_WRITE",
+			"SCOPE_CIQ_APPSTORE_SERVICES_CREATE",
+			"SCOPE_DT_ACTIVE_INTELLIGENCE_READ",
+			"SCOPE_COMMUNITY_COURSE_WRITE",
+			"SCOPE_GCX_KID_ADMIN_READ",
+			"SCOPE_CONNECT_WEB_TEMPLATE_RENDER",
+			"SCOPE_ACTIVITY_DETECTION_READ",
+			"SCOPE_OMT_SUBSCRIPTION_ADMIN_READ",
+			"SCOPE_DI_OAUTH_2_MANAGED_STATUS_ADMIN_WRITE",
+			"SCOPE_CONNECT_READ",
+			"SCOPE_GCX_PET_READ",
+			"SCOPE_GOLF_API_READ",
+			"SCOPE_DI_OAUTH_2_DEVICE_REVOCATION_WRITE",
+			"SCOPE_GCX_PET_WRITE",
+			"SCOPE_DI_OAUTH_2_CREATE_DI_USER",
+			"SCOPE_DIVE_API_WRITE",
+			"SCOPE_DIVE_API_READ",
+			"SCOPE_DI_OAUTH_2_CLIENT_READ",
+			"SCOPE_CONNECT_WRITE",
+			"SCOPE_CONNECT_MCT_DAILY_LOG_READ",
+			"SCOPE_CONNECT_API_CREATE_UPDATE_USER",
+			"SCOPE_MESSAGE_GENERATION_READ",
+			"SCOPE_DI_OAUTH_2_CLIENT_REVOCATION_ADMIN",
+			"SCOPE_GCS_RACEINSIGHTS_ADMIN_READ",
+			"SCOPE_GCX_PET_ADMIN_READ",
+			"SCOPE_CONNECT_NON_SOCIAL_SHARED_READ",
+			"SCOPE_DI_OAUTH_2_PRERELEASE_PERMISSIONS_ADMIN_WRITE",
+			"SCOPE_DI_OAUTH_2_TOKEN_ADMIN",
+			"SCOPE_ATP_WRITE",
+			"SCOPE_GCX_KID_READ",
+			"ROLE_CONNECTUSER",
+			"ROLE_FITNESS_USER",
+			"ROLE_WELLNESS_USER",
+			"ROLE_GARMIN_USER",
+			"ROLE_GCW_USER"
+		],
+		"privacy": {
+			"typeId": 1,
+			"typeKey": "public"
+		},
+		"userPro": false,
+		"hasVideo": false,
+		"isPurposeful": false,
+		"timeZoneId": 152,
+		"beginTimestamp": 1793445851000,
+		"sportTypeId": 1,
+		"avgPower": {
+			"source": "292.0",
+			"parsedValue": 292
+		},
+		"maxPower": {
+			"source": "452.0",
+			"parsedValue": 452
+		},
+		"aerobicTrainingEffect": 3.200000047683716,
+		"anaerobicTrainingEffect": {
+			"source": "0.0",
+			"parsedValue": 0
+		},
+		"normPower": {
+			"source": "305.0",
+			"parsedValue": 305
+		},
+		"avgVerticalOscillation": 9.85999984741211,
+		"avgGroundContactTime": 290.70001220703125,
+		"avgStrideLength": 107.68000488281251,
+		"vO2MaxValue": {
+			"source": "51.0",
+			"parsedValue": 51
+		},
+		"avgVerticalRatio": 9.15999984741211,
+		"workoutId": 3501410654,
+		"deviceId": 3501410654,
+		"minElevation": {
+			"source": "244.0",
+			"parsedValue": 244
+		},
+		"maxElevation": {
+			"source": "294.0",
+			"parsedValue": 294
+		},
+		"avgElevation": 262.63822407007785,
+		"maxDoubleCadence": {
+			"source": "171.0",
+			"parsedValue": 171
+		},
+		"isElevationCorrected": false,
+		"isDecoDive": false,
+		"summarizedDiveInfo": {
+			"summarizedDiveGases": []
+		},
+		"maxVerticalSpeed": 0.40002441406250006,
+		"manufacturer": "GARMIN",
+		"locationName": "Windsor Heights",
+		"lapCount": 6,
+		"endLatitude": 41.60714641213417,
+		"endLongitude": -93.71377168223262,
+		"isAtpActivity": false,
+		"waterEstimated": {
+			"source": "641.0",
+			"parsedValue": 641
+		},
+		"trainingEffectLabel": "AEROBIC_BASE",
+		"activityTrainingLoad": 83.68833923339844,
+		"minActivityLapDuration": 1.9390000104904175,
+		"aerobicTrainingEffectMessage": "IMPROVING_AEROBIC_BASE_8",
+		"anaerobicTrainingEffectMessage": "NO_ANAEROBIC_BENEFIT_0",
+		"splitSummaries": [
+			{
+				"noOfSplits": 2,
+				"totalAscent": {
+					"source": "0.0",
+					"parsedValue": 0
+				},
+				"duration": 2.8010001182556152,
+				"splitType": "RWD_WALK",
+				"maxElevationGain": {
+					"source": "0.0",
+					"parsedValue": 0
+				},
+				"averageElevationGain": {
+					"source": "0.0",
+					"parsedValue": 0
+				},
+				"maxDistance": 4,
+				"maxDistanceWithPrecision": 4.650000095367432,
+				"distance": 4.650000095367432,
+				"averageSpeed": 1.659999966621399,
+				"maxSpeed": 1.4559999704360962,
+				"elevationLoss": {
+					"source": "0.0",
+					"parsedValue": 0
+				},
+				"avgStepFrequency": {
+					"source": "0.0",
+					"parsedValue": 0
+				}
+			},
+			{
+				"noOfSplits": 2,
+				"totalAscent": {
+					"source": "100.0",
+					"parsedValue": 100
+				},
+				"duration": 2519.1240234375,
+				"splitType": "RWD_RUN",
+				"maxElevationGain": {
+					"source": "77.0",
+					"parsedValue": 77
+				},
+				"averageElevationGain": {
+					"source": "50.0",
+					"parsedValue": 50
+				},
+				"maxDistance": 6038,
+				"maxDistanceWithPrecision": 6038.419921875,
+				"distance": 7078.91015625,
+				"averageSpeed": 2.809999942779541,
+				"maxSpeed": 3.1070001125335693,
+				"elevationLoss": {
+					"source": "91.0",
+					"parsedValue": 91
+				},
+				"avgStepFrequency": 156.390625,
+				"avgStepLength": 1.076800048828125,
+				"verticalRatio": 9.15999984741211,
+				"verticalOscillation": 9.85999984741211,
+				"avgGroundContactTime": 290.70001220703125
+			},
+			{
+				"noOfSplits": 1,
+				"totalAscent": {
+					"source": "100.0",
+					"parsedValue": 100
+				},
+				"duration": 2521.93896484375,
+				"splitType": "INTERVAL_ACTIVE",
+				"maxElevationGain": {
+					"source": "100.0",
+					"parsedValue": 100
+				},
+				"averageElevationGain": {
+					"source": "100.0",
+					"parsedValue": 100
+				},
+				"maxDistance": 7083,
+				"maxDistanceWithPrecision": 7083.56005859375,
+				"distance": 7083.56005859375,
+				"averageSpeed": 2.809000015258789,
+				"maxSpeed": 3.1070001125335693,
+				"elevationLoss": {
+					"source": "91.0",
+					"parsedValue": 91
+				},
+				"avgStepFrequency": 156.265625,
+				"avgStepLength": 1.076800048828125,
+				"verticalRatio": 9.15999984741211,
+				"verticalOscillation": 9.85999984741211,
+				"avgGroundContactTime": 290.70001220703125
+			},
+			{
+				"noOfSplits": 1,
+				"duration": {
+					"source": "0.0",
+					"parsedValue": 0
+				},
+				"splitType": "RWD_STAND"
+			}
+		],
+		"hasSplits": true,
+		"hasIntensityIntervals": false,
+		"isManualActivity": false,
+		"moderateIntensityMinutes": 1,
+		"vigorousIntensityMinutes": 40,
+		"avgGradeAdjustedSpeed": 2.855999946594238,
+		"differenceBodyBattery": -14,
+		"hasHeatMap": false,
+		"fastestSplit_1000": 342.0690002441406,
+		"fastestSplit_1609": 556.8170166015625,
+		"fastestSplit_5000": 1760.3280029296875,
+		"hrTimeInZone_1": 15.001,
+		"hrTimeInZone_2": 837.979,
+		"hrTimeInZone_3": 1094.245,
+		"hrTimeInZone_4": 533.519,
+		"hrTimeInZone_5": {
+			"source": "18.0",
+			"parsedValue": 18
+		},
+		"powerTimeInZone_1": 790.311,
+		"powerTimeInZone_2": 799.993,
+		"powerTimeInZone_3": 293.985,
+		"powerTimeInZone_4": 424.999,
+		"powerTimeInZone_5": 138.002,
+		"endTimeGMT": "2026-10-31 12:06:29",
+		"qualifyingDive": false,
+		"activityUUID": "16219a5f-c237-4922-a0df-db70e245d036",
+		"pr": false,
+		"favorite": false,
+		"purposeful": false,
+		"parent": false,
+		"decoDive": false,
+		"manualActivity": false,
+		"autoCalcCalories": false,
+		"elevationCorrected": false,
+		"atpActivity": false
+	},
+	{
+		"activityId": 24891887333,
+		"activityName": "Windsor Heights - Base",
+		"startTimeLocal": "2026-10-29 05:40:14",
+		"startTimeGMT": "2026-10-29 10:40:14",
+		"activityType": {
+			"typeId": 1,
+			"typeKey": "running",
+			"parentTypeId": 17,
+			"isHidden": false,
+			"restricted": false,
+			"trimmable": true
+		},
+		"eventType": {
+			"typeId": 9,
+			"typeKey": "uncategorized",
+			"sortOrder": 10
+		},
+		"isFavorite": false,
+		"isPR": false,
+		"isAutoCalcCalories": false,
+		"isParent": false,
+		"distance": 5397.97998046875,
+		"duration": 1921.8070068359375,
+		"elapsedDuration": 1970.2900390625,
+		"movingDuration": {
+			"source": "1916.0",
+			"parsedValue": 1916
+		},
+		"elevationGain": {
+			"source": "79.0",
+			"parsedValue": 79
+		},
+		"elevationLoss": {
+			"source": "76.0",
+			"parsedValue": 76
+		},
+		"averageSpeed": 2.809000015258789,
+		"maxSpeed": 3.0880000591278076,
+		"startLatitude": 41.60708388313651,
+		"startLongitude": -93.71456787921488,
+		"hasPolyline": true,
+		"hasImages": false,
+		"ownerId": 83134634,
+		"ownerDisplayName": "8ee2fc52-fe2a-403a-9cc3-5113d520ab51",
+		"ownerFullName": "J Crain",
+		"ownerProfileImageUrlSmall": "https://s3.amazonaws.com/garmin-connect-prod/profile_images/49296e9c-0b78-4f95-8ba7-3b8d34eeb0c2-83134634.png",
+		"ownerProfileImageUrlMedium": "https://s3.amazonaws.com/garmin-connect-prod/profile_images/9436e55a-fce2-4a4f-9120-0db399d8af7f-83134634.png",
+		"ownerProfileImageUrlLarge": "https://s3.amazonaws.com/garmin-connect-prod/profile_images/6e981d00-5d23-4273-87f2-9c86bc6cc240-83134634.png",
+		"calories": {
+			"source": "337.0",
+			"parsedValue": 337
+		},
+		"bmrCalories": {
+			"source": "43.0",
+			"parsedValue": 43
+		},
+		"averageHR": {
+			"source": "128.0",
+			"parsedValue": 128
+		},
+		"maxHR": {
+			"source": "152.0",
+			"parsedValue": 152
+		},
+		"averageRunningCadenceInStepsPerMinute": 155.234375,
+		"maxRunningCadenceInStepsPerMinute": {
+			"source": "163.0",
+			"parsedValue": 163
+		},
+		"steps": 4970,
+		"userRoles": [
+			"SCOPE_ATP_READ",
+			"SCOPE_COMMUNITY_COURSE_ADMIN_READ",
+			"SCOPE_GCX_KID_WRITE",
+			"SCOPE_CIQ_APPSTORE_SERVICES_CREATE",
+			"SCOPE_DT_ACTIVE_INTELLIGENCE_READ",
+			"SCOPE_COMMUNITY_COURSE_WRITE",
+			"SCOPE_GCX_KID_ADMIN_READ",
+			"SCOPE_CONNECT_WEB_TEMPLATE_RENDER",
+			"SCOPE_ACTIVITY_DETECTION_READ",
+			"SCOPE_OMT_SUBSCRIPTION_ADMIN_READ",
+			"SCOPE_DI_OAUTH_2_MANAGED_STATUS_ADMIN_WRITE",
+			"SCOPE_CONNECT_READ",
+			"SCOPE_GCX_PET_READ",
+			"SCOPE_GOLF_API_READ",
+			"SCOPE_DI_OAUTH_2_DEVICE_REVOCATION_WRITE",
+			"SCOPE_GCX_PET_WRITE",
+			"SCOPE_DI_OAUTH_2_CREATE_DI_USER",
+			"SCOPE_DIVE_API_WRITE",
+			"SCOPE_DIVE_API_READ",
+			"SCOPE_DI_OAUTH_2_CLIENT_READ",
+			"SCOPE_CONNECT_WRITE",
+			"SCOPE_CONNECT_MCT_DAILY_LOG_READ",
+			"SCOPE_CONNECT_API_CREATE_UPDATE_USER",
+			"SCOPE_MESSAGE_GENERATION_READ",
+			"SCOPE_DI_OAUTH_2_CLIENT_REVOCATION_ADMIN",
+			"SCOPE_GCS_RACEINSIGHTS_ADMIN_READ",
+			"SCOPE_GCX_PET_ADMIN_READ",
+			"SCOPE_CONNECT_NON_SOCIAL_SHARED_READ",
+			"SCOPE_DI_OAUTH_2_PRERELEASE_PERMISSIONS_ADMIN_WRITE",
+			"SCOPE_DI_OAUTH_2_TOKEN_ADMIN",
+			"SCOPE_ATP_WRITE",
+			"SCOPE_GCX_KID_READ",
+			"ROLE_CONNECTUSER",
+			"ROLE_FITNESS_USER",
+			"ROLE_WELLNESS_USER",
+			"ROLE_GARMIN_USER",
+			"ROLE_GCW_USER"
+		],
+		"privacy": {
+			"typeId": 1,
+			"typeKey": "public"
+		},
+		"userPro": false,
+		"hasVideo": false,
+		"isPurposeful": false,
+		"timeZoneId": 152,
+		"beginTimestamp": 1793270414000,
+		"sportTypeId": 1,
+		"avgPower": {
+			"source": "292.0",
+			"parsedValue": 292
+		},
+		"maxPower": {
+			"source": "439.0",
+			"parsedValue": 439
+		},
+		"aerobicTrainingEffect": 2.9000000953674316,
+		"anaerobicTrainingEffect": {
+			"source": "0.0",
+			"parsedValue": 0
+		},
+		"normPower": {
+			"source": "304.0",
+			"parsedValue": 304
+		},
+		"avgVerticalOscillation": 9.91999969482422,
+		"avgGroundContactTime": 291.5,
+		"avgStrideLength": 108.35999755859376,
+		"vO2MaxValue": {
+			"source": "51.0",
+			"parsedValue": 51
+		},
+		"avgVerticalRatio": 9.149999618530273,
+		"workoutId": 3501410654,
+		"deviceId": 3501410654,
+		"minElevation": {
+			"source": "252.0",
+			"parsedValue": 252
+		},
+		"maxElevation": 295.6000061035156,
+		"avgElevation": 269.9221640516394,
+		"maxDoubleCadence": {
+			"source": "163.0",
+			"parsedValue": 163
+		},
+		"isElevationCorrected": false,
+		"isDecoDive": false,
+		"summarizedDiveInfo": {
+			"summarizedDiveGases": []
+		},
+		"maxVerticalSpeed": 0.40002441406250006,
+		"manufacturer": "GARMIN",
+		"locationName": "Windsor Heights",
+		"lapCount": 5,
+		"endLatitude": 41.60716795362532,
+		"endLongitude": -93.71438607573509,
+		"isAtpActivity": false,
+		"waterEstimated": {
+			"source": "492.0",
+			"parsedValue": 492
+		},
+		"trainingEffectLabel": "AEROBIC_BASE",
+		"activityTrainingLoad": 57.75433349609375,
+		"minActivityLapDuration": 1.8070000410079956,
+		"aerobicTrainingEffectMessage": "MAINTAINING_AEROBIC_FITNESS_1",
+		"anaerobicTrainingEffectMessage": "NO_ANAEROBIC_BENEFIT_0",
+		"splitSummaries": [
+			{
+				"noOfSplits": 4,
+				"totalAscent": {
+					"source": "0.0",
+					"parsedValue": 0
+				},
+				"duration": 7.447999954223633,
+				"splitType": "RWD_WALK",
+				"maxElevationGain": {
+					"source": "0.0",
+					"parsedValue": 0
+				},
+				"averageElevationGain": {
+					"source": "0.0",
+					"parsedValue": 0
+				},
+				"maxDistance": 11,
+				"maxDistanceWithPrecision": 11.029999732971191,
+				"distance": 15.449999809265137,
+				"averageSpeed": 2.0739998817443848,
+				"maxSpeed": 1.9589999914169312,
+				"elevationLoss": {
+					"source": "0.0",
+					"parsedValue": 0
+				},
+				"avgStepFrequency": {
+					"source": "115.0",
+					"parsedValue": 115
+				},
+				"avgStepLength": 0.929,
+				"verticalRatio": 6.619999885559082,
+				"verticalOscillation": 5.940000152587891
+			},
+			{
+				"noOfSplits": 1,
+				"totalAscent": {
+					"source": "79.0",
+					"parsedValue": 79
+				},
+				"duration": 1921.8070068359375,
+				"splitType": "INTERVAL_ACTIVE",
+				"maxElevationGain": {
+					"source": "79.0",
+					"parsedValue": 79
+				},
+				"averageElevationGain": {
+					"source": "79.0",
+					"parsedValue": 79
+				},
+				"maxDistance": 5397,
+				"maxDistanceWithPrecision": 5397.97998046875,
+				"distance": 5397.97998046875,
+				"averageSpeed": 2.809000015258789,
+				"maxSpeed": 3.0880000591278076,
+				"elevationLoss": {
+					"source": "76.0",
+					"parsedValue": 76
+				},
+				"avgStepFrequency": 155.21875,
+				"avgStepLength": 1.0835999755859376,
+				"verticalRatio": 9.149999618530273,
+				"verticalOscillation": 9.91999969482422,
+				"avgGroundContactTime": 291.5
+			},
+			{
+				"noOfSplits": 2,
+				"totalAscent": {
+					"source": "0.0",
+					"parsedValue": 0
+				},
+				"duration": {
+					"source": "3.0",
+					"parsedValue": 3
+				},
+				"splitType": "RWD_STAND",
+				"maxElevationGain": {
+					"source": "0.0",
+					"parsedValue": 0
+				},
+				"averageElevationGain": {
+					"source": "0.0",
+					"parsedValue": 0
+				},
+				"maxDistance": 7,
+				"maxDistanceWithPrecision": 7.210000038146973,
+				"distance": 7.210000038146973,
+				"averageSpeed": 2.4030001163482666,
+				"maxSpeed": 2.00600004196167,
+				"elevationLoss": {
+					"source": "0.0",
+					"parsedValue": 0
+				},
+				"avgStepFrequency": 51.65625
+			},
+			{
+				"noOfSplits": 5,
+				"totalAscent": {
+					"source": "79.0",
+					"parsedValue": 79
+				},
+				"duration": 1911.3399658203125,
+				"splitType": "RWD_RUN",
+				"maxElevationGain": {
+					"source": "29.0",
+					"parsedValue": 29
+				},
+				"averageElevationGain": {
+					"source": "16.0",
+					"parsedValue": 16
+				},
+				"maxDistance": 2759,
+				"maxDistanceWithPrecision": 2759.169921875,
+				"distance": 5375.31982421875,
+				"averageSpeed": 2.812000036239624,
+				"maxSpeed": 3.0880000591278076,
+				"elevationLoss": {
+					"source": "76.0",
+					"parsedValue": 76
+				},
+				"avgStepFrequency": 155.828125,
+				"avgStepLength": 1.083800048828125,
+				"verticalRatio": 9.15999984741211,
+				"verticalOscillation": 9.91999969482422,
+				"avgGroundContactTime": 291.5
+			}
+		],
+		"hasSplits": true,
+		"hasIntensityIntervals": false,
+		"isManualActivity": false,
+		"moderateIntensityMinutes": 3,
+		"vigorousIntensityMinutes": 29,
+		"avgGradeAdjustedSpeed": 2.8629999160766597,
+		"differenceBodyBattery": -10,
+		"hasHeatMap": false,
+		"fastestSplit_1000": 342.6300048828125,
+		"fastestSplit_1609": 557.4459838867188,
+		"fastestSplit_5000": 1816.0389404296875,
+		"hrTimeInZone_1": 43.831,
+		"hrTimeInZone_2": 1144.677,
+		"hrTimeInZone_3": 664.408,
+		"hrTimeInZone_4": {
+			"source": "41.0",
+			"parsedValue": 41
+		},
+		"hrTimeInZone_5": {
+			"source": "0.0",
+			"parsedValue": 0
+		},
+		"powerTimeInZone_1": 606.978,
+		"powerTimeInZone_2": 609.75,
+		"powerTimeInZone_3": 184.003,
+		"powerTimeInZone_4": 346.985,
+		"powerTimeInZone_5": 120.001,
+		"endTimeGMT": "2026-10-29 11:13:04",
+		"qualifyingDive": false,
+		"activityUUID": "5c1b0e0d-9bdf-405f-8ca9-e74327749858",
+		"pr": false,
+		"favorite": false,
+		"purposeful": false,
+		"parent": false,
+		"decoDive": false,
+		"manualActivity": false,
+		"autoCalcCalories": false,
+		"elevationCorrected": false,
+		"atpActivity": false
+	},
+	{
+		"activityId": 24880027076,
+		"activityName": "Windsor Heights - Base",
+		"startTimeLocal": "2026-10-28 05:39:02",
+		"startTimeGMT": "2026-10-28 10:39:02",
+		"activityType": {
+			"typeId": 1,
+			"typeKey": "running",
+			"parentTypeId": 17,
+			"isHidden": false,
+			"restricted": false,
+			"trimmable": true
+		},
+		"eventType": {
+			"typeId": 9,
+			"typeKey": "uncategorized",
+			"sortOrder": 10
+		},
+		"isFavorite": false,
+		"isPR": false,
+		"isAutoCalcCalories": false,
+		"isParent": false,
+		"distance": 5855.93017578125,
+		"duration": 2040.6669921875,
+		"elapsedDuration": 2040.6669921875,
+		"movingDuration": 2039.923011958599,
+		"elevationGain": {
+			"source": "120.0",
+			"parsedValue": 120
+		},
+		"elevationLoss": {
+			"source": "76.0",
+			"parsedValue": 76
+		},
+		"averageSpeed": 2.8699998855590816,
+		"maxSpeed": 3.2100000381469727,
+		"startLatitude": 41.60706385038793,
+		"startLongitude": -93.71455304324627,
+		"hasPolyline": true,
+		"hasImages": false,
+		"ownerId": 83134634,
+		"ownerDisplayName": "8ee2fc52-fe2a-403a-9cc3-5113d520ab51",
+		"ownerFullName": "J Crain",
+		"ownerProfileImageUrlSmall": "https://s3.amazonaws.com/garmin-connect-prod/profile_images/49296e9c-0b78-4f95-8ba7-3b8d34eeb0c2-83134634.png",
+		"ownerProfileImageUrlMedium": "https://s3.amazonaws.com/garmin-connect-prod/profile_images/9436e55a-fce2-4a4f-9120-0db399d8af7f-83134634.png",
+		"ownerProfileImageUrlLarge": "https://s3.amazonaws.com/garmin-connect-prod/profile_images/6e981d00-5d23-4273-87f2-9c86bc6cc240-83134634.png",
+		"calories": {
+			"source": "374.0",
+			"parsedValue": 374
+		},
+		"bmrCalories": {
+			"source": "46.0",
+			"parsedValue": 46
+		},
+		"averageHR": {
+			"source": "136.0",
+			"parsedValue": 136
+		},
+		"maxHR": {
+			"source": "173.0",
+			"parsedValue": 173
+		},
+		"averageRunningCadenceInStepsPerMinute": 156.421875,
+		"maxRunningCadenceInStepsPerMinute": {
+			"source": "169.0",
+			"parsedValue": 169
+		},
+		"steps": 5294,
+		"userRoles": [
+			"SCOPE_ATP_READ",
+			"SCOPE_COMMUNITY_COURSE_ADMIN_READ",
+			"SCOPE_GCX_KID_WRITE",
+			"SCOPE_CIQ_APPSTORE_SERVICES_CREATE",
+			"SCOPE_DT_ACTIVE_INTELLIGENCE_READ",
+			"SCOPE_COMMUNITY_COURSE_WRITE",
+			"SCOPE_GCX_KID_ADMIN_READ",
+			"SCOPE_CONNECT_WEB_TEMPLATE_RENDER",
+			"SCOPE_ACTIVITY_DETECTION_READ",
+			"SCOPE_OMT_SUBSCRIPTION_ADMIN_READ",
+			"SCOPE_DI_OAUTH_2_MANAGED_STATUS_ADMIN_WRITE",
+			"SCOPE_CONNECT_READ",
+			"SCOPE_GCX_PET_READ",
+			"SCOPE_GOLF_API_READ",
+			"SCOPE_DI_OAUTH_2_DEVICE_REVOCATION_WRITE",
+			"SCOPE_GCX_PET_WRITE",
+			"SCOPE_DI_OAUTH_2_CREATE_DI_USER",
+			"SCOPE_DIVE_API_WRITE",
+			"SCOPE_DIVE_API_READ",
+			"SCOPE_DI_OAUTH_2_CLIENT_READ",
+			"SCOPE_CONNECT_WRITE",
+			"SCOPE_CONNECT_MCT_DAILY_LOG_READ",
+			"SCOPE_CONNECT_API_CREATE_UPDATE_USER",
+			"SCOPE_MESSAGE_GENERATION_READ",
+			"SCOPE_DI_OAUTH_2_CLIENT_REVOCATION_ADMIN",
+			"SCOPE_GCS_RACEINSIGHTS_ADMIN_READ",
+			"SCOPE_GCX_PET_ADMIN_READ",
+			"SCOPE_CONNECT_NON_SOCIAL_SHARED_READ",
+			"SCOPE_DI_OAUTH_2_PRERELEASE_PERMISSIONS_ADMIN_WRITE",
+			"SCOPE_DI_OAUTH_2_TOKEN_ADMIN",
+			"SCOPE_ATP_WRITE",
+			"SCOPE_GCX_KID_READ",
+			"ROLE_CONNECTUSER",
+			"ROLE_FITNESS_USER",
+			"ROLE_WELLNESS_USER",
+			"ROLE_GARMIN_USER",
+			"ROLE_GCW_USER"
+		],
+		"privacy": {
+			"typeId": 1,
+			"typeKey": "public"
+		},
+		"userPro": false,
+		"hasVideo": false,
+		"isPurposeful": false,
+		"timeZoneId": 152,
+		"beginTimestamp": 1793183942000,
+		"sportTypeId": 1,
+		"avgPower": {
+			"source": "298.0",
+			"parsedValue": 298
+		},
+		"maxPower": {
+			"source": "460.0",
+			"parsedValue": 460
+		},
+		"aerobicTrainingEffect": 3.0999999046325684,
+		"anaerobicTrainingEffect": {
+			"source": "0.0",
+			"parsedValue": 0
+		},
+		"normPower": {
+			"source": "308.0",
+			"parsedValue": 308
+		},
+		"avgVerticalOscillation": 9.980000305175782,
+		"avgGroundContactTime": 289.3999938964844,
+		"avgStrideLength": 110.10999755859376,
+		"vO2MaxValue": {
+			"source": "51.0",
+			"parsedValue": 51
+		},
+		"avgVerticalRatio": 9.069999694824219,
+		"workoutId": 3501410654,
+		"deviceId": 3501410654,
+		"minElevation": 246.60000610351562,
+		"maxElevation": 293.3999938964844,
+		"avgElevation": 265.2516668731091,
+		"maxDoubleCadence": {
+			"source": "169.0",
+			"parsedValue": 169
+		},
+		"isElevationCorrected": false,
+		"isDecoDive": false,
+		"summarizedDiveInfo": {
+			"summarizedDiveGases": []
+		},
+		"maxVerticalSpeed": 0.40002441406250006,
+		"manufacturer": "GARMIN",
+		"locationName": "Windsor Heights",
+		"lapCount": 5,
+		"endLatitude": 41.60716510377824,
+		"endLongitude": -93.71449587866664,
+		"isAtpActivity": false,
+		"waterEstimated": {
+			"source": "537.0",
+			"parsedValue": 537
+		},
+		"trainingEffectLabel": "TEMPO",
+		"activityTrainingLoad": 72.0252685546875,
+		"minActivityLapDuration": 0.6669999957084656,
+		"aerobicTrainingEffectMessage": "IMPROVING_AEROBIC_FITNESS_2",
+		"anaerobicTrainingEffectMessage": "NO_ANAEROBIC_BENEFIT_0",
+		"splitSummaries": [
+			{
+				"noOfSplits": 1,
+				"totalAscent": {
+					"source": "120.0",
+					"parsedValue": 120
+				},
+				"duration": 2040.6669921875,
+				"splitType": "INTERVAL_ACTIVE",
+				"maxElevationGain": {
+					"source": "120.0",
+					"parsedValue": 120
+				},
+				"averageElevationGain": {
+					"source": "120.0",
+					"parsedValue": 120
+				},
+				"maxDistance": 5855,
+				"maxDistanceWithPrecision": 5855.919921875,
+				"distance": 5855.919921875,
+				"averageSpeed": 2.869999885559082,
+				"maxSpeed": 3.2100000381469727,
+				"elevationLoss": {
+					"source": "76.0",
+					"parsedValue": 76
+				},
+				"avgStepFrequency": 156.421875,
+				"avgStepLength": 1.1010999755859376,
+				"verticalRatio": 9.069999694824219,
+				"verticalOscillation": 9.980000305175782,
+				"avgGroundContactTime": 289.3999938964844
+			},
+			{
+				"noOfSplits": 1,
+				"totalAscent": {
+					"source": "120.0",
+					"parsedValue": 120
+				},
+				"duration": 2040.18896484375,
+				"splitType": "RWD_RUN",
+				"maxElevationGain": {
+					"source": "120.0",
+					"parsedValue": 120
+				},
+				"averageElevationGain": {
+					"source": "120.0",
+					"parsedValue": 120
+				},
+				"maxDistance": 5855,
+				"maxDistanceWithPrecision": 5855.919921875,
+				"distance": 5855.919921875,
+				"averageSpeed": 2.869999885559082,
+				"maxSpeed": 3.2100000381469727,
+				"elevationLoss": {
+					"source": "76.0",
+					"parsedValue": 76
+				},
+				"avgStepFrequency": 156.421875,
+				"avgStepLength": 1.1010999755859376,
+				"verticalRatio": 9.069999694824219,
+				"verticalOscillation": 9.980000305175782,
+				"avgGroundContactTime": 289.3999938964844
+			}
+		],
+		"hasSplits": true,
+		"hasIntensityIntervals": false,
+		"isManualActivity": false,
+		"moderateIntensityMinutes": 1,
+		"vigorousIntensityMinutes": 32,
+		"avgGradeAdjustedSpeed": 2.914000034332275,
+		"differenceBodyBattery": -11,
+		"hasHeatMap": false,
+		"fastestSplit_1000": 336.24200439453125,
+		"fastestSplit_1609": 544.6270141601562,
+		"fastestSplit_5000": 1725.4150390625,
+		"hrTimeInZone_1": 13.999,
+		"hrTimeInZone_2": 867.988,
+		"hrTimeInZone_3": 789.45,
+		"hrTimeInZone_4": 269.004,
+		"hrTimeInZone_5": 78.999,
+		"powerTimeInZone_1": 483.414,
+		"powerTimeInZone_2": 584.576,
+		"powerTimeInZone_3": 643.449,
+		"powerTimeInZone_4": 196.999,
+		"powerTimeInZone_5": 126.002,
+		"endTimeGMT": "2026-10-28 11:13:02",
+		"qualifyingDive": false,
+		"activityUUID": "5fda8d13-406e-4d92-805a-3f61bb13d902",
+		"pr": false,
+		"favorite": false,
+		"purposeful": false,
+		"parent": false,
+		"decoDive": false,
+		"manualActivity": false,
+		"autoCalcCalories": false,
+		"elevationCorrected": false,
+		"atpActivity": false
+	},
+	{
+		"activityId": 24867088300,
+		"activityName": "Windsor Heights - Recovery",
+		"startTimeLocal": "2026-10-27 04:59:42",
+		"startTimeGMT": "2026-10-27 09:59:42",
+		"activityType": {
+			"typeId": 1,
+			"typeKey": "running",
+			"parentTypeId": 17,
+			"isHidden": false,
+			"restricted": false,
+			"trimmable": true
+		},
+		"eventType": {
+			"typeId": 9,
+			"typeKey": "uncategorized",
+			"sortOrder": 10
+		},
+		"isFavorite": false,
+		"isPR": false,
+		"isAutoCalcCalories": false,
+		"isParent": false,
+		"distance": 3321.85009765625,
+		"duration": 1320.93701171875,
+		"elapsedDuration": 1320.93701171875,
+		"movingDuration": 1320.1759831309319,
+		"elevationGain": {
+			"source": "51.0",
+			"parsedValue": 51
+		},
+		"elevationLoss": {
+			"source": "50.0",
+			"parsedValue": 50
+		},
+		"averageSpeed": 2.515000104904175,
+		"maxSpeed": 2.733999967575073,
+		"startLatitude": 41.6070653591305,
+		"startLongitude": -93.71454357169569,
+		"hasPolyline": true,
+		"hasImages": false,
+		"ownerId": 83134634,
+		"ownerDisplayName": "8ee2fc52-fe2a-403a-9cc3-5113d520ab51",
+		"ownerFullName": "J Crain",
+		"ownerProfileImageUrlSmall": "https://s3.amazonaws.com/garmin-connect-prod/profile_images/49296e9c-0b78-4f95-8ba7-3b8d34eeb0c2-83134634.png",
+		"ownerProfileImageUrlMedium": "https://s3.amazonaws.com/garmin-connect-prod/profile_images/9436e55a-fce2-4a4f-9120-0db399d8af7f-83134634.png",
+		"ownerProfileImageUrlLarge": "https://s3.amazonaws.com/garmin-connect-prod/profile_images/6e981d00-5d23-4273-87f2-9c86bc6cc240-83134634.png",
+		"calories": {
+			"source": "218.0",
+			"parsedValue": 218
+		},
+		"bmrCalories": {
+			"source": "30.0",
+			"parsedValue": 30
+		},
+		"averageHR": {
+			"source": "121.0",
+			"parsedValue": 121
+		},
+		"maxHR": {
+			"source": "145.0",
+			"parsedValue": 145
+		},
+		"averageRunningCadenceInStepsPerMinute": 151.703125,
+		"maxRunningCadenceInStepsPerMinute": {
+			"source": "159.0",
+			"parsedValue": 159
+		},
+		"steps": 3330,
+		"userRoles": [
+			"SCOPE_ATP_READ",
+			"SCOPE_COMMUNITY_COURSE_ADMIN_READ",
+			"SCOPE_GCX_KID_WRITE",
+			"SCOPE_CIQ_APPSTORE_SERVICES_CREATE",
+			"SCOPE_DT_ACTIVE_INTELLIGENCE_READ",
+			"SCOPE_COMMUNITY_COURSE_WRITE",
+			"SCOPE_GCX_KID_ADMIN_READ",
+			"SCOPE_CONNECT_WEB_TEMPLATE_RENDER",
+			"SCOPE_ACTIVITY_DETECTION_READ",
+			"SCOPE_OMT_SUBSCRIPTION_ADMIN_READ",
+			"SCOPE_DI_OAUTH_2_MANAGED_STATUS_ADMIN_WRITE",
+			"SCOPE_CONNECT_READ",
+			"SCOPE_GCX_PET_READ",
+			"SCOPE_GOLF_API_READ",
+			"SCOPE_DI_OAUTH_2_DEVICE_REVOCATION_WRITE",
+			"SCOPE_GCX_PET_WRITE",
+			"SCOPE_DI_OAUTH_2_CREATE_DI_USER",
+			"SCOPE_DIVE_API_WRITE",
+			"SCOPE_DIVE_API_READ",
+			"SCOPE_DI_OAUTH_2_CLIENT_READ",
+			"SCOPE_CONNECT_WRITE",
+			"SCOPE_CONNECT_MCT_DAILY_LOG_READ",
+			"SCOPE_CONNECT_API_CREATE_UPDATE_USER",
+			"SCOPE_MESSAGE_GENERATION_READ",
+			"SCOPE_DI_OAUTH_2_CLIENT_REVOCATION_ADMIN",
+			"SCOPE_GCS_RACEINSIGHTS_ADMIN_READ",
+			"SCOPE_GCX_PET_ADMIN_READ",
+			"SCOPE_CONNECT_NON_SOCIAL_SHARED_READ",
+			"SCOPE_DI_OAUTH_2_PRERELEASE_PERMISSIONS_ADMIN_WRITE",
+			"SCOPE_DI_OAUTH_2_TOKEN_ADMIN",
+			"SCOPE_ATP_WRITE",
+			"SCOPE_GCX_KID_READ",
+			"ROLE_CONNECTUSER",
+			"ROLE_FITNESS_USER",
+			"ROLE_WELLNESS_USER",
+			"ROLE_GARMIN_USER",
+			"ROLE_GCW_USER"
+		],
+		"privacy": {
+			"typeId": 1,
+			"typeKey": "public"
+		},
+		"userPro": false,
+		"hasVideo": false,
+		"isPurposeful": false,
+		"timeZoneId": 152,
+		"beginTimestamp": 1793095182000,
+		"sportTypeId": 1,
+		"avgPower": {
+			"source": "266.0",
+			"parsedValue": 266
+		},
+		"maxPower": {
+			"source": "374.0",
+			"parsedValue": 374
+		},
+		"aerobicTrainingEffect": 2.299999952316284,
+		"anaerobicTrainingEffect": {
+			"source": "0.0",
+			"parsedValue": 0
+		},
+		"normPower": {
+			"source": "276.0",
+			"parsedValue": 276
+		},
+		"avgVerticalOscillation": 9.59000015258789,
+		"avgGroundContactTime": 306.8999938964844,
+		"avgStrideLength": 99.07999877929689,
+		"vO2MaxValue": {
+			"source": "51.0",
+			"parsedValue": 51
+		},
+		"avgVerticalRatio": 9.680000305175781,
+		"workoutId": 3501410654,
+		"deviceId": 3501410654,
+		"minElevation": 251.39999389648438,
+		"maxElevation": 285.3999938964844,
+		"avgElevation": 267.0095384527029,
+		"maxDoubleCadence": {
+			"source": "159.0",
+			"parsedValue": 159
+		},
+		"isElevationCorrected": false,
+		"isDecoDive": false,
+		"summarizedDiveInfo": {
+			"summarizedDiveGases": []
+		},
+		"maxVerticalSpeed": 0.40002441406250006,
+		"manufacturer": "GARMIN",
+		"locationName": "Windsor Heights",
+		"lapCount": 4,
+		"endLatitude": 41.60713668912649,
+		"endLongitude": -93.71456603519619,
+		"isAtpActivity": false,
+		"waterEstimated": {
+			"source": "327.0",
+			"parsedValue": 327
+		},
+		"trainingEffectLabel": "RECOVERY",
+		"activityTrainingLoad": 33.992523193359375,
+		"minActivityLapDuration": 0.9369999766349792,
+		"aerobicTrainingEffectMessage": "MINOR_AEROBIC_BENEFIT_0",
+		"anaerobicTrainingEffectMessage": "NO_ANAEROBIC_BENEFIT_0",
+		"splitSummaries": [
+			{
+				"noOfSplits": 1,
+				"totalAscent": {
+					"source": "51.0",
+					"parsedValue": 51
+				},
+				"duration": 1320.93701171875,
+				"splitType": "INTERVAL_ACTIVE",
+				"maxElevationGain": {
+					"source": "51.0",
+					"parsedValue": 51
+				},
+				"averageElevationGain": {
+					"source": "51.0",
+					"parsedValue": 51
+				},
+				"maxDistance": 3321,
+				"maxDistanceWithPrecision": 3321.85009765625,
+				"distance": 3321.85009765625,
+				"averageSpeed": 2.515000104904175,
+				"maxSpeed": 2.7339999675750732,
+				"elevationLoss": {
+					"source": "50.0",
+					"parsedValue": 50
+				},
+				"avgStepFrequency": 151.6875,
+				"avgStepLength": 0.9907999877929689,
+				"verticalRatio": 9.680000305175781,
+				"verticalOscillation": 9.59000015258789,
+				"avgGroundContactTime": 306.8999938964844
+			},
+			{
+				"noOfSplits": 1,
+				"totalAscent": {
+					"source": "51.0",
+					"parsedValue": 51
+				},
+				"duration": 1320.91796875,
+				"splitType": "RWD_RUN",
+				"maxElevationGain": {
+					"source": "51.0",
+					"parsedValue": 51
+				},
+				"averageElevationGain": {
+					"source": "51.0",
+					"parsedValue": 51
+				},
+				"maxDistance": 3321,
+				"maxDistanceWithPrecision": 3321.85009765625,
+				"distance": 3321.85009765625,
+				"averageSpeed": 2.515000104904175,
+				"maxSpeed": 2.7339999675750732,
+				"elevationLoss": {
+					"source": "50.0",
+					"parsedValue": 50
+				},
+				"avgStepFrequency": 151.6875,
+				"avgStepLength": 0.9907999877929689,
+				"verticalRatio": 9.680000305175781,
+				"verticalOscillation": 9.59000015258789,
+				"avgGroundContactTime": 306.8999938964844
+			}
+		],
+		"hasSplits": true,
+		"hasIntensityIntervals": false,
+		"isManualActivity": false,
+		"moderateIntensityMinutes": 2,
+		"vigorousIntensityMinutes": 19,
+		"avgGradeAdjustedSpeed": 2.571000099182129,
+		"differenceBodyBattery": -8,
+		"hasHeatMap": false,
+		"fastestSplit_1000": 390.77099609375,
+		"fastestSplit_1609": {
+			"source": "632.0",
+			"parsedValue": 632
+		},
+		"hrTimeInZone_1": {
+			"source": "189.0",
+			"parsedValue": 189
+		},
+		"hrTimeInZone_2": 897.981,
+		"hrTimeInZone_3": 205.082,
+		"hrTimeInZone_4": {
+			"source": "0.0",
+			"parsedValue": 0
+		},
+		"hrTimeInZone_5": {
+			"source": "0.0",
+			"parsedValue": 0
+		},
+		"powerTimeInZone_1": 677.987,
+		"powerTimeInZone_2": 249.005,
+		"powerTimeInZone_3": 182.071,
+		"powerTimeInZone_4": {
+			"source": "121.0",
+			"parsedValue": 121
+		},
+		"powerTimeInZone_5": {
+			"source": "0.0",
+			"parsedValue": 0
+		},
+		"endTimeGMT": "2026-10-27 10:21:42",
+		"qualifyingDive": false,
+		"activityUUID": "041e129c-d00d-4f85-ac39-352e31f57836",
+		"pr": false,
+		"favorite": false,
+		"purposeful": false,
+		"parent": false,
+		"decoDive": false,
+		"manualActivity": false,
+		"autoCalcCalories": false,
+		"elevationCorrected": false,
+		"atpActivity": false
+	},
+	{
+		"activityId": 24855949007,
+		"activityName": "Windsor Heights - Recovery",
+		"startTimeLocal": "2026-10-26 05:51:07",
+		"startTimeGMT": "2026-10-26 10:51:07",
+		"activityType": {
+			"typeId": 1,
+			"typeKey": "running",
+			"parentTypeId": 17,
+			"isHidden": false,
+			"restricted": false,
+			"trimmable": true
+		},
+		"eventType": {
+			"typeId": 9,
+			"typeKey": "uncategorized",
+			"sortOrder": 10
+		},
+		"isFavorite": false,
+		"isPR": false,
+		"isAutoCalcCalories": false,
+		"isParent": false,
+		"distance": 3322.760009765625,
+		"duration": 1322.0479736328125,
+		"elapsedDuration": 1322.0479736328125,
+		"movingDuration": 1320.6419982910156,
+		"elevationGain": {
+			"source": "67.0",
+			"parsedValue": 67
+		},
+		"elevationLoss": {
+			"source": "45.0",
+			"parsedValue": 45
+		},
+		"averageSpeed": 2.513000011444092,
+		"maxSpeed": 2.8459999561309814,
+		"startLatitude": 41.607128558680415,
+		"startLongitude": -93.71456963941455,
+		"hasPolyline": true,
+		"hasImages": false,
+		"ownerId": 83134634,
+		"ownerDisplayName": "8ee2fc52-fe2a-403a-9cc3-5113d520ab51",
+		"ownerFullName": "J Crain",
+		"ownerProfileImageUrlSmall": "https://s3.amazonaws.com/garmin-connect-prod/profile_images/49296e9c-0b78-4f95-8ba7-3b8d34eeb0c2-83134634.png",
+		"ownerProfileImageUrlMedium": "https://s3.amazonaws.com/garmin-connect-prod/profile_images/9436e55a-fce2-4a4f-9120-0db399d8af7f-83134634.png",
+		"ownerProfileImageUrlLarge": "https://s3.amazonaws.com/garmin-connect-prod/profile_images/6e981d00-5d23-4273-87f2-9c86bc6cc240-83134634.png",
+		"calories": {
+			"source": "232.0",
+			"parsedValue": 232
+		},
+		"bmrCalories": {
+			"source": "30.0",
+			"parsedValue": 30
+		},
+		"averageHR": {
+			"source": "132.0",
+			"parsedValue": 132
+		},
+		"maxHR": {
+			"source": "157.0",
+			"parsedValue": 157
+		},
+		"averageRunningCadenceInStepsPerMinute": 153.546875,
+		"maxRunningCadenceInStepsPerMinute": {
+			"source": "167.0",
+			"parsedValue": 167
+		},
+		"steps": 3346,
+		"userRoles": [
+			"SCOPE_ATP_READ",
+			"SCOPE_COMMUNITY_COURSE_ADMIN_READ",
+			"SCOPE_GCX_KID_WRITE",
+			"SCOPE_CIQ_APPSTORE_SERVICES_CREATE",
+			"SCOPE_DT_ACTIVE_INTELLIGENCE_READ",
+			"SCOPE_COMMUNITY_COURSE_WRITE",
+			"SCOPE_GCX_KID_ADMIN_READ",
+			"SCOPE_CONNECT_WEB_TEMPLATE_RENDER",
+			"SCOPE_ACTIVITY_DETECTION_READ",
+			"SCOPE_OMT_SUBSCRIPTION_ADMIN_READ",
+			"SCOPE_DI_OAUTH_2_MANAGED_STATUS_ADMIN_WRITE",
+			"SCOPE_CONNECT_READ",
+			"SCOPE_GCX_PET_READ",
+			"SCOPE_GOLF_API_READ",
+			"SCOPE_DI_OAUTH_2_DEVICE_REVOCATION_WRITE",
+			"SCOPE_GCX_PET_WRITE",
+			"SCOPE_DI_OAUTH_2_CREATE_DI_USER",
+			"SCOPE_DIVE_API_WRITE",
+			"SCOPE_DIVE_API_READ",
+			"SCOPE_DI_OAUTH_2_CLIENT_READ",
+			"SCOPE_CONNECT_WRITE",
+			"SCOPE_CONNECT_MCT_DAILY_LOG_READ",
+			"SCOPE_CONNECT_API_CREATE_UPDATE_USER",
+			"SCOPE_MESSAGE_GENERATION_READ",
+			"SCOPE_DI_OAUTH_2_CLIENT_REVOCATION_ADMIN",
+			"SCOPE_GCS_RACEINSIGHTS_ADMIN_READ",
+			"SCOPE_GCX_PET_ADMIN_READ",
+			"SCOPE_CONNECT_NON_SOCIAL_SHARED_READ",
+			"SCOPE_DI_OAUTH_2_PRERELEASE_PERMISSIONS_ADMIN_WRITE",
+			"SCOPE_DI_OAUTH_2_TOKEN_ADMIN",
+			"SCOPE_ATP_WRITE",
+			"SCOPE_GCX_KID_READ",
+			"ROLE_CONNECTUSER",
+			"ROLE_FITNESS_USER",
+			"ROLE_WELLNESS_USER",
+			"ROLE_GARMIN_USER",
+			"ROLE_GCW_USER"
+		],
+		"privacy": {
+			"typeId": 1,
+			"typeKey": "public"
+		},
+		"userPro": false,
+		"hasVideo": false,
+		"isPurposeful": false,
+		"timeZoneId": 152,
+		"beginTimestamp": 1793011867000,
+		"sportTypeId": 1,
+		"avgPower": {
+			"source": "275.0",
+			"parsedValue": 275
+		},
+		"maxPower": {
+			"source": "393.0",
+			"parsedValue": 393
+		},
+		"aerobicTrainingEffect": 2.5999999046325684,
+		"anaerobicTrainingEffect": {
+			"source": "0.0",
+			"parsedValue": 0
+		},
+		"normPower": {
+			"source": "286.0",
+			"parsedValue": 286
+		},
+		"avgVerticalOscillation": 9.480000305175782,
+		"avgGroundContactTime": 304.5,
+		"avgStrideLength": 97.99000244140626,
+		"vO2MaxValue": {
+			"source": "51.0",
+			"parsedValue": 51
+		},
+		"avgVerticalRatio": 9.680000305175781,
+		"workoutId": 3501410654,
+		"deviceId": 3501410654,
+		"minElevation": 242.39999389648438,
+		"maxElevation": 288.79998779296875,
+		"avgElevation": 268.96429674203387,
+		"maxDoubleCadence": {
+			"source": "167.0",
+			"parsedValue": 167
+		},
+		"isElevationCorrected": false,
+		"isDecoDive": false,
+		"summarizedDiveInfo": {
+			"summarizedDiveGases": []
+		},
+		"maxVerticalSpeed": 0.4000091552734375,
+		"manufacturer": "GARMIN",
+		"locationName": "Windsor Heights",
+		"lapCount": 4,
+		"endLatitude": 41.607155883684754,
+		"endLongitude": -93.71478312648833,
+		"isAtpActivity": false,
+		"waterEstimated": {
+			"source": "315.0",
+			"parsedValue": 315
+		},
+		"trainingEffectLabel": "AEROBIC_BASE",
+		"activityTrainingLoad": 45.260101318359375,
+		"minActivityLapDuration": 2.0480000972747803,
+		"aerobicTrainingEffectMessage": "MAINTAINING_AEROBIC_FITNESS_1",
+		"anaerobicTrainingEffectMessage": "NO_ANAEROBIC_BENEFIT_0",
+		"splitSummaries": [
+			{
+				"noOfSplits": 1,
+				"totalAscent": {
+					"source": "67.0",
+					"parsedValue": 67
+				},
+				"duration": 1322.0479736328125,
+				"splitType": "INTERVAL_ACTIVE",
+				"maxElevationGain": {
+					"source": "67.0",
+					"parsedValue": 67
+				},
+				"averageElevationGain": {
+					"source": "67.0",
+					"parsedValue": 67
+				},
+				"maxDistance": 3322,
+				"maxDistanceWithPrecision": 3322.760009765625,
+				"distance": 3322.760009765625,
+				"averageSpeed": 2.513000011444092,
+				"maxSpeed": 2.8459999561309814,
+				"elevationLoss": {
+					"source": "45.0",
+					"parsedValue": 45
+				},
+				"avgStepFrequency": 153.546875,
+				"avgStepLength": 0.9799000244140627,
+				"verticalRatio": 9.680000305175781,
+				"verticalOscillation": 9.480000305175782,
+				"avgGroundContactTime": 304.5
+			},
+			{
+				"noOfSplits": 2,
+				"totalAscent": {
+					"source": "67.0",
+					"parsedValue": 67
+				},
+				"duration": 1322.0279541015625,
+				"splitType": "RWD_RUN",
+				"maxElevationGain": {
+					"source": "67.0",
+					"parsedValue": 67
+				},
+				"averageElevationGain": {
+					"source": "67.0",
+					"parsedValue": 67
+				},
+				"maxDistance": 3322,
+				"maxDistanceWithPrecision": 3322.760009765625,
+				"distance": 3322.760009765625,
+				"averageSpeed": 2.513000011444092,
+				"maxSpeed": 2.8459999561309814,
+				"elevationLoss": {
+					"source": "45.0",
+					"parsedValue": 45
+				},
+				"avgStepFrequency": 153.546875,
+				"avgStepLength": 0.9799000244140627,
+				"verticalRatio": 9.680000305175781,
+				"verticalOscillation": 9.480000305175782,
+				"avgGroundContactTime": 304.5
+			}
+		],
+		"hasSplits": true,
+		"hasIntensityIntervals": false,
+		"isManualActivity": false,
+		"moderateIntensityMinutes": 0,
+		"vigorousIntensityMinutes": 19,
+		"avgGradeAdjustedSpeed": 2.5929999351501465,
+		"differenceBodyBattery": -7,
+		"hasHeatMap": false,
+		"fastestSplit_1000": 384.52398681640625,
+		"fastestSplit_1609": 633.9500122070312,
+		"hrTimeInZone_1": {
+			"source": "37.0",
+			"parsedValue": 37
+		},
+		"hrTimeInZone_2": 466.989,
+		"hrTimeInZone_3": 643.068,
+		"hrTimeInZone_4": 138.999,
+		"hrTimeInZone_5": {
+			"source": "0.0",
+			"parsedValue": 0
+		},
+		"powerTimeInZone_1": 493.004,
+		"powerTimeInZone_2": 192.998,
+		"powerTimeInZone_3": 271.065,
+		"powerTimeInZone_4": 178.003,
+		"powerTimeInZone_5": 14.998,
+		"endTimeGMT": "2026-10-26 11:13:09",
+		"qualifyingDive": false,
+		"activityUUID": "4eb6588d-8848-4d53-bb74-524d96427045",
+		"pr": false,
+		"favorite": false,
+		"purposeful": false,
+		"parent": false,
+		"decoDive": false,
+		"manualActivity": false,
+		"autoCalcCalories": false,
+		"elevationCorrected": false,
+		"atpActivity": false
+	},
+	{
+		"activityId": 24840017869,
+		"activityName": "Taylor County Running",
+		"description": "Sands Timber Trail, 5K. Hot, windy, hilly",
+		"startTimeLocal": "2026-10-24 15:11:38",
+		"startTimeGMT": "2026-10-24 20:11:38",
+		"activityType": {
+			"typeId": 1,
+			"typeKey": "running",
+			"parentTypeId": 17,
+			"isHidden": false,
+			"restricted": false,
+			"trimmable": true
+		},
+		"eventType": {
+			"typeId": 9,
+			"typeKey": "uncategorized",
+			"sortOrder": 10
+		},
+		"isFavorite": false,
+		"isPR": false,
+		"isAutoCalcCalories": false,
+		"isParent": false,
+		"distance": 4775.10009765625,
+		"duration": 1253.050048828125,
+		"elapsedDuration": 1256.0489501953125,
+		"movingDuration": {
+			"source": "1247.0",
+			"parsedValue": 1247
+		},
+		"elevationGain": {
+			"source": "80.0",
+			"parsedValue": 80
+		},
+		"elevationLoss": {
+			"source": "83.0",
+			"parsedValue": 83
+		},
+		"averageSpeed": 3.811000108718872,
+		"maxSpeed": 4.61899995803833,
+		"startLatitude": 40.62966914847493,
+		"startLongitude": -94.49836551211774,
+		"hasPolyline": true,
+		"hasImages": false,
+		"ownerId": 83134634,
+		"ownerDisplayName": "8ee2fc52-fe2a-403a-9cc3-5113d520ab51",
+		"ownerFullName": "J Crain",
+		"ownerProfileImageUrlSmall": "https://s3.amazonaws.com/garmin-connect-prod/profile_images/49296e9c-0b78-4f95-8ba7-3b8d34eeb0c2-83134634.png",
+		"ownerProfileImageUrlMedium": "https://s3.amazonaws.com/garmin-connect-prod/profile_images/9436e55a-fce2-4a4f-9120-0db399d8af7f-83134634.png",
+		"ownerProfileImageUrlLarge": "https://s3.amazonaws.com/garmin-connect-prod/profile_images/6e981d00-5d23-4273-87f2-9c86bc6cc240-83134634.png",
+		"calories": {
+			"source": "309.0",
+			"parsedValue": 309
+		},
+		"bmrCalories": {
+			"source": "28.0",
+			"parsedValue": 28
+		},
+		"averageHR": {
+			"source": "166.0",
+			"parsedValue": 166
+		},
+		"maxHR": {
+			"source": "187.0",
+			"parsedValue": 187
+		},
+		"averageRunningCadenceInStepsPerMinute": 165.78125,
+		"maxRunningCadenceInStepsPerMinute": {
+			"source": "179.0",
+			"parsedValue": 179
+		},
+		"steps": 3452,
+		"userRoles": [
+			"SCOPE_ATP_READ",
+			"SCOPE_COMMUNITY_COURSE_ADMIN_READ",
+			"SCOPE_GCX_KID_WRITE",
+			"SCOPE_CIQ_APPSTORE_SERVICES_CREATE",
+			"SCOPE_DT_ACTIVE_INTELLIGENCE_READ",
+			"SCOPE_COMMUNITY_COURSE_WRITE",
+			"SCOPE_GCX_KID_ADMIN_READ",
+			"SCOPE_CONNECT_WEB_TEMPLATE_RENDER",
+			"SCOPE_ACTIVITY_DETECTION_READ",
+			"SCOPE_OMT_SUBSCRIPTION_ADMIN_READ",
+			"SCOPE_DI_OAUTH_2_MANAGED_STATUS_ADMIN_WRITE",
+			"SCOPE_CONNECT_READ",
+			"SCOPE_GCX_PET_READ",
+			"SCOPE_GOLF_API_READ",
+			"SCOPE_DI_OAUTH_2_DEVICE_REVOCATION_WRITE",
+			"SCOPE_GCX_PET_WRITE",
+			"SCOPE_DI_OAUTH_2_CREATE_DI_USER",
+			"SCOPE_DIVE_API_WRITE",
+			"SCOPE_DIVE_API_READ",
+			"SCOPE_DI_OAUTH_2_CLIENT_READ",
+			"SCOPE_CONNECT_WRITE",
+			"SCOPE_CONNECT_MCT_DAILY_LOG_READ",
+			"SCOPE_CONNECT_API_CREATE_UPDATE_USER",
+			"SCOPE_MESSAGE_GENERATION_READ",
+			"SCOPE_DI_OAUTH_2_CLIENT_REVOCATION_ADMIN",
+			"SCOPE_GCS_RACEINSIGHTS_ADMIN_READ",
+			"SCOPE_GCX_PET_ADMIN_READ",
+			"SCOPE_CONNECT_NON_SOCIAL_SHARED_READ",
+			"SCOPE_DI_OAUTH_2_PRERELEASE_PERMISSIONS_ADMIN_WRITE",
+			"SCOPE_DI_OAUTH_2_TOKEN_ADMIN",
+			"SCOPE_ATP_WRITE",
+			"SCOPE_GCX_KID_READ",
+			"ROLE_CONNECTUSER",
+			"ROLE_FITNESS_USER",
+			"ROLE_WELLNESS_USER",
+			"ROLE_GARMIN_USER",
+			"ROLE_GCW_USER"
+		],
+		"privacy": {
+			"typeId": 1,
+			"typeKey": "public"
+		},
+		"userPro": false,
+		"hasVideo": false,
+		"isPurposeful": false,
+		"timeZoneId": 152,
+		"beginTimestamp": 1792872698000,
+		"sportTypeId": 1,
+		"avgPower": {
+			"source": "395.0",
+			"parsedValue": 395
+		},
+		"maxPower": {
+			"source": "607.0",
+			"parsedValue": 607
+		},
+		"aerobicTrainingEffect": 4.599999904632568,
+		"anaerobicTrainingEffect": 3.200000047683716,
+		"normPower": {
+			"source": "407.0",
+			"parsedValue": 407
+		},
+		"avgVerticalOscillation": 10.450000000000001,
+		"avgGroundContactTime": 249.1999969482422,
+		"avgStrideLength": 137.2800048828125,
+		"vO2MaxValue": {
+			"source": "51.0",
+			"parsedValue": 51
+		},
+		"avgVerticalRatio": 7.619999885559082,
+		"deviceId": 3501410654,
+		"minElevation": {
+			"source": "326.0",
+			"parsedValue": 326
+		},
+		"maxElevation": 354.6000061035156,
+		"avgElevation": 337.60143621616714,
+		"maxDoubleCadence": {
+			"source": "179.0",
+			"parsedValue": 179
+		},
+		"isElevationCorrected": false,
+		"isDecoDive": false,
+		"summarizedDiveInfo": {
+			"summarizedDiveGases": []
+		},
+		"maxVerticalSpeed": 0.600006103515625,
+		"manufacturer": "GARMIN",
+		"locationName": "Taylor County",
+		"lapCount": 3,
+		"endLatitude": 40.62975112348795,
+		"endLongitude": -94.49834950268269,
+		"isAtpActivity": false,
+		"waterEstimated": {
+			"source": "347.0",
+			"parsedValue": 347
+		},
+		"trainingEffectLabel": "VO2MAX",
+		"activityTrainingLoad": 261.1415100097656,
+		"minActivityLapDuration": 397.2300109863281,
+		"aerobicTrainingEffectMessage": "HIGHLY_IMPROVING_VO2_MAX_16",
+		"anaerobicTrainingEffectMessage": "IMPROVING_ANAEROBIC_BASE_2",
+		"splitSummaries": [
+			{
+				"noOfSplits": 10,
+				"totalAscent": {
+					"source": "0.0",
+					"parsedValue": 0
+				},
+				"duration": 6.2170000076293945,
+				"splitType": "RWD_STAND",
+				"maxElevationGain": {
+					"source": "0.0",
+					"parsedValue": 0
+				},
+				"averageElevationGain": {
+					"source": "0.0",
+					"parsedValue": 0
+				},
+				"maxDistance": 15,
+				"maxDistanceWithPrecision": 15.270000457763672,
+				"distance": 15.270000457763672,
+				"averageSpeed": 2.4560000896453857,
+				"maxSpeed": {
+					"source": "0.0",
+					"parsedValue": 0
+				},
+				"elevationLoss": {
+					"source": "0.0",
+					"parsedValue": 0
+				},
+				"avgStepFrequency": {
+					"source": "0.0",
+					"parsedValue": 0
+				}
+			},
+			{
+				"noOfSplits": 1,
+				"totalAscent": {
+					"source": "80.0",
+					"parsedValue": 80
+				},
+				"duration": 1253.050048828125,
+				"splitType": "INTERVAL_ACTIVE",
+				"maxElevationGain": {
+					"source": "80.0",
+					"parsedValue": 80
+				},
+				"averageElevationGain": {
+					"source": "80.0",
+					"parsedValue": 80
+				},
+				"maxDistance": 4775,
+				"maxDistanceWithPrecision": 4775.10009765625,
+				"distance": 4775.10009765625,
+				"averageSpeed": 3.811000108718872,
+				"maxSpeed": 4.61899995803833,
+				"elevationLoss": {
+					"source": "83.0",
+					"parsedValue": 83
+				},
+				"avgStepFrequency": 165.78125,
+				"avgStepLength": 1.3728000488281251,
+				"verticalRatio": 7.619999885559082,
+				"verticalOscillation": 10.450000000000001,
+				"avgGroundContactTime": 249.1999969482422
+			},
+			{
+				"noOfSplits": 5,
+				"totalAscent": {
+					"source": "80.0",
+					"parsedValue": 80
+				},
+				"duration": 1246.81396484375,
+				"splitType": "RWD_RUN",
+				"maxElevationGain": {
+					"source": "80.0",
+					"parsedValue": 80
+				},
+				"averageElevationGain": {
+					"source": "80.0",
+					"parsedValue": 80
+				},
+				"maxDistance": 4759,
+				"maxDistanceWithPrecision": 4759.830078125,
+				"distance": 4759.830078125,
+				"averageSpeed": 3.818000078201294,
+				"maxSpeed": 4.61899995803833,
+				"elevationLoss": {
+					"source": "83.0",
+					"parsedValue": 83
+				},
+				"avgStepFrequency": 166.703125,
+				"avgStepLength": 1.3728000488281251,
+				"verticalRatio": 7.619999885559082,
+				"verticalOscillation": 10.450000000000001,
+				"avgGroundContactTime": 249.1999969482422
+			},
+			{
+				"noOfSplits": 8,
+				"duration": {
+					"source": "0.0",
+					"parsedValue": 0
+				},
+				"splitType": "RWD_WALK"
+			}
+		],
+		"hasSplits": true,
+		"hasIntensityIntervals": false,
+		"isManualActivity": false,
+		"moderateIntensityMinutes": 1,
+		"vigorousIntensityMinutes": 19,
+		"avgGradeAdjustedSpeed": 3.874000072479248,
+		"differenceBodyBattery": -11,
+		"hasHeatMap": false,
+		"fastestSplit_1000": 254.22500610351562,
+		"fastestSplit_1609": 410.5090026855469,
+		"hrTimeInZone_1": 19.238,
+		"hrTimeInZone_2": {
+			"source": "15.0",
+			"parsedValue": 15
+		},
+		"hrTimeInZone_3": 18.999,
+		"hrTimeInZone_4": 103.99,
+		"hrTimeInZone_5": 1093.802,
+		"powerTimeInZone_1": 63.979,
+		"powerTimeInZone_2": 38.997,
+		"powerTimeInZone_3": 56.005,
+		"powerTimeInZone_4": 269.007,
+		"powerTimeInZone_5": 818.804,
+		"endTimeGMT": "2026-10-24 20:32:34",
+		"qualifyingDive": false,
+		"activityUUID": "695cfa0b-8542-437d-b08f-ba91a72a9677",
+		"pr": false,
+		"favorite": false,
+		"purposeful": false,
+		"parent": false,
+		"decoDive": false,
+		"manualActivity": false,
+		"autoCalcCalories": false,
+		"elevationCorrected": false,
+		"atpActivity": false
+	},
+	{
+		"activityId": 24840016888,
+		"activityName": "Taylor County Running",
+		"startTimeLocal": "2026-10-24 14:57:06",
+		"startTimeGMT": "2026-10-24 19:57:06",
+		"activityType": {
+			"typeId": 1,
+			"typeKey": "running",
+			"parentTypeId": 17,
+			"isHidden": false,
+			"restricted": false,
+			"trimmable": true
+		},
+		"eventType": {
+			"typeId": 9,
+			"typeKey": "uncategorized",
+			"sortOrder": 10
+		},
+		"isFavorite": false,
+		"isPR": false,
+		"isAutoCalcCalories": false,
+		"isParent": false,
+		"distance": 899.5,
+		"duration": 328.218994140625,
+		"elapsedDuration": 344.2179870605469,
+		"movingDuration": {
+			"source": "325.0",
+			"parsedValue": 325
+		},
+		"elevationGain": {
+			"source": "7.0",
+			"parsedValue": 7
+		},
+		"elevationLoss": {
+			"source": "4.0",
+			"parsedValue": 4
+		},
+		"averageSpeed": 2.7409999370574947,
+		"maxSpeed": 3.331000089645386,
+		"startLatitude": 40.630085561424494,
+		"startLongitude": -94.49972136877477,
+		"hasPolyline": true,
+		"hasImages": false,
+		"ownerId": 83134634,
+		"ownerDisplayName": "8ee2fc52-fe2a-403a-9cc3-5113d520ab51",
+		"ownerFullName": "J Crain",
+		"ownerProfileImageUrlSmall": "https://s3.amazonaws.com/garmin-connect-prod/profile_images/49296e9c-0b78-4f95-8ba7-3b8d34eeb0c2-83134634.png",
+		"ownerProfileImageUrlMedium": "https://s3.amazonaws.com/garmin-connect-prod/profile_images/9436e55a-fce2-4a4f-9120-0db399d8af7f-83134634.png",
+		"ownerProfileImageUrlLarge": "https://s3.amazonaws.com/garmin-connect-prod/profile_images/6e981d00-5d23-4273-87f2-9c86bc6cc240-83134634.png",
+		"calories": {
+			"source": "64.0",
+			"parsedValue": 64
+		},
+		"bmrCalories": {
+			"source": "7.0",
+			"parsedValue": 7
+		},
+		"averageHR": {
+			"source": "133.0",
+			"parsedValue": 133
+		},
+		"maxHR": {
+			"source": "145.0",
+			"parsedValue": 145
+		},
+		"averageRunningCadenceInStepsPerMinute": 149.84375,
+		"maxRunningCadenceInStepsPerMinute": {
+			"source": "163.0",
+			"parsedValue": 163
+		},
+		"steps": 818,
+		"userRoles": [
+			"SCOPE_ATP_READ",
+			"SCOPE_COMMUNITY_COURSE_ADMIN_READ",
+			"SCOPE_GCX_KID_WRITE",
+			"SCOPE_CIQ_APPSTORE_SERVICES_CREATE",
+			"SCOPE_DT_ACTIVE_INTELLIGENCE_READ",
+			"SCOPE_COMMUNITY_COURSE_WRITE",
+			"SCOPE_GCX_KID_ADMIN_READ",
+			"SCOPE_CONNECT_WEB_TEMPLATE_RENDER",
+			"SCOPE_ACTIVITY_DETECTION_READ",
+			"SCOPE_OMT_SUBSCRIPTION_ADMIN_READ",
+			"SCOPE_DI_OAUTH_2_MANAGED_STATUS_ADMIN_WRITE",
+			"SCOPE_CONNECT_READ",
+			"SCOPE_GCX_PET_READ",
+			"SCOPE_GOLF_API_READ",
+			"SCOPE_DI_OAUTH_2_DEVICE_REVOCATION_WRITE",
+			"SCOPE_GCX_PET_WRITE",
+			"SCOPE_DI_OAUTH_2_CREATE_DI_USER",
+			"SCOPE_DIVE_API_WRITE",
+			"SCOPE_DIVE_API_READ",
+			"SCOPE_DI_OAUTH_2_CLIENT_READ",
+			"SCOPE_CONNECT_WRITE",
+			"SCOPE_CONNECT_MCT_DAILY_LOG_READ",
+			"SCOPE_CONNECT_API_CREATE_UPDATE_USER",
+			"SCOPE_MESSAGE_GENERATION_READ",
+			"SCOPE_DI_OAUTH_2_CLIENT_REVOCATION_ADMIN",
+			"SCOPE_GCS_RACEINSIGHTS_ADMIN_READ",
+			"SCOPE_GCX_PET_ADMIN_READ",
+			"SCOPE_CONNECT_NON_SOCIAL_SHARED_READ",
+			"SCOPE_DI_OAUTH_2_PRERELEASE_PERMISSIONS_ADMIN_WRITE",
+			"SCOPE_DI_OAUTH_2_TOKEN_ADMIN",
+			"SCOPE_ATP_WRITE",
+			"SCOPE_GCX_KID_READ",
+			"ROLE_CONNECTUSER",
+			"ROLE_FITNESS_USER",
+			"ROLE_WELLNESS_USER",
+			"ROLE_GARMIN_USER",
+			"ROLE_GCW_USER"
+		],
+		"privacy": {
+			"typeId": 1,
+			"typeKey": "public"
+		},
+		"userPro": false,
+		"hasVideo": false,
+		"isPurposeful": false,
+		"timeZoneId": 152,
+		"beginTimestamp": 1792871826000,
+		"sportTypeId": 1,
+		"avgPower": {
+			"source": "292.0",
+			"parsedValue": 292
+		},
+		"maxPower": {
+			"source": "412.0",
+			"parsedValue": 412
+		},
+		"aerobicTrainingEffect": {
+			"source": "2.0",
+			"parsedValue": 2
+		},
+		"anaerobicTrainingEffect": {
+			"source": "0.0",
+			"parsedValue": 0
+		},
+		"normPower": {
+			"source": "308.0",
+			"parsedValue": 308
+		},
+		"avgVerticalOscillation": 9.980000305175782,
+		"avgGroundContactTime": 287.20001220703125,
+		"avgStrideLength": 112.55000000000001,
+		"vO2MaxValue": {
+			"source": "51.0",
+			"parsedValue": 51
+		},
+		"avgVerticalRatio": 8.970000267028809,
+		"deviceId": 3501410654,
+		"minElevation": 330.3999938964844,
+		"maxElevation": 338.3999938964844,
+		"avgElevation": 333.13902282714844,
+		"maxDoubleCadence": {
+			"source": "163.0",
+			"parsedValue": 163
+		},
+		"isElevationCorrected": false,
+		"isDecoDive": false,
+		"summarizedDiveInfo": {
+			"summarizedDiveGases": []
+		},
+		"maxVerticalSpeed": 0.399993896484375,
+		"manufacturer": "GARMIN",
+		"locationName": "Taylor County",
+		"lapCount": 1,
+		"endLatitude": 40.62984307296574,
+		"endLongitude": -94.4984629098326,
+		"isAtpActivity": false,
+		"waterEstimated": {
+			"source": "89.0",
+			"parsedValue": 89
+		},
+		"trainingEffectLabel": "RECOVERY",
+		"activityTrainingLoad": 21.985015869140625,
+		"minActivityLapDuration": 328.218994140625,
+		"aerobicTrainingEffectMessage": "MINOR_AEROBIC_BENEFIT_0",
+		"anaerobicTrainingEffectMessage": "NO_ANAEROBIC_BENEFIT_0",
+		"splitSummaries": [
+			{
+				"noOfSplits": 2,
+				"duration": {
+					"source": "0.0",
+					"parsedValue": 0
+				},
+				"splitType": "RWD_STAND"
+			},
+			{
+				"noOfSplits": 2,
+				"totalAscent": {
+					"source": "7.0",
+					"parsedValue": 7
+				},
+				"duration": 328.197998046875,
+				"splitType": "RWD_RUN",
+				"maxElevationGain": {
+					"source": "7.0",
+					"parsedValue": 7
+				},
+				"averageElevationGain": {
+					"source": "4.0",
+					"parsedValue": 4
+				},
+				"maxDistance": 460,
+				"maxDistanceWithPrecision": 460.29998779296875,
+				"distance": 899.5,
+				"averageSpeed": 2.740999937057495,
+				"maxSpeed": 3.3310000896453857,
+				"elevationLoss": {
+					"source": "4.0",
+					"parsedValue": 4
+				},
+				"avgStepFrequency": 149.84375,
+				"avgStepLength": 1.1255000000000002,
+				"verticalRatio": 8.970000267028809,
+				"verticalOscillation": 9.980000305175782,
+				"avgGroundContactTime": 287.20001220703125
+			},
+			{
+				"noOfSplits": 1,
+				"totalAscent": {
+					"source": "7.0",
+					"parsedValue": 7
+				},
+				"duration": 328.218994140625,
+				"splitType": "INTERVAL_ACTIVE",
+				"maxElevationGain": {
+					"source": "7.0",
+					"parsedValue": 7
+				},
+				"averageElevationGain": {
+					"source": "7.0",
+					"parsedValue": 7
+				},
+				"maxDistance": 899,
+				"maxDistanceWithPrecision": 899.5,
+				"distance": 899.5,
+				"averageSpeed": 2.740999937057495,
+				"maxSpeed": 3.3310000896453857,
+				"elevationLoss": {
+					"source": "4.0",
+					"parsedValue": 4
+				},
+				"avgStepFrequency": 149.84375,
+				"avgStepLength": 1.1255000000000002,
+				"verticalRatio": 8.970000267028809,
+				"verticalOscillation": 9.980000305175782,
+				"avgGroundContactTime": 287.20001220703125
+			},
+			{
+				"noOfSplits": 3,
+				"duration": {
+					"source": "0.0",
+					"parsedValue": 0
+				},
+				"splitType": "RWD_WALK"
+			}
+		],
+		"hasSplits": true,
+		"hasIntensityIntervals": false,
+		"isManualActivity": false,
+		"moderateIntensityMinutes": 0,
+		"vigorousIntensityMinutes": 2,
+		"avgGradeAdjustedSpeed": 2.944000005722046,
+		"differenceBodyBattery": -2,
+		"hasHeatMap": false,
+		"hrTimeInZone_1": 6.22,
+		"hrTimeInZone_2": 42.997,
+		"hrTimeInZone_3": 186.998,
+		"hrTimeInZone_4": 92.003,
+		"hrTimeInZone_5": {
+			"source": "0.0",
+			"parsedValue": 0
+		},
+		"powerTimeInZone_1": 21.008,
+		"powerTimeInZone_2": 90.994,
+		"powerTimeInZone_3": 88.998,
+		"powerTimeInZone_4": 84.001,
+		"powerTimeInZone_5": {
+			"source": "15.0",
+			"parsedValue": 15
+		},
+		"endTimeGMT": "2026-10-24 20:02:50",
+		"qualifyingDive": false,
+		"activityUUID": "6e41db4f-99d7-4b3e-9ba5-87502b745430",
+		"pr": false,
+		"favorite": false,
+		"purposeful": false,
+		"parent": false,
+		"decoDive": false,
+		"manualActivity": false,
+		"autoCalcCalories": false,
+		"elevationCorrected": false,
+		"atpActivity": false
+	},
+	{
+		"activityId": 24824235589,
+		"activityName": "Windsor Heights - Sprint",
+		"startTimeLocal": "2026-10-23 05:43:03",
+		"startTimeGMT": "2026-10-23 10:43:03",
+		"activityType": {
+			"typeId": 1,
+			"typeKey": "running",
+			"parentTypeId": 17,
+			"isHidden": false,
+			"restricted": false,
+			"trimmable": true
+		},
+		"eventType": {
+			"typeId": 9,
+			"typeKey": "uncategorized",
+			"sortOrder": 10
+		},
+		"isFavorite": false,
+		"isPR": false,
+		"isAutoCalcCalories": false,
+		"isParent": false,
+		"distance": 7346.14990234375,
+		"duration": 2535.073974609375,
+		"elapsedDuration": 2544.5830078125,
+		"movingDuration": 2528.8799743652344,
+		"elevationGain": {
+			"source": "111.0",
+			"parsedValue": 111
+		},
+		"elevationLoss": {
+			"source": "113.0",
+			"parsedValue": 113
+		},
+		"averageSpeed": 2.8980000019073486,
+		"maxSpeed": 6.297999858856201,
+		"startLatitude": 41.60700777545571,
+		"startLongitude": -93.71449504047632,
+		"hasPolyline": true,
+		"hasImages": false,
+		"ownerId": 83134634,
+		"ownerDisplayName": "8ee2fc52-fe2a-403a-9cc3-5113d520ab51",
+		"ownerFullName": "J Crain",
+		"ownerProfileImageUrlSmall": "https://s3.amazonaws.com/garmin-connect-prod/profile_images/49296e9c-0b78-4f95-8ba7-3b8d34eeb0c2-83134634.png",
+		"ownerProfileImageUrlMedium": "https://s3.amazonaws.com/garmin-connect-prod/profile_images/9436e55a-fce2-4a4f-9120-0db399d8af7f-83134634.png",
+		"ownerProfileImageUrlLarge": "https://s3.amazonaws.com/garmin-connect-prod/profile_images/6e981d00-5d23-4273-87f2-9c86bc6cc240-83134634.png",
+		"calories": {
+			"source": "504.0",
+			"parsedValue": 504
+		},
+		"bmrCalories": {
+			"source": "57.0",
+			"parsedValue": 57
+		},
+		"averageHR": {
+			"source": "139.0",
+			"parsedValue": 139
+		},
+		"maxHR": {
+			"source": "168.0",
+			"parsedValue": 168
+		},
+		"averageRunningCadenceInStepsPerMinute": 156.890625,
+		"maxRunningCadenceInStepsPerMinute": {
+			"source": "200.0",
+			"parsedValue": 200
+		},
+		"steps": 6588,
+		"userRoles": [
+			"SCOPE_ATP_READ",
+			"SCOPE_COMMUNITY_COURSE_ADMIN_READ",
+			"SCOPE_GCX_KID_WRITE",
+			"SCOPE_CIQ_APPSTORE_SERVICES_CREATE",
+			"SCOPE_DT_ACTIVE_INTELLIGENCE_READ",
+			"SCOPE_COMMUNITY_COURSE_WRITE",
+			"SCOPE_GCX_KID_ADMIN_READ",
+			"SCOPE_CONNECT_WEB_TEMPLATE_RENDER",
+			"SCOPE_ACTIVITY_DETECTION_READ",
+			"SCOPE_OMT_SUBSCRIPTION_ADMIN_READ",
+			"SCOPE_DI_OAUTH_2_MANAGED_STATUS_ADMIN_WRITE",
+			"SCOPE_CONNECT_READ",
+			"SCOPE_GCX_PET_READ",
+			"SCOPE_GOLF_API_READ",
+			"SCOPE_DI_OAUTH_2_DEVICE_REVOCATION_WRITE",
+			"SCOPE_GCX_PET_WRITE",
+			"SCOPE_DI_OAUTH_2_CREATE_DI_USER",
+			"SCOPE_DIVE_API_WRITE",
+			"SCOPE_DIVE_API_READ",
+			"SCOPE_DI_OAUTH_2_CLIENT_READ",
+			"SCOPE_CONNECT_WRITE",
+			"SCOPE_CONNECT_MCT_DAILY_LOG_READ",
+			"SCOPE_CONNECT_API_CREATE_UPDATE_USER",
+			"SCOPE_MESSAGE_GENERATION_READ",
+			"SCOPE_DI_OAUTH_2_CLIENT_REVOCATION_ADMIN",
+			"SCOPE_GCS_RACEINSIGHTS_ADMIN_READ",
+			"SCOPE_GCX_PET_ADMIN_READ",
+			"SCOPE_CONNECT_NON_SOCIAL_SHARED_READ",
+			"SCOPE_DI_OAUTH_2_PRERELEASE_PERMISSIONS_ADMIN_WRITE",
+			"SCOPE_DI_OAUTH_2_TOKEN_ADMIN",
+			"SCOPE_ATP_WRITE",
+			"SCOPE_GCX_KID_READ",
+			"ROLE_CONNECTUSER",
+			"ROLE_FITNESS_USER",
+			"ROLE_WELLNESS_USER",
+			"ROLE_GARMIN_USER",
+			"ROLE_GCW_USER"
+		],
+		"privacy": {
+			"typeId": 1,
+			"typeKey": "public"
+		},
+		"userPro": false,
+		"hasVideo": false,
+		"isPurposeful": false,
+		"timeZoneId": 152,
+		"beginTimestamp": 1792752183000,
+		"sportTypeId": 1,
+		"avgPower": {
+			"source": "300.0",
+			"parsedValue": 300
+		},
+		"maxPower": {
+			"source": "689.0",
+			"parsedValue": 689
+		},
+		"aerobicTrainingEffect": 3.700000047683716,
+		"anaerobicTrainingEffect": 2.299999952316284,
+		"normPower": {
+			"source": "316.0",
+			"parsedValue": 316
+		},
+		"avgVerticalOscillation": 9.890000152587891,
+		"avgGroundContactTime": 287.6000061035156,
+		"avgStrideLength": 110.15999755859376,
+		"vO2MaxValue": {
+			"source": "51.0",
+			"parsedValue": 51
+		},
+		"avgVerticalRatio": 9.039999961853027,
+		"workoutId": 3501410654,
+		"deviceId": 3501410654,
+		"minElevation": 247.8000030517578,
+		"maxElevation": 294.20001220703125,
+		"avgElevation": 271.2490134897812,
+		"maxDoubleCadence": {
+			"source": "200.0",
+			"parsedValue": 200
+		},
+		"isElevationCorrected": false,
+		"isDecoDive": false,
+		"summarizedDiveInfo": {
+			"summarizedDiveGases": []
+		},
+		"maxVerticalSpeed": 0.5999908447265625,
+		"manufacturer": "GARMIN",
+		"locationName": "Windsor Heights",
+		"lapCount": 14,
+		"endLatitude": 41.607146663591266,
+		"endLongitude": -93.71489938348532,
+		"isAtpActivity": false,
+		"waterEstimated": {
+			"source": "672.0",
+			"parsedValue": 672
+		},
+		"trainingEffectLabel": "TEMPO",
+		"activityTrainingLoad": 155.62535095214844,
+		"minActivityLapDuration": {
+			"source": "10.0",
+			"parsedValue": 10
+		},
+		"aerobicTrainingEffectMessage": "IMPACTING_TEMPO_22",
+		"anaerobicTrainingEffectMessage": "MAINTAINING_ANAEROBIC_POWER_7",
+		"splitSummaries": [
+			{
+				"noOfSplits": 4,
+				"totalAscent": {
+					"source": "46.0",
+					"parsedValue": 46
+				},
+				"duration": {
+					"source": "720.0",
+					"parsedValue": 720
+				},
+				"splitType": "INTERVAL_REST",
+				"maxElevationGain": {
+					"source": "19.0",
+					"parsedValue": 19
+				},
+				"averageElevationGain": {
+					"source": "11.0",
+					"parsedValue": 11
+				},
+				"maxDistance": 519,
+				"maxDistanceWithPrecision": 519.030029296875,
+				"distance": 2054.1298828125,
+				"averageSpeed": 2.8529999256134033,
+				"maxSpeed": 6.297999858856201,
+				"elevationLoss": {
+					"source": "16.0",
+					"parsedValue": 16
+				},
+				"avgStepFrequency": 158.125,
+				"avgStepLength": 1.1021999511718752,
+				"verticalRatio": {
+					"source": "9.0",
+					"parsedValue": 9
+				},
+				"verticalOscillation": 9.790000152587892,
+				"avgGroundContactTime": 286.1000061035156
+			},
+			{
+				"noOfSplits": 1,
+				"totalAscent": {
+					"source": "0.0",
+					"parsedValue": 0
+				},
+				"duration": {
+					"source": "3.0",
+					"parsedValue": 3
+				},
+				"splitType": "RWD_STAND",
+				"maxElevationGain": {
+					"source": "0.0",
+					"parsedValue": 0
+				},
+				"averageElevationGain": {
+					"source": "0.0",
+					"parsedValue": 0
+				},
+				"maxDistance": 6,
+				"maxDistanceWithPrecision": 6.590000152587891,
+				"distance": 6.590000152587891,
+				"averageSpeed": 2.197000026702881,
+				"maxSpeed": 1.5210000276565552,
+				"elevationLoss": {
+					"source": "0.0",
+					"parsedValue": 0
+				},
+				"avgStepFrequency": 51.65625
+			},
+			{
+				"noOfSplits": 1,
+				"totalAscent": {
+					"source": "28.0",
+					"parsedValue": 28
+				},
+				"duration": 865.0609741210938,
+				"splitType": "INTERVAL_COOLDOWN",
+				"maxElevationGain": {
+					"source": "28.0",
+					"parsedValue": 28
+				},
+				"averageElevationGain": {
+					"source": "28.0",
+					"parsedValue": 28
+				},
+				"maxDistance": 2423,
+				"maxDistanceWithPrecision": 2423.72998046875,
+				"distance": 2423.72998046875,
+				"averageSpeed": 2.802000045776367,
+				"maxSpeed": 5.24399995803833,
+				"elevationLoss": {
+					"source": "51.0",
+					"parsedValue": 51
+				},
+				"avgStepFrequency": 157.171875,
+				"avgStepLength": 1.075300048828125,
+				"verticalRatio": 9.149999618530273,
+				"verticalOscillation": 9.80999984741211,
+				"avgGroundContactTime": 289.79998779296875
+			},
+			{
+				"noOfSplits": 2,
+				"totalAscent": {
+					"source": "111.0",
+					"parsedValue": 111
+				},
+				"duration": 2532.052001953125,
+				"splitType": "RWD_RUN",
+				"maxElevationGain": {
+					"source": "104.0",
+					"parsedValue": 104
+				},
+				"averageElevationGain": {
+					"source": "56.0",
+					"parsedValue": 56
+				},
+				"maxDistance": 7208,
+				"maxDistanceWithPrecision": 7208.1298828125,
+				"distance": 7339.56005859375,
+				"averageSpeed": 2.8989999294281006,
+				"maxSpeed": 6.297999858856201,
+				"elevationLoss": {
+					"source": "113.0",
+					"parsedValue": 113
+				},
+				"avgStepFrequency": 157.015625,
+				"avgStepLength": 1.1015999755859376,
+				"verticalRatio": 9.039999961853027,
+				"verticalOscillation": 9.890000152587891,
+				"avgGroundContactTime": 287.6000061035156
+			},
+			{
+				"noOfSplits": 1,
+				"totalAscent": {
+					"source": "33.0",
+					"parsedValue": 33
+				},
+				"duration": {
+					"source": "900.0",
+					"parsedValue": 900
+				},
+				"splitType": "INTERVAL_WARMUP",
+				"maxElevationGain": {
+					"source": "33.0",
+					"parsedValue": 33
+				},
+				"averageElevationGain": {
+					"source": "33.0",
+					"parsedValue": 33
+				},
+				"maxDistance": 2609,
+				"maxDistanceWithPrecision": 2609.52001953125,
+				"distance": 2609.52001953125,
+				"averageSpeed": 2.8989999294281006,
+				"maxSpeed": 3.0980000495910645,
+				"elevationLoss": {
+					"source": "45.0",
+					"parsedValue": 45
+				},
+				"avgStepFrequency": 155.125,
+				"avgStepLength": 1.1115000000000002,
+				"verticalRatio": 9.050000190734863,
+				"verticalOscillation": 10.05,
+				"avgGroundContactTime": 289.1000061035156
+			},
+			{
+				"noOfSplits": 5,
+				"totalAscent": {
+					"source": "5.0",
+					"parsedValue": 5
+				},
+				"duration": {
+					"source": "50.0",
+					"parsedValue": 50
+				},
+				"splitType": "INTERVAL_ACTIVE",
+				"maxElevationGain": {
+					"source": "2.0",
+					"parsedValue": 2
+				},
+				"averageElevationGain": {
+					"source": "1.0",
+					"parsedValue": 1
+				},
+				"maxDistance": 56,
+				"maxDistanceWithPrecision": 56.61000061035156,
+				"distance": 258.80999755859375,
+				"averageSpeed": 5.176000118255615,
+				"maxSpeed": 6.1020002365112305,
+				"elevationLoss": {
+					"source": "2.0",
+					"parsedValue": 2
+				},
+				"avgStepFrequency": 165.953125,
+				"avgStepLength": 1.3985999755859375,
+				"verticalRatio": 7.28000020980835,
+				"verticalOscillation": 9.580000305175782,
+				"avgGroundContactTime": 242.60000610351562
+			}
+		],
+		"hasSplits": true,
+		"hasIntensityIntervals": true,
+		"isManualActivity": false,
+		"moderateIntensityMinutes": 0,
+		"vigorousIntensityMinutes": 39,
+		"avgGradeAdjustedSpeed": 2.940000057220459,
+		"differenceBodyBattery": -14,
+		"hasHeatMap": false,
+		"fastestSplit_1000": 323.3110046386719,
+		"fastestSplit_1609": 529.4290161132812,
+		"fastestSplit_5000": 1694.3299560546875,
+		"hrTimeInZone_1": {
+			"source": "8.0",
+			"parsedValue": 8
+		},
+		"hrTimeInZone_2": 20.997,
+		"hrTimeInZone_3": 1158.035,
+		"hrTimeInZone_4": 1249.481,
+		"hrTimeInZone_5": 68.143,
+		"powerTimeInZone_1": 690.174,
+		"powerTimeInZone_2": 732.973,
+		"powerTimeInZone_3": 451.267,
+		"powerTimeInZone_4": 400.059,
+		"powerTimeInZone_5": 225.285,
+		"endTimeGMT": "2026-10-23 11:25:27",
+		"qualifyingDive": false,
+		"activityUUID": "a57f14ec-5bba-4321-8f0b-9004add3d803",
+		"pr": false,
+		"favorite": false,
+		"purposeful": false,
+		"parent": false,
+		"decoDive": false,
+		"manualActivity": false,
+		"autoCalcCalories": false,
+		"elevationCorrected": false,
+		"atpActivity": false
+	}
+,
+{
+
+		"activityId": 24801464412,
+		"activityName": "Windsor Heights - Base",
+		"startTimeLocal": "2026-10-21 05:41:22",
+		"startTimeGMT": "2026-10-21 10:41:22",
+		"activityType": {
+			"typeId": 1,
+			"typeKey": "running",
+			"parentTypeId": 17,
+			"isHidden": false,
+			"restricted": false,
+			"trimmable": true
+		},
+		"eventType": {
+			"typeId": 9,
+			"typeKey": "uncategorized",
+			"sortOrder": 10
+		},
+		"isFavorite": false,
+		"isPR": false,
+		"isAutoCalcCalories": false,
+		"isParent": false,
+		"distance": 5190.169921875,
+		"duration": 1802.0989990234375,
+		"elapsedDuration": 1802.0989990234375,
+		"movingDuration": 1800.3769989013672,
+		"elevationGain": {
+			"source": "91.0",
+			"parsedValue": 91
+		},
+		"elevationLoss": {
+			"source": "84.0",
+			"parsedValue": 84
+		},
+		"averageSpeed": 2.880000114440918,
+		"maxSpeed": 3.23799991607666,
+		"startLatitude": 41.60703158006072,
+		"startLongitude": -93.71453376486897,
+		"hasPolyline": true,
+		"hasImages": false,
+		"ownerId": 83134634,
+		"ownerDisplayName": "8ee2fc52-fe2a-403a-9cc3-5113d520ab51",
+		"ownerFullName": "J Crain",
+		"ownerProfileImageUrlSmall": "https://s3.amazonaws.com/garmin-connect-prod/profile_images/49296e9c-0b78-4f95-8ba7-3b8d34eeb0c2-83134634.png",
+		"ownerProfileImageUrlMedium": "https://s3.amazonaws.com/garmin-connect-prod/profile_images/9436e55a-fce2-4a4f-9120-0db399d8af7f-83134634.png",
+		"ownerProfileImageUrlLarge": "https://s3.amazonaws.com/garmin-connect-prod/profile_images/6e981d00-5d23-4273-87f2-9c86bc6cc240-83134634.png",
+		"calories": {
+			"source": "327.0",
+			"parsedValue": 327
+		},
+		"bmrCalories": {
+			"source": "41.0",
+			"parsedValue": 41
+		},
+		"averageHR": {
+			"source": "123.0",
+			"parsedValue": 123
+		},
+		"maxHR": {
+			"source": "153.0",
+			"parsedValue": 153
+		},
+		"averageRunningCadenceInStepsPerMinute": 156.609375,
+		"maxRunningCadenceInStepsPerMinute": {
+			"source": "166.0",
+			"parsedValue": 166
+		},
+		"steps": 4692,
+		"userRoles": [
+			"SCOPE_ATP_READ",
+			"SCOPE_COMMUNITY_COURSE_ADMIN_READ",
+			"SCOPE_GCX_KID_WRITE",
+			"SCOPE_CIQ_APPSTORE_SERVICES_CREATE",
+			"SCOPE_DT_ACTIVE_INTELLIGENCE_READ",
+			"SCOPE_COMMUNITY_COURSE_WRITE",
+			"SCOPE_GCX_KID_ADMIN_READ",
+			"SCOPE_CONNECT_WEB_TEMPLATE_RENDER",
+			"SCOPE_ACTIVITY_DETECTION_READ",
+			"SCOPE_OMT_SUBSCRIPTION_ADMIN_READ",
+			"SCOPE_DI_OAUTH_2_MANAGED_STATUS_ADMIN_WRITE",
+			"SCOPE_CONNECT_READ",
+			"SCOPE_GCX_PET_READ",
+			"SCOPE_GOLF_API_READ",
+			"SCOPE_DI_OAUTH_2_DEVICE_REVOCATION_WRITE",
+			"SCOPE_GCX_PET_WRITE",
+			"SCOPE_DI_OAUTH_2_CREATE_DI_USER",
+			"SCOPE_DIVE_API_WRITE",
+			"SCOPE_DIVE_API_READ",
+			"SCOPE_DI_OAUTH_2_CLIENT_READ",
+			"SCOPE_CONNECT_WRITE",
+			"SCOPE_CONNECT_MCT_DAILY_LOG_READ",
+			"SCOPE_CONNECT_API_CREATE_UPDATE_USER",
+			"SCOPE_MESSAGE_GENERATION_READ",
+			"SCOPE_DI_OAUTH_2_CLIENT_REVOCATION_ADMIN",
+			"SCOPE_GCS_RACEINSIGHTS_ADMIN_READ",
+			"SCOPE_GCX_PET_ADMIN_READ",
+			"SCOPE_CONNECT_NON_SOCIAL_SHARED_READ",
+			"SCOPE_DI_OAUTH_2_PRERELEASE_PERMISSIONS_ADMIN_WRITE",
+			"SCOPE_DI_OAUTH_2_TOKEN_ADMIN",
+			"SCOPE_ATP_WRITE",
+			"SCOPE_GCX_KID_READ",
+			"ROLE_CONNECTUSER",
+			"ROLE_FITNESS_USER",
+			"ROLE_WELLNESS_USER",
+			"ROLE_GARMIN_USER",
+			"ROLE_GCW_USER"
+		],
+		"privacy": {
+			"typeId": 1,
+			"typeKey": "public"
+		},
+		"userPro": false,
+		"hasVideo": false,
+		"isPurposeful": false,
+		"timeZoneId": 152,
+		"beginTimestamp": 1792579282000,
+		"sportTypeId": 1,
+		"avgPower": {
+			"source": "301.0",
+			"parsedValue": 301
+		},
+		"maxPower": {
+			"source": "469.0",
+			"parsedValue": 469
+		},
+		"aerobicTrainingEffect": {
+			"source": "3.0",
+			"parsedValue": 3
+		},
+		"anaerobicTrainingEffect": {
+			"source": "0.0",
+			"parsedValue": 0
+		},
+		"normPower": {
+			"source": "315.0",
+			"parsedValue": 315
+		},
+		"avgVerticalOscillation": 9.95999984741211,
+		"avgGroundContactTime": 288.20001220703125,
+		"avgStrideLength": 109.99000244140626,
+		"vO2MaxValue": {
+			"source": "51.0",
+			"parsedValue": 51
+		},
+		"avgVerticalRatio": 9.050000190734863,
+		"workoutId": 3501410654,
+		"deviceId": 3501410654,
+		"minElevation": 245.1999969482422,
+		"maxElevation": 294.20001220703125,
+		"avgElevation": 266.6761377823604,
+		"maxDoubleCadence": {
+			"source": "166.0",
+			"parsedValue": 166
+		},
+		"isElevationCorrected": false,
+		"isDecoDive": false,
+		"summarizedDiveInfo": {
+			"summarizedDiveGases": []
+		},
+		"maxVerticalSpeed": 0.40002441406250006,
+		"manufacturer": "GARMIN",
+		"locationName": "Windsor Heights",
+		"lapCount": 5,
+		"endLatitude": 41.607177676633,
+		"endLongitude": -93.71442873962224,
+		"isAtpActivity": false,
+		"waterEstimated": {
+			"source": "463.0",
+			"parsedValue": 463
+		},
+		"trainingEffectLabel": "AEROBIC_BASE",
+		"activityTrainingLoad": 63.41648864746094,
+		"minActivityLapDuration": 2.0989999771118164,
+		"aerobicTrainingEffectMessage": "IMPROVING_AEROBIC_BASE_8",
+		"anaerobicTrainingEffectMessage": "NO_ANAEROBIC_BENEFIT_0",
+		"splitSummaries": [
+			{
+				"noOfSplits": 1,
+				"totalAscent": {
+					"source": "91.0",
+					"parsedValue": 91
+				},
+				"duration": 1802.0989990234375,
+				"splitType": "INTERVAL_ACTIVE",
+				"maxElevationGain": {
+					"source": "91.0",
+					"parsedValue": 91
+				},
+				"averageElevationGain": {
+					"source": "91.0",
+					"parsedValue": 91
+				},
+				"maxDistance": 5190,
+				"maxDistanceWithPrecision": 5190.169921875,
+				"distance": 5190.169921875,
+				"averageSpeed": 2.880000114440918,
+				"maxSpeed": 3.23799991607666,
+				"elevationLoss": {
+					"source": "84.0",
+					"parsedValue": 84
+				},
+				"avgStepFrequency": 156.59375,
+				"avgStepLength": 1.0999000244140626,
+				"verticalRatio": 9.050000190734863,
+				"verticalOscillation": 9.95999984741211,
+				"avgGroundContactTime": 288.20001220703125
+			},
+			{
+				"noOfSplits": 1,
+				"totalAscent": {
+					"source": "91.0",
+					"parsedValue": 91
+				},
+				"duration": 1802.0789794921875,
+				"splitType": "RWD_RUN",
+				"maxElevationGain": {
+					"source": "91.0",
+					"parsedValue": 91
+				},
+				"averageElevationGain": {
+					"source": "91.0",
+					"parsedValue": 91
+				},
+				"maxDistance": 5190,
+				"maxDistanceWithPrecision": 5190.169921875,
+				"distance": 5190.169921875,
+				"averageSpeed": 2.880000114440918,
+				"maxSpeed": 3.23799991607666,
+				"elevationLoss": {
+					"source": "84.0",
+					"parsedValue": 84
+				},
+				"avgStepFrequency": 156.59375,
+				"avgStepLength": 1.0999000244140626,
+				"verticalRatio": 9.050000190734863,
+				"verticalOscillation": 9.95999984741211,
+				"avgGroundContactTime": 288.20001220703125
+			}
+		],
+		"hasSplits": true,
+		"hasIntensityIntervals": false,
+		"isManualActivity": false,
+		"moderateIntensityMinutes": 2,
+		"vigorousIntensityMinutes": 27,
+		"avgGradeAdjustedSpeed": 2.9579999446868896,
+		"differenceBodyBattery": -8,
+		"hasHeatMap": false,
+		"fastestSplit_1000": 335.0419921875,
+		"fastestSplit_1609": 540.8809814453125,
+		"fastestSplit_5000": 1729.43994140625,
+		"hrTimeInZone_1": 21.861,
+		"hrTimeInZone_2": 1000.977,
+		"hrTimeInZone_3": 610.222,
+		"hrTimeInZone_4": {
+			"source": "169.0",
+			"parsedValue": 169
+		},
+		"hrTimeInZone_5": {
+			"source": "0.0",
+			"parsedValue": 0
+		},
+		"powerTimeInZone_1": 299.002,
+		"powerTimeInZone_2": 587.984,
+		"powerTimeInZone_3": 295.227,
+		"powerTimeInZone_4": 382.987,
+		"powerTimeInZone_5": 144.002,
+		"endTimeGMT": "2026-10-21 11:11:24",
+		"qualifyingDive": false,
+		"activityUUID": "f52bf6e1-f816-4ca3-8dbb-ad3de11b4397",
+		"pr": false,
+		"favorite": false,
+		"purposeful": false,
+		"parent": false,
+		"decoDive": false,
+		"manualActivity": false,
+		"autoCalcCalories": false,
+		"elevationCorrected": false,
+		"atpActivity": false
+
+},
+{
+
+		"activityId": 24789374407,
+		"activityName": "Windsor Heights - Base",
+		"description": "Slight left knee pain towards the end. The floor sanding over the last several weeks has been rough on my knees.",
+		"startTimeLocal": "2026-10-20 05:44:25",
+		"startTimeGMT": "2026-10-20 10:44:25",
+		"activityType": {
+			"typeId": 1,
+			"typeKey": "running",
+			"parentTypeId": 17,
+			"isHidden": false,
+			"restricted": false,
+			"trimmable": true
+		},
+		"eventType": {
+			"typeId": 9,
+			"typeKey": "uncategorized",
+			"sortOrder": 10
+		},
+		"isFavorite": false,
+		"isPR": false,
+		"isAutoCalcCalories": false,
+		"isParent": false,
+		"distance": 5231.31005859375,
+		"duration": 1801.7900390625,
+		"elapsedDuration": 1821.9200439453125,
+		"movingDuration": 1798.3870086669922,
+		"elevationGain": {
+			"source": "84.0",
+			"parsedValue": 84
+		},
+		"elevationLoss": {
+			"source": "88.0",
+			"parsedValue": 88
+		},
+		"averageSpeed": 2.9030001163482666,
+		"maxSpeed": 3.2279999256134033,
+		"startLatitude": 41.60700911656022,
+		"startLongitude": -93.71452211402357,
+		"hasPolyline": true,
+		"hasImages": false,
+		"ownerId": 83134634,
+		"ownerDisplayName": "8ee2fc52-fe2a-403a-9cc3-5113d520ab51",
+		"ownerFullName": "J Crain",
+		"ownerProfileImageUrlSmall": "https://s3.amazonaws.com/garmin-connect-prod/profile_images/49296e9c-0b78-4f95-8ba7-3b8d34eeb0c2-83134634.png",
+		"ownerProfileImageUrlMedium": "https://s3.amazonaws.com/garmin-connect-prod/profile_images/9436e55a-fce2-4a4f-9120-0db399d8af7f-83134634.png",
+		"ownerProfileImageUrlLarge": "https://s3.amazonaws.com/garmin-connect-prod/profile_images/6e981d00-5d23-4273-87f2-9c86bc6cc240-83134634.png",
+		"calories": {
+			"source": "352.0",
+			"parsedValue": 352
+		},
+		"bmrCalories": {
+			"source": "41.0",
+			"parsedValue": 41
+		},
+		"averageHR": {
+			"source": "135.0",
+			"parsedValue": 135
+		},
+		"maxHR": {
+			"source": "163.0",
+			"parsedValue": 163
+		},
+		"averageRunningCadenceInStepsPerMinute": 156.296875,
+		"maxRunningCadenceInStepsPerMinute": {
+			"source": "166.0",
+			"parsedValue": 166
+		},
+		"steps": 4694,
+		"userRoles": [
+			"SCOPE_ATP_READ",
+			"SCOPE_COMMUNITY_COURSE_ADMIN_READ",
+			"SCOPE_GCX_KID_WRITE",
+			"SCOPE_CIQ_APPSTORE_SERVICES_CREATE",
+			"SCOPE_DT_ACTIVE_INTELLIGENCE_READ",
+			"SCOPE_COMMUNITY_COURSE_WRITE",
+			"SCOPE_GCX_KID_ADMIN_READ",
+			"SCOPE_CONNECT_WEB_TEMPLATE_RENDER",
+			"SCOPE_ACTIVITY_DETECTION_READ",
+			"SCOPE_OMT_SUBSCRIPTION_ADMIN_READ",
+			"SCOPE_DI_OAUTH_2_MANAGED_STATUS_ADMIN_WRITE",
+			"SCOPE_CONNECT_READ",
+			"SCOPE_GCX_PET_READ",
+			"SCOPE_GOLF_API_READ",
+			"SCOPE_DI_OAUTH_2_DEVICE_REVOCATION_WRITE",
+			"SCOPE_GCX_PET_WRITE",
+			"SCOPE_DI_OAUTH_2_CREATE_DI_USER",
+			"SCOPE_DIVE_API_WRITE",
+			"SCOPE_DIVE_API_READ",
+			"SCOPE_DI_OAUTH_2_CLIENT_READ",
+			"SCOPE_CONNECT_WRITE",
+			"SCOPE_CONNECT_MCT_DAILY_LOG_READ",
+			"SCOPE_CONNECT_API_CREATE_UPDATE_USER",
+			"SCOPE_MESSAGE_GENERATION_READ",
+			"SCOPE_DI_OAUTH_2_CLIENT_REVOCATION_ADMIN",
+			"SCOPE_GCS_RACEINSIGHTS_ADMIN_READ",
+			"SCOPE_GCX_PET_ADMIN_READ",
+			"SCOPE_CONNECT_NON_SOCIAL_SHARED_READ",
+			"SCOPE_DI_OAUTH_2_PRERELEASE_PERMISSIONS_ADMIN_WRITE",
+			"SCOPE_DI_OAUTH_2_TOKEN_ADMIN",
+			"SCOPE_ATP_WRITE",
+			"SCOPE_GCX_KID_READ",
+			"ROLE_CONNECTUSER",
+			"ROLE_FITNESS_USER",
+			"ROLE_WELLNESS_USER",
+			"ROLE_GARMIN_USER",
+			"ROLE_GCW_USER"
+		],
+		"privacy": {
+			"typeId": 1,
+			"typeKey": "public"
+		},
+		"userPro": false,
+		"hasVideo": false,
+		"isPurposeful": false,
+		"timeZoneId": 152,
+		"beginTimestamp": 1792493065000,
+		"sportTypeId": 1,
+		"avgPower": {
+			"source": "299.0",
+			"parsedValue": 299
+		},
+		"maxPower": {
+			"source": "474.0",
+			"parsedValue": 474
+		},
+		"aerobicTrainingEffect": 3.299999952316284,
+		"anaerobicTrainingEffect": 0.6000000238418579,
+		"normPower": {
+			"source": "314.0",
+			"parsedValue": 314
+		},
+		"avgVerticalOscillation": {
+			"source": "10.0",
+			"parsedValue": 10
+		},
+		"avgGroundContactTime": 287.70001220703125,
+		"avgStrideLength": 110.80999755859375,
+		"vO2MaxValue": {
+			"source": "51.0",
+			"parsedValue": 51
+		},
+		"avgVerticalRatio": 9.020000457763672,
+		"workoutId": 3501410654,
+		"deviceId": 3501410654,
+		"minElevation": 234.60000610351562,
+		"maxElevation": 296.20001220703125,
+		"avgElevation": 259.6036627596941,
+		"maxDoubleCadence": {
+			"source": "166.0",
+			"parsedValue": 166
+		},
+		"isElevationCorrected": false,
+		"isDecoDive": false,
+		"summarizedDiveInfo": {
+			"summarizedDiveGases": []
+		},
+		"maxVerticalSpeed": 0.40002441406250006,
+		"manufacturer": "GARMIN",
+		"locationName": "Windsor Heights",
+		"lapCount": 5,
+		"endLatitude": 41.607185220345855,
+		"endLongitude": -93.71440443210304,
+		"isAtpActivity": false,
+		"waterEstimated": {
+			"source": "469.0",
+			"parsedValue": 469
+		},
+		"trainingEffectLabel": "TEMPO",
+		"activityTrainingLoad": 93.72953796386719,
+		"minActivityLapDuration": 1.7899999618530273,
+		"aerobicTrainingEffectMessage": "IMPROVING_AEROBIC_FITNESS_2",
+		"anaerobicTrainingEffectMessage": "NO_ANAEROBIC_BENEFIT_0",
+		"splitSummaries": [
+			{
+				"noOfSplits": 1,
+				"totalAscent": {
+					"source": "0.0",
+					"parsedValue": 0
+				},
+				"duration": 2.256999969482422,
+				"splitType": "RWD_STAND",
+				"maxElevationGain": {
+					"source": "0.0",
+					"parsedValue": 0
+				},
+				"averageElevationGain": {
+					"source": "0.0",
+					"parsedValue": 0
+				},
+				"maxDistance": 3,
+				"maxDistanceWithPrecision": 3.0299999713897705,
+				"distance": 3.0299999713897705,
+				"averageSpeed": 1.3420000076293945,
+				"maxSpeed": {
+					"source": "0.0",
+					"parsedValue": 0
+				},
+				"elevationLoss": {
+					"source": "0.0",
+					"parsedValue": 0
+				},
+				"avgStepFrequency": {
+					"source": "0.0",
+					"parsedValue": 0
+				}
+			},
+			{
+				"noOfSplits": 1,
+				"totalAscent": {
+					"source": "84.0",
+					"parsedValue": 84
+				},
+				"duration": 1801.7900390625,
+				"splitType": "INTERVAL_ACTIVE",
+				"maxElevationGain": {
+					"source": "84.0",
+					"parsedValue": 84
+				},
+				"averageElevationGain": {
+					"source": "84.0",
+					"parsedValue": 84
+				},
+				"maxDistance": 5231,
+				"maxDistanceWithPrecision": 5231.31005859375,
+				"distance": 5231.31005859375,
+				"averageSpeed": 2.9030001163482666,
+				"maxSpeed": 3.2279999256134033,
+				"elevationLoss": {
+					"source": "88.0",
+					"parsedValue": 88
+				},
+				"avgStepFrequency": 156.28125,
+				"avgStepLength": 1.1080999755859375,
+				"verticalRatio": 9.020000457763672,
+				"verticalOscillation": {
+					"source": "10.0",
+					"parsedValue": 10
+				},
+				"avgGroundContactTime": 287.70001220703125
+			},
+			{
+				"noOfSplits": 2,
+				"totalAscent": {
+					"source": "84.0",
+					"parsedValue": 84
+				},
+				"duration": 1797.510986328125,
+				"splitType": "RWD_RUN",
+				"maxElevationGain": {
+					"source": "45.0",
+					"parsedValue": 45
+				},
+				"averageElevationGain": {
+					"source": "42.0",
+					"parsedValue": 42
+				},
+				"maxDistance": 3157,
+				"maxDistanceWithPrecision": 3157.530029296875,
+				"distance": 5224.47021484375,
+				"averageSpeed": 2.9070000648498535,
+				"maxSpeed": 3.2279999256134033,
+				"elevationLoss": {
+					"source": "88.0",
+					"parsedValue": 88
+				},
+				"avgStepFrequency": 156.71875,
+				"avgStepLength": 1.1080999755859375,
+				"verticalRatio": 9.020000457763672,
+				"verticalOscillation": {
+					"source": "10.0",
+					"parsedValue": 10
+				},
+				"avgGroundContactTime": 287.70001220703125
+			},
+			{
+				"noOfSplits": 1,
+				"totalAscent": {
+					"source": "0.0",
+					"parsedValue": 0
+				},
+				"duration": 2.000999927520752,
+				"splitType": "RWD_WALK",
+				"maxElevationGain": {
+					"source": "0.0",
+					"parsedValue": 0
+				},
+				"averageElevationGain": {
+					"source": "0.0",
+					"parsedValue": 0
+				},
+				"maxDistance": 3,
+				"maxDistanceWithPrecision": 3.809999942779541,
+				"distance": 3.809999942779541,
+				"averageSpeed": 1.9040000438690186,
+				"maxSpeed": 1.6239999532699585,
+				"elevationLoss": {
+					"source": "0.0",
+					"parsedValue": 0
+				},
+				"avgStepFrequency": {
+					"source": "0.0",
+					"parsedValue": 0
+				}
+			}
+		],
+		"hasSplits": true,
+		"hasIntensityIntervals": false,
+		"isManualActivity": false,
+		"moderateIntensityMinutes": 1,
+		"vigorousIntensityMinutes": 28,
+		"avgGradeAdjustedSpeed": 2.9519999027252197,
+		"differenceBodyBattery": -10,
+		"hasHeatMap": false,
+		"fastestSplit_1000": 336.04901123046875,
+		"fastestSplit_1609": 540.2919921875,
+		"fastestSplit_5000": 1736.51904296875,
+		"hrTimeInZone_1": 17.001,
+		"hrTimeInZone_2": 46.999,
+		"hrTimeInZone_3": 1064.856,
+		"hrTimeInZone_4": 585.126,
+		"hrTimeInZone_5": {
+			"source": "70.0",
+			"parsedValue": 70
+		},
+		"powerTimeInZone_1": 474.983,
+		"powerTimeInZone_2": 541.007,
+		"powerTimeInZone_3": 301.005,
+		"powerTimeInZone_4": 273.98,
+		"powerTimeInZone_5": 179.002,
+		"endTimeGMT": "2026-10-20 11:14:46",
+		"qualifyingDive": false,
+		"activityUUID": "7cb92cb9-0e21-4956-af5d-2a939c3d42d9",
+		"pr": false,
+		"favorite": false,
+		"purposeful": false,
+		"parent": false,
+		"decoDive": false,
+		"manualActivity": false,
+		"autoCalcCalories": false,
+		"elevationCorrected": false,
+		"atpActivity": false
+
+},
     {
     "activityId": 24768644199,
     "activityName": "Windsor Heights - Base",
