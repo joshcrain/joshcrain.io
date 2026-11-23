@@ -508,25 +508,52 @@ module.exports = function(eleventyConfig) {
   });
 
   eleventyConfig.addShortcode("storyImage", async function(src, alt) {
-		let metadata = await eleventyImagePlugin(src, {
-			widths: [480, 768],
-			formats: ["avif", "jpeg"],
-      outputDir: "./_site/img/",
-      sharpAvifOptions: {
-        quality: 85
-      },
-      //useCache: false
-		});
+    const isRemote = src && /^https?:\/\//i.test(src);
+    const imageAttributes = {
+      alt,
+      sizes: "(min-width: 30em) 50vw, 100vw",
+      loading: "lazy",
+      decoding: "async",
+    };
+    const fallbackToOriginal = function() {
+      const escapeAttribute = value => String(value ?? "").replace(/[&"<>']/g, character => ({
+        "&": "&amp;",
+        '"': "&quot;",
+        "<": "&lt;",
+        ">": "&gt;",
+        "'": "&#39;",
+      })[character]);
+      const attributes = { src, ...imageAttributes };
+      return `<img ${Object.entries(attributes).map(([name, value]) => `${name}="${escapeAttribute(value)}"`).join(" ")}>`;
+    };
 
-		let imageAttributes = {
-			alt,
-			sizes: "(min-width: 30em) 50vw, 100vw",
-			loading: "lazy",
-			decoding: "async",
-		};
+    let metadata;
+    try {
+      metadata = await eleventyImagePlugin(src, {
+        widths: [480, 768],
+        formats: ["avif", "jpeg"],
+        outputDir: "./_site/img/",
+        sharpAvifOptions: {
+          quality: 85
+        },
+        //useCache: false
+      });
+    } catch (error) {
+      if (!isRemote) throw error;
+      console.warn(`[eleventy-img] Failed to process remote image ${src}; using the original URL.`, error);
+      return fallbackToOriginal();
+    }
 
-		return eleventyImagePlugin.generateHTML(metadata, imageAttributes);
-	});
+    if (!metadata || Object.keys(metadata).length === 0) {
+      if (!isRemote) {
+        throw new Error(`[eleventy-img] No image metadata returned for local image: ${src}`);
+      }
+      console.warn(`[eleventy-img] No image metadata returned for remote image ${src}; using the original URL.`);
+      return fallbackToOriginal();
+    }
+
+    return eleventyImagePlugin.generateHTML(metadata, imageAttributes);
+  });
 
   eleventyConfig.addShortcode("storyImageFull", async function(src, alt) {
     let metadata = await eleventyImagePlugin(src, {
