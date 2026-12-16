@@ -7,7 +7,7 @@ description: My experience with the January 2024 Strada Easel Challenge.
 medium: Gouache
 year: 2024
 date: 2024-02-08
-featured: true
+featured: false
 ---
 {% storyImage 'art/strada-easel-challenge/strada-1.png', 'A collection of paintings' %}
 
