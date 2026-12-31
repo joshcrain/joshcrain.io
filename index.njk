@@ -28,11 +28,11 @@ priority: "1.0"
     <section class="grid-layout_home">
         <div class="layout-section"> 
             <h2>Posts</h2>
-            <span class="meta">{{ collections.posts | length }} posts</span>
+            <span class="meta">{{ collections.longformPosts | length }} posts</span>
         </div>
         <div class="grid-content">
             <div class="subgrid">
-                {% set items = collections.posts | reverse %}
+                {% set items = collections.longformPosts | reverse %}
                 {% for post in items.slice(0, 3) %}
                 <div class="grid-third">
                     <div>

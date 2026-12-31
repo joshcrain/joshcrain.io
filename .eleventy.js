@@ -399,6 +399,11 @@ module.exports = function(eleventyConfig) {
     return Array.from(entriesByUrl.values()).sort((a, b) => a.date - b.date);
   });
 
+  eleventyConfig.addCollection("longformPosts", function(collectionApi) {
+    return collectionApi.getFilteredByTag("posts")
+      .filter(post => !post.data.tags.includes("weeknotes"));
+  });
+
   eleventyConfig.addNunjucksFilter("xmlSafe", function(value) {
     // XML 1.0 forbids control characters that can occur in note content.
     return value.replace(/[^\u0009\u000A\u000D\u0020-\uD7FF\uE000-\uFFFD\u{10000}-\u{10FFFF}]/gu, "");
