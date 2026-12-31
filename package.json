@@ -30,7 +30,7 @@
     "canvas": "^3.2.0",
     "clean-css": "^5.3.3",
     "debug": "^4.3.1",
-    "html-minifier": "^4.0.0",
+    "html-minifier": "^5.6.4",
     "luxon": "^3.7.2",
     "posthtml": "^0.16.6",
     "posthtml-urls": "1.0.0",
