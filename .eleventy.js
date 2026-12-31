@@ -389,6 +389,21 @@ module.exports = function(eleventyConfig) {
   // rss filter
   eleventyConfig.addPlugin(pluginRss);
 
+  eleventyConfig.addCollection("feedPosts", function(collectionApi) {
+    const entriesByUrl = new Map();
+    [...collectionApi.getFilteredByTag("posts"), ...collectionApi.getFilteredByTag("weeknotes")]
+      .forEach(function(entry) {
+        entriesByUrl.set(entry.url, entry);
+      });
+
+    return Array.from(entriesByUrl.values()).sort((a, b) => a.date - b.date);
+  });
+
+  eleventyConfig.addNunjucksFilter("xmlSafe", function(value) {
+    // XML 1.0 forbids control characters that can occur in note content.
+    return value.replace(/[^\u0009\u000A\u000D\u0020-\uD7FF\uE000-\uFFFD\u{10000}-\u{10FFFF}]/gu, "");
+  });
+
   // duration filter
   eleventyConfig.addNunjucksFilter("duration", function (duration, format) {
     // Handle both numeric and object formats
