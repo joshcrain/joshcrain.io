@@ -27,24 +27,24 @@ priority: "1.0"
 <div class="wrapper">
     <section class="grid-layout_home">
         <div class="layout-section"> 
-            <h2>Notes</h2>
-            <span class="meta">{{ collections.notes | length }} posts</span>
+            <h2>Posts</h2>
+            <span class="meta">{{ collections.posts | length }} posts</span>
         </div>
         <div class="grid-content">
             <div class="subgrid">
-                {% set items = collections.notes | reverse %}
+                {% set items = collections.posts | reverse %}
                 {% for post in items.slice(0, 3) %}
                 <div class="grid-third">
                     <div>
                         <a href="{{ post.url }}" class="h3">{{ post.data.title | replaceAmpersand | safe }}</a>
-                        <p class="line-clamp text--smaller"><span class="meta"><time datetime="{{ post.date | date('YYYY-MM-DD HH:mm') }}">{{ post.date | date("MMM DD YYYY") }}</time> ⁃ <span class="article--tags">{% for tag in post.data.tags.slice(0, 2) %}{% if tag != 'notes' %}<span> {{tag}}</span>{% endif %}{% endfor %}</span></span> <br/>
+                        <p class="line-clamp text--smaller"><span class="meta"><time datetime="{{ post.date | date('YYYY-MM-DD HH:mm') }}">{{ post.date | date("MMM DD YYYY") }}</time> ⁃ <span class="article--tags">{% for tag in post.data.tags.slice(0, 2) %}{% if tag != 'posts' %}<span> {{tag}}</span>{% endif %}{% endfor %}</span></span> <br/>
                         <span class="">{{ post.data.description }}</span></p>
                     </div>
                 </div>
                 {% endfor %}
                 <div class="grid-full">
                     <div>
-                        <p><i>See <a href="/notes/">all notes</a> or a list of semi-weekly <a href="/tags/weeknotes/">weeknotes</a>. The most recent is {% set items = collections.weeknotes | reverse %}{% for post in items.slice(0, 1) %}<a href="{{ post.url }}">{{ post.data.title }}</a>{% endfor %}.</i></p>
+                        <p><i>See <a href="/notes/">all posts</a> or a list of semi-weekly <a href="/tags/weeknotes/">weeknotes</a>. The most recent is {% set items = collections.weeknotes | reverse %}{% for post in items.slice(0, 1) %}<a href="{{ post.url }}">{{ post.data.title }}</a>{% endfor %}.</i></p>
                     </div>
                 </div>
             </div>

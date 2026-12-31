@@ -1,20 +1,22 @@
 ---
-title: Notes
-metaTitle: Josh Crain’s Notes
+title: Posts
+metaTitle: Josh Crain’s Posts
 pageType: section
-description: Writings and short weekly notes or weeknotes. Notes from my running log. 
+description: Posts, including weeknotes, with recent entries from my running log.
 ---
-<p class="lead">Writings, weeknotes, and notes from my running log.</p>
+<p class="lead">Posts, including weeknotes, with recent entries from my running log.</p>
 <div class="grid-layout-notes">
     <div class="notes-noteslist">
         <ul class="list--articles">
-            {% set items = collections.notes | reverse %}
+            {% set items = collections.posts | reverse %}
             {% for post in items %} 
+            {% if post.data.tags.indexOf("weeknotes") === -1 %}
             <li>
                 <a href="{{ post.url }}" class="h2">{{ post.data.title | replaceAmpersand | safe }}</a>
-                <div><span class="meta"><time datetime="{{ post.date | date('YYYY-MM-DD HH:mm') }}">{{ post.date | date("MMM DD YYYY") }}</time> ⁃ <span class="article--tags">{% for tag in post.data.tags %}{% if tag != 'notes' %}<span> {{tag}}</span>{% endif %}{% endfor %}</span></span> <br>
+                <div><span class="meta"><time datetime="{{ post.date | date('YYYY-MM-DD HH:mm') }}">{{ post.date | date("MMM DD YYYY") }}</time> ⁃ <span class="article--tags">{% for tag in post.data.tags %}{% if tag != 'posts' %}<span> {{tag}}</span>{% endif %}{% endfor %}</span></span> <br>
                     {{ post.data.description }}</div>
             </li>
+            {% endif %}
             {% endfor %}
         </ul>
     </div>

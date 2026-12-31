@@ -6,17 +6,19 @@ pagination:
   alias: tag
   filter:
     - all
+    - posts
+    - notes
 permalink: /tags/{{ tag | slug }}/
 eleventyComputed:
   title: Tagged “{{ tag }}”
 ---
-<p class="lead">Here are all articles <a href="/tags/">tagged</a> “{{ tag }}.” </p>
+<p class="lead">Here are all pages <a href="/tags/">tagged</a> “{{ tag }}.” </p>
 <ul class="list--articles">
 {% set taglist = collections[ tag ] | reverse %}
 {% for post in taglist %}
 <li>
   <a href="{{ post.url }}" class="h2">{{ post.data.title | replaceAmpersand | safe  }}</a>
-  <div><span class="meta"><time datetime="{{ post.date | date('YYYY-MM-DD HH:mm') }}">{{ post.date | date("MMM DD YYYY") }}</time> ⁃ <span class="article--tags">{% for tag in post.data.tags %}{% if tag != 'notes' %}<span> {{tag}}</span>{% endif %}{% endfor %}</span></span> <br>
+  <div><span class="meta"><time datetime="{{ post.date | date('YYYY-MM-DD HH:mm') }}">{{ post.date | date("MMM DD YYYY") }}</time> ⁃ <span class="article--tags">{% for tag in post.data.tags %}{% if tag != 'posts' and tag != 'notes' %}<span> {{tag}}</span>{% endif %}{% endfor %}</span></span> <br>
       {{ post.data.description }}</div>
 </li>
 {% endfor %}

@@ -8,7 +8,7 @@
 {# Open Graph meta tags for social sharing #}
 <meta property="og:title" content="{{ metaTitle }}{% if metaTitle == blank %}{{ title }}{% endif %}{{ artworks.group }}{% if (title or artworks.group) == blank %}"{{ tag }}"{% endif %} - joshcrain.io">
 <meta property="og:description" content="{{ description | safe }}">
-<meta property="og:type" content="{% if collections.notes %}article{% else %}website{% endif %}">
+<meta property="og:type" content="{% if tags and ('posts' in tags or 'notes' in tags) %}article{% else %}website{% endif %}">
 <meta property="og:url" content="https://joshcrain.io{{ page.url }}">
 <meta property="og:site_name" content="joshcrain.io">
 {% if page.inputPath.includes('/notes/') %}
@@ -28,7 +28,7 @@
 {% endif %}
 
 <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
-<link rel="icon" href="favicon.ico" type="image/x-icon">
+<link rel="icon" href="/favicon.ico" type="image/x-icon">
 <link rel="manifest" href="/site.webmanifest">
 <meta name="theme-color" content="rgb(239, 233, 228)">
 <link rel="preload" href="/fonts/DMSerifDisplay-Regular.woff2" as="font" type="font/woff2" crossorigin>

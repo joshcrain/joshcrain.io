@@ -1,6 +1,6 @@
 {
     "layout": "layout.njk",
-    "category": "Notes",
+    "category": "Posts",
     "changefreq": "monthly",
     "priority": "0.8"
 }

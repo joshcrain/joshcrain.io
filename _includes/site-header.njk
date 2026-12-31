@@ -12,7 +12,7 @@
         {% if category == "Ancestry" %}
         <a href="/ancestry/ancestors/">Ancestors</a><a href="/ancestry/heraldry/">Heraldry</a><a href="/ancestry/sources/">Sources</a>
         {% else %}
-        <a href="/notes/" {% if category == "Notes" %}data-state="active"{% endif %}>Notes</a>
+        <a href="/notes/" {% if category == "Posts" %}data-state="active"{% endif %}>Posts</a>
         <details class="nav-practice" {% if category == "Art" or category == "Design" or category == "Photography" or category == "VSCO" or category == "Running" or page.url == "/portfolio/" %}data-state="active"{% endif %}>
             <summary {% if category == "Art" or category == "Design" or category == "Photography" or category == "VSCO" or category == "Running" or page.url == "/portfolio/" %}data-state="active"{% endif %}>
                 <span>Practice</span>
