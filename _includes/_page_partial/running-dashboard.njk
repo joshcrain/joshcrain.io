@@ -53,7 +53,7 @@
             <div class="running-chart_grid" aria-hidden="true"><span></span><span></span><span></span><span></span></div>
             <ol class="running-chart_bars" aria-hidden="true">
                 {% for week in collections.runningMileageChartWeeks %}
-                <li title="Week of {{ week.startDate | date('MMM D, YYYY') }}: {{ week.milesLabel }} miles across {{ week.runCount }} runs{% if week.vo2Label %}; average VO2 max {{ week.vo2Label }}{% endif %}">
+                <li title="Week of {{ week.startDate | date('MMM d, yyyy') }}: {{ week.milesLabel }} miles across {{ week.runCount }} runs{% if week.vo2Label %}; average VO2 max {{ week.vo2Label }}{% endif %}">
                     <span style="height: {{ week.barHeight }}%"></span>
                     {% if week.vo2Label %}<span class="running-chart_vo2-dot" style="bottom: {{ week.vo2Position }}%" title="Average VO2 max: {{ week.vo2Label }}"></span>{% endif %}
                 </li>
@@ -74,7 +74,7 @@
     <div class="running-chart_legend" aria-hidden="true"><span class="running-chart_vo2-swatch"></span><span>Weekly average VO2 max</span></div>
     <ol class="visuallyhidden" id="weekly-running-data">
         {% for week in collections.runningMileageChartWeeks %}
-        <li>Week of {{ week.startDate | date('MMM D, YYYY') }}: {{ week.milesLabel }} miles across {{ week.runCount }} runs{% if week.vo2Label %}; average VO2 max {{ week.vo2Label }}{% else %}; no VO2 max data{% endif %}.</li>
+        <li>Week of {{ week.startDate | date('MMM d, yyyy') }}: {{ week.milesLabel }} miles across {{ week.runCount }} runs{% if week.vo2Label %}; average VO2 max {{ week.vo2Label }}{% else %}; no VO2 max data{% endif %}.</li>
         {% endfor %}
     </ol>
 </figure>

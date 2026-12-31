@@ -19,9 +19,9 @@
                     {% if date != blank %}
                     <div class="meta">
                         {% if isPost %}
-                        <time class="dt-published" datetime="{{ date | date('YYYY-MM-DD', 'utc') }}">{{ date | date("MMM DD YYYY", "utc") }}</time>
+                        <time class="dt-published" datetime="{{ date | date('yyyy-MM-dd', 'utc') }}">{{ date | date("MMM dd yyyy", "utc") }}</time>
                         {% else %}
-                        <time datetime="{{ date | date('YYYY-MM-DD HH:mm') }}">{{ date | date("MMM DD YYYY") }}</time>
+                        <time datetime="{{ date | date('yyyy-MM-dd HH:mm') }}">{{ date | date("MMM dd yyyy") }}</time>
                         {% endif %}
                         &nbsp; ⁃ &nbsp;{% if isWeeknote %}Notes{% else %}{{ category }}{% endif %}
                     </div>
@@ -56,28 +56,28 @@
                             <div class="grid-half">
                                 <div class="text--smaller"><i>Previously</i></div>
                                 <a href="{{ previousPost.url }}">{{ previousPost.data.title }}</a>
-                                <p class="line-clamp"><span class="meta text--smaller"><time datetime="{{ previousPost.date | date('YYYY-MM-DD HH:mm') }}">{{ previousPost.date | date("MMM DD YYYY") }}</time> ⁃ <span class="article--tags">{% for tag in previousPost.data.tags.slice(0, 2) %}{% if tag != 'posts' and tag != 'notes' %}<span> {{tag}}</span>{% endif %}{% endfor %}</span></span></p>
+                                <p class="line-clamp"><span class="meta text--smaller"><time datetime="{{ previousPost.date | date('yyyy-MM-dd HH:mm') }}">{{ previousPost.date | date("MMM dd yyyy") }}</time> ⁃ <span class="article--tags">{% for tag in previousPost.data.tags.slice(0, 2) %}{% if tag != 'posts' and tag != 'notes' %}<span> {{tag}}</span>{% endif %}{% endfor %}</span></span></p>
                             </div>
                             {% endif %}
                             {% if nextPost and not isWeeknote %}
                             <div class="grid-half">
                                 <div class="text--smaller"><i>Up next</i></div>
                                 <a href="{{ nextPost.url }}">{{ nextPost.data.title }}</a>
-                                <p class="line-clamp"><span class="meta text--smaller"><time datetime="{{ nextPost.date | date('YYYY-MM-DD HH:mm') }}">{{ nextPost.date | date("MMM DD YYYY") }}</time> ⁃ <span class="article--tags">{% for tag in nextPost.data.tags.slice(0, 2) %}{% if tag != 'posts' and tag != 'notes' %}<span> {{tag}}</span>{% endif %}{% endfor %}</span></span></p>
+                                <p class="line-clamp"><span class="meta text--smaller"><time datetime="{{ nextPost.date | date('yyyy-MM-dd HH:mm') }}">{{ nextPost.date | date("MMM dd yyyy") }}</time> ⁃ <span class="article--tags">{% for tag in nextPost.data.tags.slice(0, 2) %}{% if tag != 'posts' and tag != 'notes' %}<span> {{tag}}</span>{% endif %}{% endfor %}</span></span></p>
                             </div>
                             {% endif %}
                             {% if previousWeeknote %}
                             <div class="grid-half">
                                 <div class="text--smaller"><i>Previously</i></div>
                                 <a href="{{ previousWeeknote.url }}">{{ previousWeeknote.data.title }}</a>
-                                <p class="line-clamp"><span class="meta text--smaller"><time datetime="{{ previousWeeknote.date | date('YYYY-MM-DD HH:mm') }}">{{ previousWeeknote.date | date("MMM DD YYYY") }}</time> ⁃ <span class="article--tags">{% for tag in previousWeeknote.data.tags.slice(0, 2) %}{% if tag != 'posts' and tag != 'notes' %}<span> {{tag}}</span>{% endif %}{% endfor %}</span></span></p>
+                                <p class="line-clamp"><span class="meta text--smaller"><time datetime="{{ previousWeeknote.date | date('yyyy-MM-dd HH:mm') }}">{{ previousWeeknote.date | date("MMM dd yyyy") }}</time> ⁃ <span class="article--tags">{% for tag in previousWeeknote.data.tags.slice(0, 2) %}{% if tag != 'posts' and tag != 'notes' %}<span> {{tag}}</span>{% endif %}{% endfor %}</span></span></p>
                             </div>
                             {% endif %}
                             {% if nextWeeknote %}
                             <div class="grid-half">
                                 <div class="text--smaller"><i>Up next</i></div>
                                 <a href="{{ nextWeeknote.url }}">{{ nextWeeknote.data.title }}</a>
-                                <p class="line-clamp"><span class="meta text--smaller"><time datetime="{{ nextWeeknote.date | date('YYYY-MM-DD HH:mm') }}">{{ nextWeeknote.date | date("MMM DD YYYY") }}</time> ⁃ <span class="article--tags">{% for tag in nextWeeknote.data.tags.slice(0, 2) %}{% if tag != 'posts' and tag != 'notes' %}<span> {{tag}}</span>{% endif %}{% endfor %}</span></span></p>
+                                <p class="line-clamp"><span class="meta text--smaller"><time datetime="{{ nextWeeknote.date | date('yyyy-MM-dd HH:mm') }}">{{ nextWeeknote.date | date("MMM dd yyyy") }}</time> ⁃ <span class="article--tags">{% for tag in nextWeeknote.data.tags.slice(0, 2) %}{% if tag != 'posts' and tag != 'notes' %}<span> {{tag}}</span>{% endif %}{% endfor %}</span></span></p>
                             </div>
                             {% endif %}
                             {% if previousRun %}

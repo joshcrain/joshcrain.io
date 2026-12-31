@@ -3,7 +3,7 @@ pageType: page
 eleventyComputed:
   title: "{{ item.image.description or 'Untitled' }}"
   description: "{{ item.image.description or 'Untitled' }}"
-  permalink: "/vsco/photo/{{ item.image.capture_date | date('YYYY') }}/{{ item.image._id }}-{{ item.image.image_meta.file_hash or item.image.capture_date }}-{{ pagination.pageNumber }}/"
+  permalink: "/vsco/photo/{{ item.image.capture_date | date('yyyy') }}/{{ item.image._id }}-{{ item.image.image_meta.file_hash or item.image.capture_date }}-{{ pagination.pageNumber }}/"
 tags: ['vsco','photo']
 pagination:
   data: vsco.media
@@ -18,7 +18,7 @@ pagination:
 {% if image and image.responsive_url %}
   {% set imageUrl = image.local_image or ('https://' + image.responsive_url) %}
 
-  <p class="lead">{{ image.capture_date | date('M/D/Y') }}{% if image.preset and image.preset.short_name %} <span class="badge">{{ image.preset.short_name }}</span>{% elif image.preset and image.preset.key %} <span class="badge">{{ image.preset.key }}</span>{% else %} <span class="badge">Untitled</span>{% endif %}</p>
+  <p class="lead">{{ image.capture_date | date('M/d/yyyy') }}{% if image.preset and image.preset.short_name %} <span class="badge">{{ image.preset.short_name }}</span>{% elif image.preset and image.preset.key %} <span class="badge">{{ image.preset.key }}</span>{% else %} <span class="badge">Untitled</span>{% endif %}</p>
 
   <p>
     <span class="full_width">
@@ -30,7 +30,7 @@ pagination:
     <tbody>
       <tr>
         <th scope="rowgroup">When</th>
-        <td>{{ image.capture_date | date("M/D/Y") }}, {{ image.capture_date | date("h:mm A") }}</td>
+        <td>{{ image.capture_date | date("M/d/yyyy") }}, {{ image.capture_date | date("h:mm a") }}</td>
       </tr>
       <tr>
         <th scope="rowgroup">Dimensions</th>

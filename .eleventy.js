@@ -1,6 +1,6 @@
 const CleanCSS = require("clean-css");
 const pluginRss = require("@11ty/eleventy-plugin-rss");
-const moment = require("moment");
+const { DateTime, Duration } = require("luxon");
 const htmlmin = require("html-minifier");
 const syntaxHighlight = require("@11ty/eleventy-plugin-syntaxhighlight");
 //onst { refreshAccessToken, fetchStravaActivities } = require('./strava');
@@ -398,13 +398,61 @@ module.exports = function(eleventyConfig) {
     } else {
       durationValue = duration;
     }
-    
-    return moment('1900-01-01 00:00:00').seconds(durationValue).format(format);
+
+    const seconds = Number(durationValue);
+    if (!Number.isFinite(seconds)) {
+      throw new TypeError(`Expected a finite duration, received: ${durationValue}`);
+    }
+
+    const luxonDuration = Duration.fromObject({ seconds });
+    if (format === "h:mm:ss") {
+      return luxonDuration.shiftTo("hours", "minutes", "seconds").toFormat(format);
+    }
+
+    return luxonDuration.toFormat(format);
   });
 
+  const toDateTime = function(date, timezone) {
+    const options = timezone === "utc" ? { zone: "utc" } : {};
+    let dateTime;
+
+    if (date instanceof Date) {
+      dateTime = DateTime.fromJSDate(date, options);
+    } else if (typeof date === "number") {
+      dateTime = DateTime.fromMillis(date, options);
+    } else if (typeof date === "string") {
+      dateTime = date.includes(" ")
+        ? DateTime.fromSQL(date, options)
+        : DateTime.fromISO(date, options);
+    } else {
+      throw new TypeError(`Unsupported date value: ${date}`);
+    }
+
+    if (!dateTime.isValid) {
+      throw new RangeError(`Invalid date value: ${dateTime.invalidReason}`);
+    }
+
+    return dateTime;
+  };
+
+  eleventyConfig.addNunjucksGlobal("buildDate", new Date());
+
   // date filter
-  eleventyConfig.addNunjucksFilter("date", function (date, format) {
-    return moment(date).format(format);
+  eleventyConfig.addNunjucksFilter("date", function (date, format, timezone) {
+    return toDateTime(date, timezone).toFormat(format);
+  });
+  eleventyConfig.addNunjucksFilter("ordinal", function (value) {
+    const day = Number(value);
+    if (!Number.isInteger(day)) {
+      throw new TypeError(`Expected an integer for an ordinal, received: ${value}`);
+    }
+
+    const lastTwoDigits = day % 100;
+    const suffix = lastTwoDigits >= 11 && lastTwoDigits <= 13
+      ? "th"
+      : ({ 1: "st", 2: "nd", 3: "rd" }[day % 10] || "th");
+
+    return `${day}${suffix}`;
   });
   // miles filter
   eleventyConfig.addNunjucksFilter("miles", function (miles) {
@@ -667,7 +715,7 @@ module.exports = function(eleventyConfig) {
         const dayDate = new Date(startDate.getTime() + dayIndex * dayMilliseconds);
         return {
           date: dayDate.toISOString().slice(0, 10),
-          label: moment.utc(dayDate).format("MMM D, YYYY"),
+          label: DateTime.fromJSDate(dayDate, { zone: "utc" }).toFormat("MMM d, yyyy"),
           miles: 0,
           runCount: 0,
           activityUrl: null,
@@ -676,13 +724,13 @@ module.exports = function(eleventyConfig) {
       });
       return {
         startDate: startDate.toISOString().slice(0, 10),
-        label: moment.utc(startDate).format("MMM D"),
+        label: DateTime.fromJSDate(startDate, { zone: "utc" }).toFormat("MMM d"),
         miles: 0,
         runCount: 0,
         vo2Total: 0,
         vo2Count: 0,
         days,
-        monthLabel: index === 0 ? moment.utc(startDate).format("MMM") : "",
+        monthLabel: index === 0 ? DateTime.fromJSDate(startDate, { zone: "utc" }).toFormat("MMM") : "",
         showTick: index % 5 === 0 || index === 25,
         tickPosition: ((index + 0.5) / 26) * 100
       };
@@ -690,7 +738,7 @@ module.exports = function(eleventyConfig) {
 
     weeks.forEach(function(week) {
       const monthStart = week.days.find(day => day.date.slice(-2) === "01" && !day.isAfterLatest);
-      if (monthStart) week.monthLabel = moment.utc(monthStart.date).format("MMM");
+      if (monthStart) week.monthLabel = DateTime.fromISO(monthStart.date, { zone: "utc" }).toFormat("MMM");
     });
 
     const getVo2Value = function(value) {
@@ -809,7 +857,7 @@ eleventyConfig.addCollection("tagList", collections => {
   const tags = collections
     .getAll()
     .reduce((tags, item) => tags.concat(item.data.tags), [])
-    .filter(tag => !!tag && !["notes", "all"].includes(tag))
+    .filter(tag => !!tag && !["posts", "notes", "all"].includes(tag))
     .sort()
   return Array.from(new Set(tags)).map(tag => ({
     title: tag,

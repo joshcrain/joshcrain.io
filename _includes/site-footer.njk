@@ -3,7 +3,7 @@
     <div class="wrapper">
         <nav aria-label="nav-primary-footer">
             <ul>
-                <li><span id="hcard-Josh-Crain" class="vcard"><a class="url fn" href="https://joshcrain.io">Josh Crain</a></span> &copy; <time datetime="2019-11-06 09:58">2019</time>-<time datetime="{{ date.now | date('YYYY-MM-DD HH:mm') }}">{{ date.now | date("YYYY") }}</time></li>
+                <li><span id="hcard-Josh-Crain" class="vcard"><a class="url fn" href="https://joshcrain.io">Josh Crain</a></span> &copy; <time datetime="2019-11-06 09:58">2019</time>-<time datetime="{{ buildDate | date('yyyy-MM-dd HH:mm') }}">{{ buildDate | date("yyyy") }}</time></li>
                 <li><a href="/about/site/colophon/">Colophon</a></li>                <li><a href="/say-hello/">Contact</a></li>
                 <li><a href="/feed.xml">RSS</a></li></ul></nav>
     </div>

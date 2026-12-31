@@ -13,7 +13,7 @@ description: Posts, including weeknotes, with recent entries from my running log
             {% if post.data.tags.indexOf("weeknotes") === -1 %}
             <li>
                 <a href="{{ post.url }}" class="h2">{{ post.data.title | replaceAmpersand | safe }}</a>
-                <div><span class="meta"><time datetime="{{ post.date | date('YYYY-MM-DD HH:mm') }}">{{ post.date | date("MMM DD YYYY") }}</time> ⁃ <span class="article--tags">{% for tag in post.data.tags %}{% if tag != 'posts' %}<span> {{tag}}</span>{% endif %}{% endfor %}</span></span> <br>
+                <div><span class="meta"><time datetime="{{ post.date | date('yyyy-MM-dd HH:mm') }}">{{ post.date | date("MMM dd yyyy") }}</time> ⁃ <span class="article--tags">{% for tag in post.data.tags %}{% if tag != 'posts' %}<span> {{tag}}</span>{% endif %}{% endfor %}</span></span> <br>
                     {{ post.data.description }}</div>
             </li>
             {% endif %}
@@ -28,8 +28,8 @@ description: Posts, including weeknotes, with recent entries from my running log
             <ul class="list--articles">
             {% for item in lastTenItems %}
                 <li>
-                    <span class="meta">{{ item.startTimeLocal | date("MMM DD YYYY") }}</span>
-                    <a href="/running/{{ item.startTimeLocal | date('YYYY') }}/{{ item.activityId }}" class="line-clamp text--smaller">{{ item.description }}</a>
+                    <span class="meta">{{ item.startTimeLocal | date("MMM dd yyyy") }}</span>
+                    <a href="/running/{{ item.startTimeLocal | date('yyyy') }}/{{ item.activityId }}" class="line-clamp text--smaller">{{ item.description }}</a>
                 </li>
             {% endfor %}
             </ul>

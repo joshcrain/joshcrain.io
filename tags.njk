@@ -18,7 +18,7 @@ eleventyComputed:
 {% for post in taglist %}
 <li>
   <a href="{{ post.url }}" class="h2">{{ post.data.title | replaceAmpersand | safe  }}</a>
-  <div><span class="meta"><time datetime="{{ post.date | date('YYYY-MM-DD HH:mm') }}">{{ post.date | date("MMM DD YYYY") }}</time> ⁃ <span class="article--tags">{% for tag in post.data.tags %}{% if tag != 'posts' and tag != 'notes' %}<span> {{tag}}</span>{% endif %}{% endfor %}</span></span> <br>
+  <div><span class="meta">{% if post.date %}<time datetime="{{ post.date | date('yyyy-MM-dd HH:mm') }}">{{ post.date | date("MMM dd yyyy") }}</time> ⁃ {% endif %}<span class="article--tags">{% for tag in post.data.tags %}{% if tag != 'posts' and tag != 'notes' %}<span> {{tag}}</span>{% endif %}{% endfor %}</span></span> <br>
       {{ post.data.description }}</div>
 </li>
 {% endfor %}

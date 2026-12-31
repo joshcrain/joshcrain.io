@@ -1,24 +1,28 @@
 ---
 eleventyComputed:
-    title: "Run Log: {{ item.startTimeLocal | date('M/D/Y') }}"
-    description: I went for a run on {{ item.startTimeLocal | date("M/D/Y") }} at {{ item.startTimeLocal | date("h:mm A")}}. 
+    title: "Run Log: {{ item.startTimeLocal | date('M/d/yyyy') }}"
+    description: I went for a run on {{ item.startTimeLocal | date("M/d/yyyy") }} at {{ item.startTimeLocal | date("h:mm a")}}.
 tags: ['runlog', 'notes']
 pagination:
     data: collections.combinedActivityList
     size: 1
     alias: item
     addAllPagesToCollections: true
-permalink: "running/{{ item.startTimeLocal | date('YYYY') }}/{{ item.activityId }}/"
+permalink: "running/{{ item.startTimeLocal | date('yyyy') }}/{{ item.activityId }}/"
 ---
  
+{% set durationSeconds = item.duration %}
+{% if item.duration.parsedValue is defined %}
+{% set durationSeconds = item.duration.parsedValue %}
+{% endif %}
 {% if item.pr == true %}<p class="lead">🏆&nbsp;New Personal Record!</p>{% endif %}
-<p><i>On&nbsp;<time class="dt-published" datetime="{{ item.startTimeLocal | date('YYYY-MM-DD[T]HH:mm') }}">{{ item.startTimeLocal | date("MMMM Do, YYYY") }} at {{ item.startTimeLocal | date("h:mm A")}}</time>,</i> I went for a {{ item.distance | miles }} mile run. The run took {{ item.duration | duration("mm:ss") }} which was an average of {{ ((item.duration)/(item.distance | miles)) | duration("m:ss") }} per mile. {% if item.description %}<i>{{ item.description }}</i>{% endif %} Additional statistics for my run are below. </p>
+<p><i>On&nbsp;<time class="dt-published" datetime="{{ item.startTimeLocal | date("yyyy-MM-dd'T'HH:mm") }}">{{ item.startTimeLocal | date("MMMM") }} {{ item.startTimeLocal | date("d") | ordinal }}, {{ item.startTimeLocal | date("yyyy") }} at {{ item.startTimeLocal | date("h:mm a")}}</time>,</i> I went for a {{ item.distance | miles }} mile run. The run took {{ item.duration | duration("mm:ss") }} which was an average of {{ (durationSeconds/(item.distance | miles)) | duration("m:ss") }} per mile. {% if item.description %}<i>{{ item.description }}</i>{% endif %} Additional statistics for my run are below. </p>
 
 <table>
    <tbody>
     <tr>
         <th scope="rowgroup">When</th>
-        <td>{{ item.startTimeLocal | date("M/D/Y") }}, {{ item.startTimeLocal | date("h:mm A")}}</td>
+        <td>{{ item.startTimeLocal | date("M/d/yyyy") }}, {{ item.startTimeLocal | date("h:mm a")}}</td>
      
       </tr>
       <tr>
@@ -33,7 +37,7 @@ permalink: "running/{{ item.startTimeLocal | date('YYYY') }}/{{ item.activityId 
       </tr>
       <tr>
         <th scope="rowgroup">Pace</th>
-        <td data-tblColumn="Pace">{{ ((item.duration)/(item.distance | miles)) | duration("m:ss") }} per mile</td>
+        <td data-tblColumn="Pace">{{ (durationSeconds/(item.distance | miles)) | duration("m:ss") }} per mile</td>
       </tr>
       <tr>
         <th scope="rowgroup">Heart Rate</th>
@@ -62,4 +66,4 @@ permalink: "running/{{ item.startTimeLocal | date('YYYY') }}/{{ item.activityId 
     </tbody>
 </table>
 
-<p><i>See more runs from <a href="/running/{{ item.startTimeLocal | date('YYYY') }}/">{{ item.startTimeLocal | date("YYYY") }}</a>.</i></p>
+<p><i>See more runs from <a href="/running/{{ item.startTimeLocal | date('yyyy') }}/">{{ item.startTimeLocal | date("yyyy") }}</a>.</i></p>
