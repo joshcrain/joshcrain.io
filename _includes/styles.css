@@ -645,9 +645,11 @@ pre {max-width: 100%;overflow-x: auto;display: block;}
 .paging {margin-top:var(--size-11)}
 .paging a {display: block;line-height: 1.333;}
 .paging .grid-half{
-  border-left:var(--size-0) rgba(var(--color-accent),.7) solid;
-  padding-left: var(--size-3);line-height: 1.1em;
+  border-left: 0;
+  padding-left: 0;
+  line-height: 1.1em;
 }
+.paging .paging-next{text-align:right;}
 
 
 
