@@ -1,6 +1,8 @@
 ---
 title: Weeknote 11/2022
 tags:
+  - posts
+  - notes
   - weeknotes
   - release notes
 description: Favicons and a self-portrait illustration.

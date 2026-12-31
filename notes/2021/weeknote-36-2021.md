@@ -1,6 +1,6 @@
 ---
 title: Weeknote 36/2021
-tags: ['weeknotes']
+tags: ['weeknotes', 'posts', 'notes']
 description: A quick week and some time off. Hurt on the first run of the week and haven't run since. 
 date: 2021-09-01
 ---

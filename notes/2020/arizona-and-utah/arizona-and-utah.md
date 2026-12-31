@@ -1,6 +1,6 @@
 ---
 title: Arizona & Utah
-tags: ['notes','photo']
+tags: ['posts','photo']
 description: Paria Movie Site, Montezuma Castle, Grand Canyon and Bryce Canyon.
 metaImage: 
 date: 2019-07-18

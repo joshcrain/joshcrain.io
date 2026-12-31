@@ -1,6 +1,6 @@
 ---
 title: Weeknote 1/2021
-tags: ['weeknotes']
+tags: ['weeknotes', 'posts', 'notes']
 description: A weeknote for the first (partial) week of 2021. 
 date: 2021-01-02
 ---

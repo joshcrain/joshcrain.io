@@ -1,6 +1,6 @@
 ---
 title:  Weeknote 45/2020
-tags: ['weeknotes']
+tags: ['weeknotes', 'posts', 'notes']
 description: Warmer weather, a11y, and the 2020 election.
 date: 2020-11-07
 ---

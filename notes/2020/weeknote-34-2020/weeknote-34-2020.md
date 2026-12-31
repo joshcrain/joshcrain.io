@@ -1,6 +1,6 @@
 ---
 title:  Weeknote 34/2020
-tags: ['weeknotes','gif']
+tags: ['weeknotes','gif', 'posts', 'notes']
 description: Usability testing is all I have to share. 
 date: 2020-08-22
 ---

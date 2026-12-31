@@ -1,6 +1,6 @@
 ---
 title: Weeknote 51/2022
-tags: ['weeknotes']
+tags: ['weeknotes', 'posts', 'notes']
 description: New office/studio.
 date: 2022-12-12
 ---

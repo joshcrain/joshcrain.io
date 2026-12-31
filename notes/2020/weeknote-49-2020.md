@@ -1,6 +1,6 @@
 ---
 title: Weeknote 49/2020
-tags: ['weeknotes']
+tags: ['weeknotes', 'posts', 'notes']
 description: Progressive enhancement, changes to this site, finished another Phillip Marlowe novel, positive COVID tests. 
 date: 2020-12-05
 ---

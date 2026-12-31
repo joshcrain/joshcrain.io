@@ -1,6 +1,6 @@
 ---
 title: Weeknote 03/2022
-tags: ['weeknotes']
+tags: ['weeknotes', 'posts', 'notes']
 description: Eleventy is officially v1 and giclée prints.
 date: 2022-01-11
 ---

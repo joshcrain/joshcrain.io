@@ -1,7 +1,7 @@
 ---
 title: The Winter I Became Gary Kelley’s Courier
 tags:
-  - notes
+  - posts
   - artist
 description: Why a hand-delivered email to illustrator Gary Kelley reminds me about focus and work.
 date: 2026-04-17

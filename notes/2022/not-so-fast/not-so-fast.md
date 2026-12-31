@@ -1,7 +1,7 @@
 ---
 title: Not So Fast
 metaTitle: 
-tags: ['notes', 'about']
+tags: ['posts', 'about']
 description: Remembering why I made this website in the first place. 
 date: 2022-05-31
 ---

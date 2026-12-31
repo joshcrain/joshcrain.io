@@ -1,6 +1,6 @@
 ---
 title: Weeknote 50/2022
-tags: ['weeknotes']
+tags: ['weeknotes', 'posts', 'notes']
 description: Lost and found!
 date: 2022-12-05
 ---

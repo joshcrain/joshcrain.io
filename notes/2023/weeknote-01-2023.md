@@ -1,6 +1,6 @@
 ---
 title: Weeknote 01/2023
-tags: ['weeknotes']
+tags: ['weeknotes', 'posts', 'notes']
 description: A new year, a year older, web components. 
 date: 2023-01-06
 ---

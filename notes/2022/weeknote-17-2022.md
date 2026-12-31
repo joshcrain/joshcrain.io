@@ -1,6 +1,6 @@
 ---
 title: Weeknote 17/2022
-tags: ['weeknotes']
+tags: ['weeknotes', 'posts', 'notes']
 description: 
 date: 2022-04-18
 ---

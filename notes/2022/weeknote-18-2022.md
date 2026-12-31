@@ -1,6 +1,6 @@
 ---
 title: Weeknote 18/2022
-tags: ['weeknotes']
+tags: ['weeknotes', 'posts', 'notes']
 description: An elm, a tumble, and a run. 
 date: 2022-04-25
 ---

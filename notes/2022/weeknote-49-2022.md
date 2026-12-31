@@ -1,6 +1,6 @@
 ---
 title: Weeknote 49/2022
-tags: ['weeknotes']
+tags: ['weeknotes', 'posts', 'notes']
 description: Still no progress on the office, still no sign of my journal. 
 date: 2022-12-03
 ---

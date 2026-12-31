@@ -1,7 +1,7 @@
 ---
 title: A New Start With Old Paint
 tags:
-  - notes
+  - posts
   - art
   - richard schmid
   - scott christensen

@@ -1,6 +1,6 @@
 ---
 title:  Weeknote 22/2020
-tags: ['weeknotes']
+tags: ['weeknotes', 'posts', 'notes']
 description: Memorial day, negative COVID test, plants and landscaping.
 date: 2020-05-30
 ---

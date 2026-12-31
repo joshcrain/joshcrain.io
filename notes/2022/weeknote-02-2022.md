@@ -1,6 +1,6 @@
 ---
 title: Weeknote 02/2022
-tags: ['weeknotes']
+tags: ['weeknotes', 'posts', 'notes']
 description: Looking at career fulfillment. 
 date: 2022-01-03
 ---

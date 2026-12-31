@@ -1,6 +1,6 @@
 ---
 title: The Fastest
-tags: ['notes','webdev','eleventy']
+tags: ['posts','webdev','eleventy']
 description: Hey! I have the fastest site on The Eleventy Leaderboard for №15 (and №16 and №17)!
 date: 2021-09-27
 ---

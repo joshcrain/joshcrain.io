@@ -1,6 +1,8 @@
 ---
 title: Weeknote 23/2022
 tags:
+  - posts
+  - notes
   - weeknotes
   - release notes
 description: 

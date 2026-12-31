@@ -1,9 +1,11 @@
 ---
 title: Weeknote 14/2025
 tags:
+  - posts
+  - notes
   - weeknotes
   - sketchbook
-description: Weekly notes for week 14/2025.
+description: Weeknote for week 14/2025.
 date: 2025-04-04
 ---
 - Although I have had no updates in a while I have been busy. I have been spending more time offline, reading and drawing. I joined a discord art group where I’ve shared work in progress which allows me to get feedback without all the negatives of social media. 

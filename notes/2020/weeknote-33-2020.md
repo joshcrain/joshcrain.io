@@ -1,6 +1,6 @@
 ---
 title:  Weeknote 33/2020
-tags: ['weeknotes']
+tags: ['weeknotes', 'posts', 'notes']
 description: New concrete, FedEx, a derecho, loss of power, and the clean-up.
 date: 2020-08-15
 ---

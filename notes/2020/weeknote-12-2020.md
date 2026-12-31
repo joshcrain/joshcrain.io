@@ -1,6 +1,6 @@
 ---
 title:  Weeknote 12/2020
-tags: ['weeknotes']
+tags: ['weeknotes', 'posts', 'notes']
 description: Happenings during the 12th week of 2020. Preparations for coronavirus, updates, and other thoughts. 
 date: 2020-03-21
 ---

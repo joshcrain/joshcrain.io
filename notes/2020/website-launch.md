@@ -1,7 +1,7 @@
 ---
 title: The launch of this website
 tags:
-  - notes
+  - posts
   - webdev
   - about
 description: The (much delayed) launch of a personal website, joshcrain.io.

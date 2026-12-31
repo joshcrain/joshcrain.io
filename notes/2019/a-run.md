@@ -1,6 +1,6 @@
 ---
 title: A Run
-tags: ['notes', 'narrative']
+tags: ['posts', 'narrative']
 
 description: That was the night I planned to run six but instead ended up on a gravel road in the middle of a twelve-mile loop...
 date: 2019-05-29

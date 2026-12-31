@@ -1,8 +1,10 @@
 ---
 title: Weeknote 46/2025
 tags:
+  - posts
+  - notes
   - weeknotes
-description: Weekly notes for week 46/2025.
+description: Weeknote for week 46/2025.
 date: 2025-11-12
 ---
 {% storyImage "./notes/2025/weeknote-46-2025/2025-11-11.png" "Northern Lights" %}

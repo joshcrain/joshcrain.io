@@ -1,6 +1,6 @@
 ---
 title: Weeknote 34/2022
-tags: ['weeknotes']
+tags: ['weeknotes', 'posts', 'notes']
 description: StencilJS and lots of work. 
 date: 2022-08-19
 ---

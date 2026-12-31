@@ -1,6 +1,6 @@
 ---
 title: Weeknote 24/2021
-tags: ['weeknotes']
+tags: ['weeknotes', 'posts', 'notes']
 description: First run since vertigo and it was hot. Garmin Connect data, and date and time inputs. 
 date: 2021-06-07
 ---

@@ -1,6 +1,6 @@
 ---
 title:  Weeknote 21/2020
-tags: ['weeknotes']
+tags: ['weeknotes', 'posts', 'notes']
 description: Birthday parades, static sites, and design systems.
 date: 2020-05-23
 ---

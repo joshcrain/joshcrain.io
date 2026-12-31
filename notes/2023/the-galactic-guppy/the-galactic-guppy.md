@@ -1,7 +1,7 @@
 ---
 title: The Galactic Guppy Returns
 tags:
-  - notes
+  - posts
   - webcomic
   - illustration
 description: The Galactic Guppy, the ultimate fish out of water story, tells of a lowly guppy thrust into an intergalactic battle of good and evil.

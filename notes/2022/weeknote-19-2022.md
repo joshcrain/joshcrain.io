@@ -1,6 +1,6 @@
 ---
 title: Weeknote 19/2022
-tags: ['weeknotes']
+tags: ['weeknotes', 'posts', 'notes']
 description: Safari does weird things. 
 date: 2022-05-03
 ---

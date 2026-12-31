@@ -1,7 +1,7 @@
 ---
 title: Weeknote 18/2024
-tags: ['weeknotes', 'release notes']
-description: Weekly notes for week 18/2024.
+tags: ['weeknotes', 'release notes', 'posts', 'notes']
+description: Weeknote for week 18/2024.
 date: 2024-05-02
 ---
 ## Release Notes

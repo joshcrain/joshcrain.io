@@ -1,8 +1,10 @@
 ---
 title: Weeknote 36/2025
 tags:
+  - posts
+  - notes
   - weeknotes
-description: Weekly notes for week 36/2025.
+description: Weeknote for week 36/2025.
 date: 2025-09-04
 ---
 This week I stumbled upon [a post by Nic Chan](https://www.nicchan.me/blog/building-my-new-website-part-6-font-fallbacks/#artwork), a fellow _artist_ and web developer. 

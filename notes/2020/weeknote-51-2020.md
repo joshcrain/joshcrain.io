@@ -1,6 +1,6 @@
 ---
 title: Weeknote 51/2020
-tags: ['weeknotes']
+tags: ['weeknotes', 'posts', 'notes']
 description: Lazy loading images, tap targets, minification. 
 date: 2020-12-19
 ---

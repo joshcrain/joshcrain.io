@@ -1,10 +1,12 @@
 ---
 title: Weeknote 21/2024
 tags:
+  - posts
+  - notes
   - weeknotes
   - poetry
   - haiku
-description: Weekly notes for week 21/2024.
+description: Weeknote for week 21/2024.
 date: 2024-05-23
 ---
 The drum lays a path /  

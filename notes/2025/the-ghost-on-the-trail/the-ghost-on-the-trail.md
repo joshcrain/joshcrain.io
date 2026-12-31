@@ -1,6 +1,6 @@
 ---
 title: The Ghost On The Trail
-tags: ['notes', 'narrative']
+tags: ['posts', 'narrative']
 description: Running on a trail this summer I encounter a “ghost,” not once—but twice. 
 date: 2025-10-21
 ---

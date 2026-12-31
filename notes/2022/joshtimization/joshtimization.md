@@ -1,7 +1,7 @@
 ---
 title: Joshtimization 
 metaTitle: 
-tags: ['notes','webdev']
+tags: ['posts','webdev']
 description: A few performance updates because I’m weak and can’t help myself.
 date: 2022-09-23
 ---

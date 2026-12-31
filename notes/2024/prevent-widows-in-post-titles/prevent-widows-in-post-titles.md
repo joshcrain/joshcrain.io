@@ -1,7 +1,7 @@
 ---
 title: Prevent Widows in Post Titles with CSS
 tags:
-  - notes
+  - posts
   - css
 description: How to fix widows for long post titles using CSS only—because it’s 2024.
 date: 2024-04-24

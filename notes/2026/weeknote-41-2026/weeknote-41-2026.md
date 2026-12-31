@@ -1,8 +1,10 @@
 ---
 title: Weeknote 41/2026
 tags:
+  - posts
+  - notes
   - weeknotes
-description: Weekly notes for week 41/2026.
+description: Weeknote for week 41/2026.
 date: 2026-10-09
 ---
 ## Updates

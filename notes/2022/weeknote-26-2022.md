@@ -1,6 +1,6 @@
 ---
 title: Weeknote 26/2022
-tags: ['weeknotes']
+tags: ['weeknotes', 'posts', 'notes']
 description: Personal sites and RSS. 
 date: 2022-06-24
 ---

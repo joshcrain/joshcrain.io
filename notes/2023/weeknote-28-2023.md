@@ -1,6 +1,6 @@
 ---
 title: Weeknote 28/2023
-tags: ['weeknotes']
+tags: ['weeknotes', 'posts', 'notes']
 description: Drag and drop research for a sortable list component.
 date: 2023-07-11
 ---

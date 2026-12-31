@@ -1,8 +1,10 @@
 ---
 title: Weeknote 39/2026
 tags:
+  - posts
+  - notes
   - weeknotes
-description: Weekly notes for week 39/2026.
+description: Weeknote for week 39/2026.
 date: 2026-09-26
 ---
 - It's hard to believe this is my first weeknote since January. A lot has happened but this is no place to rehash it all.

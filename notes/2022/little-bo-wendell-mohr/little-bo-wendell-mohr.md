@@ -2,7 +2,7 @@
 title: Wendell Mohr & Little Bo
 metaTitle: 
 tags:
-  - notes
+  - posts
   - artist
   - 'wendall mohr'
 description: How Google Street View and an expired online auction took me back to my childhood home.

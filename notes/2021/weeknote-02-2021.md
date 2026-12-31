@@ -1,6 +1,6 @@
 ---
 title: Weeknote 2/2020
-tags: ['weeknotes']
+tags: ['weeknotes', 'posts', 'notes']
 description: A birthday and insurrection. 
 date: 2021-01-09
 ---

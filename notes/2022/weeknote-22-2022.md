@@ -1,6 +1,6 @@
 ---
 title: Weeknote 22/2022
-tags: ['weeknotes']
+tags: ['weeknotes', 'posts', 'notes']
 description: A good run, vertigo, no running. Chat widget tinkerings. 
 date: 2022-05-23
 ---

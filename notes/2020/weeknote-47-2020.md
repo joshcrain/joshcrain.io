@@ -1,6 +1,8 @@
 ---
 title: Weeknote 47/2020
 tags:
+  - posts
+  - notes
   - weeknotes
   - release notes
 description: COVID cases on the rise, Phillip Marlowe, CSS minification, and miscellaneous improvements to this site.

@@ -1,6 +1,8 @@
 ---
 title: Weeknote 22/2023
 tags:
+  - posts
+  - notes
   - weeknotes
   - release notes
 description: Eleventy 2.0 build failed. Netlify builds using .toml. Gardening.

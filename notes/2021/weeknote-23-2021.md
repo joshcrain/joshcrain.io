@@ -1,6 +1,6 @@
 ---
 title: Weeknote 23/2021
-tags: ['weeknotes']
+tags: ['weeknotes', 'posts', 'notes']
 description: 
 date: 2021-06-01
 ---

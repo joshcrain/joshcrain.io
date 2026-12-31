@@ -1,6 +1,6 @@
 ---
 title: Weeknote 10/2021
-tags: ['weeknotes']
+tags: ['weeknotes', 'posts', 'notes']
 description: First run since January, SmolCSS, Speedlify leaderboard. 
 date: 2021-03-03
 ---

@@ -1,6 +1,6 @@
 ---
 title: Weeknote 14/2021
-tags: ['weeknotes']
+tags: ['weeknotes', 'posts', 'notes']
 description: RSS and a second trip to Hy-Vee. 
 date: 2021-04-02
 ---

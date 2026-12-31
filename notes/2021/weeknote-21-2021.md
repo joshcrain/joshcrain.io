@@ -1,6 +1,6 @@
 ---
 title: Weeknote 21/2021
-tags: ['weeknotes']
+tags: ['weeknotes', 'posts', 'notes']
 description: Vertigo. More Bitbucket Pipelines and Slack notifications. 
 date: 2021-05-21
 ---

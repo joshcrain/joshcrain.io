@@ -1,7 +1,7 @@
 ---
 title: Weeknote 41/2023
-tags: ['weeknotes']
-description: Weekly notes for week 41/2023.
+tags: ['weeknotes', 'posts', 'notes']
+description: Weeknote for week 41/2023.
 date: 2023-10-13
 ---
 - I made some sweeping changes to this site. Images are processed with Eleventy Image instead of a variety of Cloudinary API, manual optimizations, etc. 

@@ -1,10 +1,12 @@
 ---
 title: Weeknote 43/2024
 tags:
+  - posts
+  - notes
   - weeknotes
   - poetry
   - haiku
-description: Weekly notes for week 43/2024.
+description: Weeknote for week 43/2024.
 date: 2024-10-28
 ---
 Fire on the road /  

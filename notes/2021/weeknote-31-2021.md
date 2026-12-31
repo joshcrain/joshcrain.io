@@ -1,6 +1,8 @@
 ---
 title: Weeknote 31/2021
 tags:
+  - posts
+  - notes
   - weeknotes
   - release notes
 description: SVG favicons. Viewbox, height, and width refresher. SVG favicons inline with base64 encoding with an example.

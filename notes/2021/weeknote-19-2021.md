@@ -1,6 +1,6 @@
 ---
 title: Weeknote 19/2021
-tags: ['weeknotes']
+tags: ['weeknotes', 'posts', 'notes']
 description: BBQ again, Bitbucket Pipeline, Web Component. 
 date: 2021-05-03
 ---

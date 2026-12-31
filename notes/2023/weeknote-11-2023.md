@@ -1,6 +1,6 @@
 ---
 title: Weeknote 11/2023
-tags: ['weeknotes']
+tags: ['weeknotes', 'posts', 'notes']
 description: 
 date: 2023-03-13
 ---

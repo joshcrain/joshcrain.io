@@ -1,7 +1,7 @@
 ---
 title: The Bobolink Link
 tags:
-  - notes
+  - posts
   - camoflauge
   - design
   - illustration

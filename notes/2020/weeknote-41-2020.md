@@ -1,6 +1,6 @@
 ---
 title:  Weeknote 41/2020
-tags: ['weeknotes']
+tags: ['weeknotes', 'posts', 'notes']
 description: Eleventy leaderboard, exploring color charts, and Haikus. 
 date: 2020-10-10
 ---

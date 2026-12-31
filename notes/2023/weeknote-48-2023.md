@@ -1,10 +1,12 @@
 ---
 title: Weeknote 48/2023
 tags:
+  - posts
+  - notes
   - weeknotes
   - web components
   - webdev
-description: Weekly notes for week 48/2023.
+description: Weeknote for week 48/2023.
 date: 2023-11-30
 ---
 I read a helpful article about [web components by Nolan Lawson](https://nolanlawson.com/2023/08/23/use-web-components-for-what-theyre-good-at/). Nolan discusses many of the same pros and cons I’ve wrestled with over the last year and a half. It was nice to have stumbled upon his thoughts and to be able to validate some of my thinking and suspicions—especially as it relates to enterprise. 

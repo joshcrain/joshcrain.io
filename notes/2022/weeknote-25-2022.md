@@ -1,6 +1,6 @@
 ---
 title: Weeknote 25/2022
-tags: ['weeknotes']
+tags: ['weeknotes', 'posts', 'notes']
 description: A nice website. 
 date: 2022-06-13
 ---

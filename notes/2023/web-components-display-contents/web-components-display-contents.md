@@ -2,7 +2,7 @@
 title: Web Components & Display Contents
 metaTitle: 
 tags:
-  - notes
+  - posts
   - webdev
   - css
   - web components

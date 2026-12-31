@@ -1,6 +1,8 @@
 ---
 title: Weeknote 15/2021
 tags:
+  - posts
+  - notes
   - weeknotes
   - release notes
 description: Prefers reduced motion, Space Jam, HSLA and LCH color systems.

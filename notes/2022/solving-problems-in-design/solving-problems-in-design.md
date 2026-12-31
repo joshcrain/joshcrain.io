@@ -1,6 +1,6 @@
 ---
 title: Solving Problems in Design
-tags: ['notes','design']
+tags: ['posts','design']
 description: In June, my student work was featured in a video Roy R. Behrens produced, titled Solving Problems in Design.
 date: 2022-07-09
 ---

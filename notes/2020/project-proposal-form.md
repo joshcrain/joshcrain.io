@@ -1,6 +1,6 @@
 ---
 title:  Project Proposal Form 
-tags: ['notes', 'design', 'css', 'html']
+tags: ['posts', 'design', 'css', 'html']
 description: Rebuild an old design, a print form, in HTML. 
 date: 2020-12-08
 ---

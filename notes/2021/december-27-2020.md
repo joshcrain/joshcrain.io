@@ -1,6 +1,6 @@
 ---
 title: December 27th, 2020
-tags: ['notes','narrative']
+tags: ['posts','narrative']
 description: I stepped outside into the crisp December morning. 
 date: 2021-01-15
 ---

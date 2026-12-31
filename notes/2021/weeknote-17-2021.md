@@ -1,6 +1,6 @@
 ---
 title: Weeknote 17/2021
-tags: ['weeknotes']
+tags: ['weeknotes', 'posts', 'notes']
 description: Current state of Javascript, charts to understand your own discipline, breaking points, more whitespace madness, running break, a new(ish) smoker. 
 date: 2021-04-21
 ---

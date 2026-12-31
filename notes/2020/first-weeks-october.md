@@ -1,6 +1,6 @@
 ---
 title: The First Weeks of October 
-tags: ['notes','haiku','poetry']
+tags: ['posts','haiku','poetry']
 description: Haikus to commemorate extra time outdoors during the first three weeks of October 2020.
 date: 2020-10-31
 ---

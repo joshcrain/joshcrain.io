@@ -1,6 +1,6 @@
 ---
 title: Weeknote 12/2021
-tags: ['weeknotes']
+tags: ['weeknotes', 'posts', 'notes']
 description: Marking one year of working from home. Experiment with CSS Variables. 
 date: 2021-03-15
 ---

@@ -1,6 +1,6 @@
 ---
 title: A Look Back at 2021
-tags: ['notes', 'about']
+tags: ['posts', 'about']
 description: A look back at work, running, and changes to this site in 2021. 
 date: 2021-12-31
 ---

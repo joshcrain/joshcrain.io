@@ -1,6 +1,6 @@
 ---
 title:  Weeknote 15/2020
-tags: ['weeknotes']
+tags: ['weeknotes', 'posts', 'notes']
 description: Painting, inclusive inputs, evening run, the Supermoon, masks. What I was up to the 15th week of 2020.
 date: 2020-04-11
 ---

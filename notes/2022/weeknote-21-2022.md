@@ -1,6 +1,6 @@
 ---
 title: Weeknote 21/2022
-tags: ['weeknotes']
+tags: ['weeknotes', 'posts', 'notes']
 description: Design principles and the Agile design principles.
 date: 2022-05-17
 ---

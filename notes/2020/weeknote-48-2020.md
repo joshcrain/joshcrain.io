@@ -1,6 +1,6 @@
 ---
 title: Weeknote 48/2020
-tags: ['weeknotes']
+tags: ['weeknotes', 'posts', 'notes']
 description: Chrome bug, modified Thanksgiving, more Raymond Chandler. 
 date: 2020-11-28
 ---

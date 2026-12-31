@@ -1,6 +1,6 @@
 ---
 title: Ray Frederick Sale
-tags: ['notes','art']
+tags: ['posts','art']
 description: I attended a sale of work by the late artist Ray Fredrick and made some connections. 
 date: 2022-06-21
 ---

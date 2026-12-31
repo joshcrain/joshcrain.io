@@ -1,6 +1,8 @@
 ---
 title: Weeknote 37/2024
 tags:
+  - posts
+  - notes
   - weeknotes
   - sketchbook
   - arthur guptill

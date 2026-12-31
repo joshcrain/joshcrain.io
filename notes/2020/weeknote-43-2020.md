@@ -1,6 +1,6 @@
 ---
 title:  Weeknote 43/2020
-tags: ['weeknotes']
+tags: ['weeknotes', 'posts', 'notes']
 description: Eleventy leaderboard, front-end dev, runs, and the end of a long book. 
 date: 2020-10-24 
 ---

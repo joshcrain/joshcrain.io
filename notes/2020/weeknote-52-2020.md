@@ -1,6 +1,6 @@
 ---
 title: Weeknote 52/2020
-tags: ['weeknotes']
+tags: ['weeknotes', 'posts', 'notes']
 description: The Great Conjunction, wild temprature swings, slow and steady webcomic, and Christmas. 
 date: 2020-12-26
 ---

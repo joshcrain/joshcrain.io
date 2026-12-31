@@ -1,6 +1,6 @@
 ---
 title: Find Whitespace in VSCode
-tags: ['notes', 'webdev']
+tags: ['posts', 'webdev']
 description: Something I learned about whitespace (and new line character) regex search in VSCode.
 date: 2021-04-14
 ---

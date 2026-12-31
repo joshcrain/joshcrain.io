@@ -1,6 +1,6 @@
 ---
 title:  Weeknote 16/2020
-tags: ['weeknotes']
+tags: ['weeknotes', 'posts', 'notes']
 description: Easter, snow, tomato plants. What I’ve been up to the 16th week of 2020.
 date: 2020-04-18
 ---

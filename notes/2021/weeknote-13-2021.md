@@ -1,6 +1,6 @@
 ---
 title: Weeknote 13/2021
-tags: ['weeknotes']
+tags: ['weeknotes', 'posts', 'notes']
 description: Personal sites. 
 date: 2021-03-26
 ---

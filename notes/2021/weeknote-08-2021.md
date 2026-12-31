@@ -1,6 +1,6 @@
 ---
 title: Weeknote 08/2021
-tags: ['weeknotes']
+tags: ['weeknotes', 'posts', 'notes']
 description: A very cold start to the week, my art fix, and trying out Obsidian for notes management. 
 date: 2021-02-16
 ---

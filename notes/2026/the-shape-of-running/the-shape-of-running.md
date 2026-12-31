@@ -1,7 +1,7 @@
 ---
 title: The Shape of Running
 tags:
-  - notes
+  - posts
   - running
   - design
 description: A daily activity calendar and weekly running charts for my homepage.
@@ -16,7 +16,7 @@ Around this time, I experimented with other ways to track my runs. I wondered wh
 <figcaption>Week In The Life Book. 2004.</figcaption>
 </figure>
 
-So much has changed. The logging I once did manually is now calculated in real time by my watch. It’s a far cry from the days of paper and pencil, but as I thought about this website, I remembered this old project and realized I had covered _this_ ground before.
+So much has changed. The logging I once did manually is now handled in real time by my watch. It’s a far cry from the days of paper and pencil, but as I thought about this website, I remembered this old project and realized I had covered _this_ ground before.
 
 In 2021, I used the data to create a running log on this website. The log included a list of runs with their duration, distance, and a few other metrics. It was a pretty simple table—not much different from that original paper running log. Recently, though, I wondered what I could create that wasn’t just a log of numbers, but something more visual.
 

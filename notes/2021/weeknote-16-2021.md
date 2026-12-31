@@ -1,6 +1,6 @@
 ---
 title: Weeknote 16/2021
-tags: ['weeknotes']
+tags: ['weeknotes', 'posts', 'notes']
 description: Two weeks after the second... 
 date: 2021-04-16
 ---

@@ -1,6 +1,6 @@
 ---
 title: Weeknote 20/2021
-tags: ['weeknotes']
+tags: ['weeknotes', 'posts', 'notes']
 description: YAML anchors and deploying to Amazon S3. 
 date: 2021-05-10
 ---

@@ -1,6 +1,8 @@
 ---
 title: Weeknote 49/2021
 tags:
+  - posts
+  - notes
   - weeknotes
   - css
   - release notes

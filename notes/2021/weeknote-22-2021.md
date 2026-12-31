@@ -1,6 +1,6 @@
 ---
 title: Weeknote 22/2021
-tags: ['weeknotes']
+tags: ['weeknotes', 'posts', 'notes']
 description: Customize Slack from incoming webhooks, the lingering affects of vertigo, things are opening up. 
 date: 2021-05-24
 ---

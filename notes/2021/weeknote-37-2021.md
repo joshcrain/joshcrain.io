@@ -1,6 +1,6 @@
 ---
 title: Weeknote 37/2021
-tags: ['weeknotes']
+tags: ['weeknotes', 'posts', 'notes']
 description: Labor Day weekend in a tent with the dog. 
 date: 2021-09-07
 ---

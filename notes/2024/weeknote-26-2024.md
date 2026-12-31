@@ -1,9 +1,11 @@
 ---
 title: Weeknote 26/2024
 tags:
+  - posts
+  - notes
   - weeknotes
   - release notes
-description: Weekly notes for week 26/2024.
+description: Weeknote for week 26/2024.
 date: 2024-06-24
 ---
 - This week (and last) I updated my [notes](/notes/) page to include more than just long-form notes. For a while now I have kept [weeknotes](/tags/weeknotes/) but the only way to access them was from the homepage. Also, I thought it might be interesting to display a list of recent notes from my [running log](/running/). Now all “notes” can be found on one page. 

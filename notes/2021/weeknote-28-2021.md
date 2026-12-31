@@ -1,6 +1,6 @@
 ---
 title: Weeknote 28/2021
-tags: ['weeknotes']
+tags: ['weeknotes', 'posts', 'notes']
 description: Left the state for the first time since the pandemic began, HSLA color system progress, and had a good run. 
 date: 2021-07-06
 ---

@@ -1,7 +1,7 @@
 ---
 title: Prototypes Tell The Story
 tags:
-  - notes
+  - posts
   - prototypes
 description: Prototypes help to tell the story of what we are building and why.
 date: 2024-08-09

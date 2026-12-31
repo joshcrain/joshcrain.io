@@ -2,7 +2,7 @@
 title: The Lobotomized Owl & Web Component Slots
 metaTitle: 
 tags:
-  - notes
+  - posts
   - webdev
   - web components
 description: The Lobotomized Owl trick does not work for slotted content in web components. What else can be done?

@@ -1,7 +1,7 @@
 ---
 title: 2023 Year In Review
 tags:
-  - notes
+  - posts
   - about
 description: A look back at accomplishments and happenings in 2023.
 date: 2023-12-22

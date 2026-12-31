@@ -1,6 +1,6 @@
 ---
 title: Weeknote 35/2021
-tags: ['weeknotes']
+tags: ['weeknotes', 'posts', 'notes']
 description: Drop caps and the mystery of the missing runs. 
 date: 2021-08-26
 ---

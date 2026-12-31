@@ -1,6 +1,6 @@
 ---
 title: Weeknote 42/2022
-tags: ['weeknotes']
+tags: ['weeknotes', 'posts', 'notes']
 description: New office construction has begun. 
 date: 2022-10-14
 ---

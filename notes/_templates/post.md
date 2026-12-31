@@ -1,6 +1,6 @@
 ---
 title: Title
-tags: notes
+tags: posts
 description: 
 date: {{date:YYYY-MM-DD}}
 ---

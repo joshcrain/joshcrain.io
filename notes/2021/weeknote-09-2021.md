@@ -1,6 +1,8 @@
 ---
 title: Weeknote 09/2021
 tags:
+  - posts
+  - notes
   - weeknotes
   - release notes
 description: Upgraded internet and the state of design.

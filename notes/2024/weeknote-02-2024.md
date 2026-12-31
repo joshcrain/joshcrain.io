@@ -1,7 +1,7 @@
 ---
 title: Weeknote 02/2024
-tags: ['weeknotes']
-description: Weekly notes for week 02/2024.
+tags: ['weeknotes', 'posts', 'notes']
+description: Weeknote for week 02/2024.
 date: 2024-01-08
 ---
 - The first major snowfall of the season. Received about nine or ten inches by January 9th. Another snow, this time a blizzard, with another 8 to 10. 20 inches in 3 days. 

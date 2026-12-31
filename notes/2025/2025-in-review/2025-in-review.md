@@ -1,7 +1,7 @@
 ---
 title: 2025 Year In Review
 tags:
-  - notes
+  - posts
   - about
 description: A brief summary of 2025 and a look towards 2026.
 date: 2026-01-05

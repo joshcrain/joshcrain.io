@@ -1,6 +1,8 @@
 ---
 title: Weeknote 11/2021
 tags:
+  - posts
+  - notes
   - weeknotes
   - release notes
 description: System fonts, running, SPA and MPA.

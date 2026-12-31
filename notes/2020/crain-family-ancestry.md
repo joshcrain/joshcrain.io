@@ -1,6 +1,6 @@
 ---
 title:  Crain Family Ancestry 
-tags: ['notes','ancestry'] 
+tags: ['posts','ancestry'] 
 description: How I became involved, the resources I found valuable, and the places I’ve visited in search of a Crain family history. 
 date: 2020-08-07
 ---

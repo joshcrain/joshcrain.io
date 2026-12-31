@@ -1,6 +1,6 @@
 ---
 title:  Weeknote 23/2020
-tags: ['weeknotes']
+tags: ['weeknotes', 'posts', 'notes']
 description: Static sites, components, RSS feed, injustice, and unrest.
 date: 2020-06-06
 ---

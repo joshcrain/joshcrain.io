@@ -1,7 +1,7 @@
 ---
 title: 2024 Year In Review
 tags:
-  - notes
+  - posts
   - about
 description: A look back at what stands out about 2024.
 date: 2024-12-30

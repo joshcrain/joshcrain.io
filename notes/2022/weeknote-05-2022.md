@@ -1,6 +1,6 @@
 ---
 title: Weeknote 05/2022
-tags: ['weeknotes','drawing']
+tags: ['weeknotes','drawing', 'posts', 'notes']
 description: 
 date: 2022-01-24
 ---

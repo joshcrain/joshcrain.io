@@ -1,6 +1,6 @@
 ---
 title:  Weeknote 46/2020
-tags: ['weeknotes']
+tags: ['weeknotes', 'posts', 'notes']
 description: Covid cases on the rise, finished Empire of the Summer Moon, Click to GIF for a11y. 
 date: 2020-11-14
 ---

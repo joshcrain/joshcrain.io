@@ -1,7 +1,7 @@
 ---
 title: Masters 4x800m Relay
 tags:
-  - notes
+  - posts
   - running
 description: A last-minute race that included me resulted in the 65–69 women’s 4x800 world record.
 date: 2026-04-26

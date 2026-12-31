@@ -1,6 +1,6 @@
 ---
 title:  Weeknote 19/2020
-tags: ['weeknotes']
+tags: ['weeknotes', 'posts', 'notes']
 description: Improved VS Code workflow, COVID close to home, office announcment ... What I’ve been up to the 19th week of 2020.
 date: 2020-05-09
 ---

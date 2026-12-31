@@ -1,6 +1,6 @@
 ---
 title: Weeknote 42/2021
-tags: ['weeknotes', 'eleventy']
+tags: ['weeknotes', 'eleventy', 'posts', 'notes']
 description: State of Eleventy cameo. 
 date: 2021-10-11
 ---

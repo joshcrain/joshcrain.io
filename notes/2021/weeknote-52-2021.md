@@ -1,6 +1,6 @@
 ---
 title: Weeknote 52/2021
-tags: ['weeknotes']
+tags: ['weeknotes', 'posts', 'notes']
 description: A technology statement gets me thinking, a self portrait. 
 date: 2021-12-21
 ---

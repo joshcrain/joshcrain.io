@@ -1,6 +1,6 @@
 ---
 title: Forsaken
-tags: ['notes','photo']
+tags: ['posts','photo']
 description: Forsaken places.
 metaImage: 
 date: 2019-07-19

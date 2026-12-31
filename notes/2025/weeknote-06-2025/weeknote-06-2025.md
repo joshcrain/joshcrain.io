@@ -1,9 +1,11 @@
 ---
 title: Weeknote 06/2025
 tags:
+  - posts
+  - notes
   - weeknotes
   - css
-description: Weekly notes for week 06/2025.
+description: Weeknote for week 06/2025.
 date: 2025-02-03
 ---
 - I read *The Scrolls From the Dead Sea* by Edmund Wilson. The story of how the scrolls were found is just as amazing as the implications to biblical history.

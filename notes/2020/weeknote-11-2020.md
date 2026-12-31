@@ -1,6 +1,6 @@
 ---
 title:  Weeknote 11/2020
-tags: ['weeknotes']
+tags: ['weeknotes', 'posts', 'notes']
 description: What I’ve been up to the 11th week of 2020.
 date: 2020-03-13
 ---

@@ -1,6 +1,6 @@
 ---
 title: Weeknote 32/2021
-tags: ['weeknotes']
+tags: ['weeknotes', 'posts', 'notes']
 description: This week’s CSS learning - CSS property fit-content. Running log updates and the 2022 Grand Blue Mile (maybe). 
 date: 2021-08-04
 ---

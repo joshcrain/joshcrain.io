@@ -1,6 +1,6 @@
 ---
 title: Weeknote 27/2021
-tags: ['weeknotes']
+tags: ['weeknotes', 'posts', 'notes']
 description: Worked on my outdoor kitchen and fixed Emmet for Nunjucks files. 
 date: 2021-06-28
 ---

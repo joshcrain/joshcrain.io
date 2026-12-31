@@ -2,7 +2,7 @@
 title: SVG Self-Portrait
 metaTitle: 
 tags:
-  - notes
+  - posts
   - illustration
   - fresco
   - adobe

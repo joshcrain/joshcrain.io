@@ -1,6 +1,8 @@
 ---
 title: Weeknote 26/2021
 tags:
+  - posts
+  - notes
   - weeknotes
   - release notes
 description: OS upgrade, Safari 15, tinkerings. Nothing else.

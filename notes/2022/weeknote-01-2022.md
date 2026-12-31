@@ -1,6 +1,6 @@
 ---
 title: Weeknote 1/2022
-tags: ['weeknotes']
+tags: ['weeknotes', 'posts', 'notes']
 description: A weeknote for the last (partial) week of 2021 and the start of 2022. 
 date: 2021-12-28
 ---

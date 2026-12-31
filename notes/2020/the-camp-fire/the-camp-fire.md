@@ -1,6 +1,6 @@
 ---
 title: 140 miles from the Camp Fire
-tags: ['notes','photo']
+tags: ['posts','photo']
 description: The Camp Fire began the day we arrived.
 metaImage: 
 date: 2019-06-18

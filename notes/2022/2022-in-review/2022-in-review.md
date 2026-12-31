@@ -1,7 +1,7 @@
 ---
 title: 2022 Year In Review
 metaTitle: 
-tags: ['notes','about']
+tags: ['posts','about']
 description: A look back at accomplishments and happenings over the last year. 
 date: 2022-12-31
 ---
